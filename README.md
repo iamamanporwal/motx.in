@@ -43,7 +43,7 @@ Until `SANITY_PROJECT_ID` is set, the site serves the stories in `lib/seed`.
    - Projection: `{path, language, related}`
    - Secret: the same value as `REVALIDATE_SECRET`
 
-Publishing then refreshes the story, its topic hubs, its translation and its related stories. Everything else refreshes within a day.
+Publishing then refreshes the story, its topic hubs and their numbered pages, its translation and its related stories. Everything else refreshes within a day.
 
 The homepage, menu and footer link to fixed paths, such as `/food`. Keep those stories published. Homepage text is in `lib/home.ts`.
 

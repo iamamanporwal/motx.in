@@ -1,6 +1,7 @@
 import { createHmac, timingSafeEqual } from 'node:crypto'
 import type { IncomingMessage } from 'node:http'
 import type { NextApiRequest, NextApiResponse } from 'next'
+import { getIndex, hubPages } from '../../lib/content.ts'
 import { abs, href, LANGS, site, type Lang } from '../../lib/site.ts'
 
 // Sanity needs the untouched body so the signature can be checked.
@@ -26,6 +27,10 @@ function valid(header: string, body: string, secret: string) {
   return want.length === got.length && timingSafeEqual(want, got)
 }
 
+/** Numbered pages refreshed per hub on each publish; anything deeper waits for the daily refresh. */
+const MAX_PAGES = 20
+const AT_ONCE = 8
+
 /** Webhook projection: {path, language, related} */
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   const secret = process.env.REVALIDATE_SECRET
@@ -46,7 +51,23 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     ...parts.slice(0, -1).map((_, i) => href(lang, `/${parts.slice(0, i + 1).join('/')}`)),
     ...(doc.related ?? []).slice(0, 10).map((p) => href(lang, p)),
   ])
-  const done = await Promise.allSettled([...targets].map((p) => res.revalidate(p, { unstable_onlyGenerated: false })))
+  // One new story moves every later one along, so pages 2, 3... of its hubs change too.
+  // One page past the end is included: after a deletion it has to disappear.
+  try {
+    const pages = hubPages(await getIndex(), lang)
+    for (let i = doc.path.lastIndexOf('/'); i > 0; i = doc.path.lastIndexOf('/', i - 1)) {
+      const hub = doc.path.slice(0, i), n = pages.get(hub)
+      if (n) for (let p = 2; p <= Math.min(n + 1, MAX_PAGES); p++) targets.add(href(lang, `${hub}/page/${p}`))
+    }
+  } catch (e) { console.error('Could not list the numbered pages to refresh', e) }
+
+  const revalidated: string[] = []
+  const queue = [...targets]
+  await Promise.all(Array.from({ length: AT_ONCE }, async () => {
+    for (let p = queue.shift(); p; p = queue.shift()) {
+      try { await res.revalidate(p, { unstable_onlyGenerated: false }); revalidated.push(p) } catch { /* left out of the reply */ }
+    }
+  }))
 
   const key = process.env.INDEXNOW_KEY
   if (key) {
@@ -56,5 +77,5 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       body: JSON.stringify({ host: new URL(site.url).host, key, keyLocation: `${site.url}/indexnow.txt`, urlList: [abs(lang, doc.path)] }),
     }).catch(() => {})
   }
-  return res.json({ revalidated: [...targets].filter((_, i) => done[i].status === 'fulfilled') })
+  return res.json({ revalidated })
 }

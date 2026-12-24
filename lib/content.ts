@@ -6,7 +6,8 @@ import { hi } from './seed/hi.ts'
 const PROJECT = process.env.SANITY_PROJECT_ID?.trim()
 const DATASET = process.env.SANITY_DATASET?.trim() || 'production'
 export const usingSanity = Boolean(PROJECT)
-export const PER_PAGE = 24
+/** Stories on each numbered page of a topic listing. */
+export const PER_PAGE = 12
 
 /** With Sanity, edits arrive by webhook; this daily refresh is only the safety net. */
 export const REVALIDATE: number | false = usingSanity ? 86400 : false
@@ -86,6 +87,19 @@ export async function getIndex(): Promise<Entry[]> {
     } else map.set(r.path, { path: r.path, updated: r.updated, kind: r.kind, langs: [r.lang] })
   }
   return [...map.values()].sort((a, b) => a.path.localeCompare(b.path))
+}
+
+/** How many numbered pages each hub has in one language. */
+export function hubPages(index: Entry[], lang: Lang): Map<string, number> {
+  const counts = new Map<string, number>()
+  const mine = index.filter((e) => e.langs.includes(lang))
+  for (const { path } of mine) {
+    for (let i = path.lastIndexOf('/'); i > 0; i = path.lastIndexOf('/', i - 1)) {
+      const parent = path.slice(0, i)
+      counts.set(parent, (counts.get(parent) ?? 0) + 1)
+    }
+  }
+  return new Map(mine.filter((e) => e.kind === 'hub').map((e) => [e.path, Math.max(1, Math.ceil((counts.get(e.path) ?? 0) / PER_PAGE))]))
 }
 
 export async function getPage(lang: Lang, segments: string[]): Promise<Page | null> {

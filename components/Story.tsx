@@ -7,6 +7,7 @@ import { ui } from '../lib/ui.ts'
 import { Tickets } from './Cta'
 import { Arrow } from './Icons'
 import { Layout } from './Layout'
+import { Pager } from './Pager'
 import { ogImage, Pic } from './Pic'
 import { Seo } from './Seo'
 
@@ -124,15 +125,9 @@ export function Story({ lang, page }: { lang: Lang; page: Page }) {
               </section>
             ))}
             {isHub && children.length > 0 && (
-              <div className="grid">{children.map((c) => <CardLink key={c.path} c={c} lang={lang} />)}</div>
+              <div className="grid" id="stories">{children.map((c) => <CardLink key={c.path} c={c} lang={lang} />)}</div>
             )}
-            {pages > 1 && (
-              <nav className="pager" aria-label={t.page}>
-                {pageNo > 1 && <a className="ticket" rel="prev" href={href(lang, pageNo === 2 ? doc.path : `${doc.path}/page/${pageNo - 1}`)}><i><Arrow /></i><span>{t.prev}</span></a>}
-                <span>{t.page} {pageNo} / {pages}</span>
-                {pageNo < pages && <a className="ticket" rel="next" href={href(lang, `${doc.path}/page/${pageNo + 1}`)}><i><Arrow /></i><span>{t.next}</span></a>}
-              </nav>
-            )}
+            {pages > 1 && <Pager lang={lang} path={doc.path} pageNo={pageNo} pages={pages} />}
             {doc.faqs && doc.faqs.length > 0 && (
               <section><Head id="faq">{t.faq}</Head><div className="faq">{doc.faqs.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}</div></section>
             )}

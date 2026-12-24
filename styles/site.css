@@ -436,7 +436,15 @@ h3 { font-family: Title, var(--deva), Georgia, serif; font-weight: 400; color: v
 .days li { border-left: 2px solid var(--red); padding: 0 0 1em 1.1em } .days h3 { font-size: 1.25em; line-height: 1.25 } .days small { font: 800 .56em/1 Label, var(--deva), sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--yellow); display: block; margin-bottom: .3em } .days p { margin-top: .2em }
 .faq > div { border-top: 1px solid #4a3d33; padding: .75em 0 } .faq > div:first-child { border: 0; padding-top: 0 } .faq h3 { font: 700 1.05em/1.3 Text, var(--deva), serif; letter-spacing: 0; margin-bottom: .2em } .hi .faq h3 { font-weight: 800 }
 .byline { border-top: 1px solid var(--rule); margin-top: 1.6em; padding-top: .8em; font-size: .9em; color: var(--dim) } .byline p + p { margin-top: .3em } .byline a { text-decoration: underline; text-underline-offset: .18em }
-.pager { display: flex; justify-content: space-between; gap: 1em; margin-top: 1.5em } .pager { align-items: center } .pager a[rel=prev] .arrow { transform: rotate(-135deg) } .pager a[rel=next] .arrow { transform: rotate(45deg) } .pager .ticket .arrow, .nf .ticket .arrow { width: 1em; height: 1em; color: inherit }
+.pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 1em; margin-top: 2em }
+.pager .nums { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; list-style: none; flex: 1 }
+.pager li { margin: 0; padding: 0 } .pager .gap { padding: 0 .1em }
+/* A number is a small ticket without a stub, so its notches sit in the middle. */
+.pager .num { text-decoration: none; --stub: 50%; --s: 3px; --n: 4px; min-width: 46px; min-height: 48px; padding: 0 } .pager .num span { padding: 0 .5em }
+.pager .num[aria-current] { background: var(--yellow) } .pager .num[aria-current] span { font-weight: 700 }
+.pager a[rel=prev] .arrow { transform: rotate(-135deg) } .pager a[rel=next] .arrow { transform: rotate(45deg) } .pager .ticket .arrow, .nf .ticket .arrow { width: 1em; height: 1em; color: inherit }
+#stories { scroll-margin-top: 16px }
+@media (max-width: 559px) { .pager .nums { order: -1; flex: 0 0 100%; gap: 5px } .pager .num { min-width: 42px } .pager a[rel=next] { margin-left: auto } }
 .toc h2 { font-family: Title, var(--deva), serif; font-weight: 400; color: var(--cream) } .hi .toc h2 { font-weight: 800 }
 .toc a { display: block; border-left: 3px solid transparent } .toc ul { border-block: 1px solid var(--rule); scroll-target-group: auto }
 .toc li:first-child a { border-color: var(--red) }
