@@ -7,3 +7,5 @@ next-env.d.ts
 studio/dist
 content.ndjson
 studio/.sanity
+studio/.env
+content-taxi.ndjson

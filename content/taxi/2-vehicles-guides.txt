@@ -1,0 +1,412 @@
+@ /taxi/vehicles/12-seater-tempo-traveller-on-rent | - | team | 12 seater
+T 12 Seater Tempo Traveller on Rent in Thane and Mumbai
+H 12 seater tempo traveller, | the family-size answer
+D 12 seater tempo traveller on rent with driver in Thane and Mumbai: real seating, luggage space, price factors and trips it suits best.
+A A 12 seater tempo traveller suits eight to eleven people with luggage. It costs more per kilometre than an SUV but usually less than hiring two, and the group stays together. For an exact price, share the route, dates and overnight halts; hire is commonly quoted per kilometre with a daily minimum.
+# Is 12 the number of passengers?
+Ask whether the driver’s seat is counted. Twelve may mean twelve passengers or fewer depending on the layout, so request a photo of the inside.
+# Where it beats two cars
+It wins for grandparents and children travelling together, temple circuits and airport groups. Two cars win when half the group wants to return early.
+? Can 12 people travel with big suitcases?
+= Not comfortably in every model. With one large bag each, take a bigger traveller or use a roof carrier.
+
+@ /taxi/vehicles/17-seater-tempo-traveller-on-rent | - | escapes | 17 seater
+T 17 Seater Tempo Traveller on Rent: Thane, Mumbai, Virar
+H 17 seater tempo traveller | for teams and big families
+D 17 seater tempo traveller on rent with driver: who it fits, luggage limits, hill roads, price factors and questions to ask before paying.
+A A 17 seater tempo traveller works best for twelve to fifteen adults. Filling every seat is fine for a wedding hall transfer but tiring on a full-day drive. Price depends on kilometres, days, air conditioning, tolls, parking and driver allowance. Ask for all of them in one written quote.
+# Seats that matter
+Older travellers should sit ahead of the rear axle, where bumps are softer. The last row is best kept for bags or for teenagers.
+# Hill trips
+For Mahabaleshwar, Jawhar or Igatpuri, ask for a driver used to ghat roads and start early enough to finish the climb in daylight.
+? Is a 17 seater cheaper than three cars?
+= Often, once tolls, parking and three drivers are added. For a short local drop, separate cabs may still be cheaper.
+
+@ /taxi/vehicles/20-seater-bus-on-rent | - | team | 20 seater
+T 20 Seater Bus on Rent in Mumbai: Price Factors and Uses
+H 20 seater bus on rent, | small enough for city lanes
+D 20 seater bus or traveller on rent in Mumbai and Thane: price factors, luggage, parking and how it compares with a 17 or 26 seater.
+A A 20 seater is the bridge between a tempo traveller and a minibus. It suits wedding guests, office teams and tuition-class trips of sixteen to eighteen people. It can enter many roads that a full coach cannot. The quote depends on distance, duty hours, air conditioning and whether it returns the same day.
+# Traveller body or minibus body?
+Some 20 seaters are long tempo travellers and others are minibuses. A minibus usually gives easier standing room; a traveller is simpler to park. Ask for the model and year.
+? How many people should I book a 20 seater for?
+= Sixteen to eighteen is comfortable for a day trip. Use all twenty seats only for short distances with light bags.
+
+@ /taxi/vehicles/26-seater-tempo-traveller-on-rent | - | escapes | 26 seater
+T 26 Seater Tempo Traveller or Minibus on Rent in Thane
+H 26 seats, | one departure time
+D 26 seater traveller or minibus on rent in Thane and Mumbai: when to choose it, space for bags, loading time and what changes the price.
+A Choose a 26 seater for twenty to twenty-four people on a day trip, wedding transfer or office outing. At this size loading becomes the hidden delay: a group that boards at one place can leave on time, while six pickups can cost an hour. Share a passenger list and one coordinator’s number.
+# Reduce the pickup points
+Two well-lit main-road stops are better than collecting people home by home. Send every passenger the pin and the vehicle number.
+? What is the difference between a 26 seater and a 30 seater?
+= Mostly luggage and aisle space. If you have twenty-four people with overnight bags, the larger vehicle is more relaxed.
+
+@ /taxi/vehicles/30-seater-bus-on-rent | - | village | 30 seater
+T 30 Seater Bus on Rent in Mumbai: What Decides the Price
+H 30 seater bus on rent, | priced the honest way
+D What decides the price of a 30 seater bus on rent in Mumbai: kilometres, garage distance, hours, permits, season, parking and tolls.
+A The price of a 30 seater bus depends on the total kilometres including the run from and back to the garage, the number of duty hours, season, AC, tolls, parking and permits. That is why an online “starting from” figure rarely matches the final bill. Give one clear itinerary to get a useful quote.
+# The garage kilometres
+If the bus is parked in Bhiwandi and you board in Vasai, the empty run may be charged. Ask where the bus is based; a nearer one can be cheaper at the same rate.
+# Compare quotes line by line
+Match included kilometres, extra-kilometre rate, driver allowance and night charge. The lowest headline price often leaves one of them out.
+? Is 30 seats enough for 30 people?
+= Yes for a short trip with small bags. For an overnight trip, keep a few seats free or choose the next size.
+
+@ /taxi/vehicles/40-seater-bus-on-rent | - | team | 40 seater
+T 40 Seater Bus on Rent in Mumbai for Picnics and Events
+H 40 seater bus, | big group, simple plan
+D 40 seater bus on rent in Mumbai, Thane and Vasai-Virar for picnics, company events and wedding guests, with access and price advice.
+A A 40 seater bus suits thirty-two to thirty-eight people with day bags. Before booking, check the road at both ends: low wires, sharp turns, weight limits and parking matter more than the highway in between. For hill stations and village roads, two smaller vehicles may be the better choice.
+# Send photos of the venue road
+A photograph of the last turn and the gate can prevent a bus from reversing half a kilometre with your guests watching.
+# Head counts
+Count people at every halt, by name and not by guess. One coordinator at the front door and one at the back keeps it quick.
+? Can a 40 seater bus enter Matheran or small beach lanes?
+= Matheran does not allow private motor vehicles in town. Beach lanes vary, so confirm the parking point first.
+
+@ /taxi/vehicles/50-seater-bus-on-rent | - | escapes | 50 seater
+T 50 Seater Bus on Rent in Mumbai: Price, Permits, Tips
+H 50 seater bus on rent, | from quote to departure
+D 50 seater bus on rent in Mumbai with driver: price factors, permits, entry restrictions, luggage hold and a checklist for organisers.
+A A 50 seater coach gives the lowest cost per person when it is nearly full. Hire is worked out from kilometres, days, coach type, permits, tolls and parking. City roads may restrict heavy vehicles at certain hours, so the pickup time must be planned with the operator and not only with your guests.
+# Organiser’s checklist
+- Final head count three days before
+- Written route and halt list
+- Vehicle number and both drivers’ names for long trips
+- Emergency exit clear and first-aid kit on board
+? Is a 50 seater bus toll-free when entering Mumbai?
+= The entry toll waiver is for light motor vehicles. Do not assume it covers a full-size private coach; ask for the charge in the quote.
+
+@ /taxi/vehicles/sleeper-bus-on-rent | - | village | Sleeper
+T Sleeper Bus on Rent in Mumbai: Overnight Group Travel
+H Sleeper bus on rent, | arrive after a night’s rest
+D Sleeper bus on rent in Mumbai for weddings, tours and pilgrimages: berth count, safety checks, two drivers and when a seater is better.
+A A sleeper bus is useful when a group must cover several hundred kilometres overnight and start its programme in the morning. Count berths, not bus length, and ask how double berths will be shared. For a trip of only four or five hours, a push-back seater coach is usually easier.
+# Safety questions to ask
+Locate the emergency exits and extinguisher before departure, keep the aisle free of bags, and ask whether two drivers are assigned for the night run.
+# Older passengers
+Upper berths require climbing. Reserve lower berths for them before friends begin choosing places.
+? Can I hire a full sleeper bus for a wedding?
+= Yes, subject to availability. Give the exact number of men, women, couples and children, because berth sharing changes the capacity.
+
+@ /taxi/vehicles/innova-crysta-on-rent-with-driver | - | team | Innova
+T Innova Crysta on Rent with Driver in Mumbai and Thane
+H Innova Crysta with driver, | and why families ask for it
+D Innova Crysta on rent with driver in Mumbai, Thane and Navi Mumbai: seating, bags, outstation comfort, per-km pricing and alternatives.
+A An Innova Crysta with driver is a favourite for families because the middle row is roomy and the ride stays steady on highways. It is ideal for four to six people with luggage. Quotes are usually per kilometre with a daily minimum for outstation travel, or a fixed hour-and-kilometre package in the city.
+# Six or seven seats?
+Six-seat versions have two separate middle chairs, easier for older travellers. Seven-seat versions have a bench and carry one more person. Say which you need.
+# If a Crysta is not available
+A Hycross or another large MPV can do the same work. An Ertiga costs less but gives less room, particularly for bags.
+? What is the Innova Crysta price per km in Mumbai?
+= It changes by operator, season and distance. Ask for the per-kilometre rate together with minimum daily kilometres, driver allowance and tolls, or the number alone means little.
+
+@ /taxi/vehicles/ertiga-on-rent-with-driver | - | village | Ertiga
+T Ertiga on Rent with Driver: 7 Seater Cab for Families
+H Ertiga with driver, | the sensible seven-seater
+D Ertiga on rent with driver in Palghar, Vasai, Thane and Mumbai: how many adults fit, luggage limits and when to pay more for an Innova.
+A An Ertiga is a good-value cab for four to five adults with bags, or six on a short trip. It has seven seats including the driver, so it carries six passengers. With the last row in use, luggage space becomes small. For long highway days with six adults, an Innova-size vehicle is worth considering.
+# The bag test
+With the third row up, plan for soft bags only. With it folded, there is room for airport suitcases but seats for just four passengers.
+? How many passengers are allowed in an Ertiga cab?
+= Six passengers and the driver in a standard seven-seat Ertiga. A child also needs a proper seat.
+
+@ /taxi/vehicles/sedan-taxi-with-driver | - | escapes | Sedan
+T Sedan Taxi with Driver: Dzire-Class Cab for Outstation
+H A sedan with driver, | enough for most trips
+D Book a sedan taxi with driver for airport and outstation trips. See real boot space, passenger comfort and when an SUV is unnecessary.
+A A compact sedan is usually the most economical comfortable cab for one to three people. It handles airport runs and highway trips well, with room for about two large suitcases. Four adults can travel, but three in the back for five hours is tiring. Taxis on CNG may have less boot space, so ask.
+# The CNG cylinder question
+Many taxis carry a CNG cylinder in the boot. If you have two check-in bags, request a photo of the open boot.
+? Is a sedan fine for monsoon roads?
+= On main highways, yes. For flooded lanes, rough resort roads or hill villages, higher ground clearance helps.
+
+@ /taxi/vehicles/suv-with-driver-on-rent | - | fort | SUV
+T SUV on Rent with Driver Near Mumbai, Thane and Palghar
+H SUV with driver, | for roads that are not perfect
+D SUV on rent with driver in Mumbai, Thane and Palghar: which type to ask for, seating, ground clearance, hill trips and luggage.
+A “SUV” can mean a small five-seater, a seven-seat family car or a rugged vehicle. Tell us the job instead: number of people, bags and the worst road on the route. For farm stays, fort bases and monsoon trips, ground clearance matters. For airport drops, cabin and boot space matter more.
+# Do you need four-wheel drive?
+Rarely. Most resorts and fort villages can be reached by two-wheel-drive vehicles in dry months. No taxi should be driven onto a beach.
+? Which SUV is best for six people?
+= Look for a model with a usable third row and ask to keep luggage light. An MPV such as an Innova is often more comfortable than a taller SUV.
+
+@ /taxi/vehicles/sedan-vs-suv-taxi | - | team | Compare
+T Sedan vs SUV Taxi: Which Is Better for Outstation Trips?
+H Sedan or SUV? | Decide in one minute
+D Sedan or SUV taxi for an outstation trip? Compare people, bags, road, comfort and cost with simple examples from Mumbai and Palghar.
+A Take a sedan for up to three adults on good roads. Take a seven-seater for four or more adults, large bags, small children or an older parent who dislikes stepping down into a low seat. Upgrade for a clear reason; a higher vehicle does not reach faster in Ghodbunder traffic.
+# Three examples
+- **Couple, Vasai to Pune:** sedan.
+- **Parents, two children and pram to the airport:** seven-seater.
+- **Three friends to a village near Jawhar in July:** SUV.
+? Is an SUV safer than a sedan taxi?
+= Condition, seat belts, tyres and careful driving matter more than body shape. Check those first.
+
+@ /taxi/vehicles/bus-or-tempo-traveller-by-group-size | - | escapes | Group size
+T Which Vehicle for 6, 10, 15, 25 or 50 People?
+H How many people? | Here is the vehicle
+D Find the right taxi, tempo traveller or bus for 6, 8, 10, 15, 20, 25, 35 or 50 people, including space for luggage and older travellers.
+A For six people, book an Innova-size vehicle. For seven to eleven, a 12-seat traveller; for twelve to fifteen, a 17 seater; for sixteen to twenty-four, a 20 or 26 seater; for twenty-five to thirty-eight, a minibus or 40 seater; above that, a full coach. Go up one size for overnight bags.
+# The one-size-up rule
+Every overnight passenger needs roughly one seat plus one bag. Vehicles are sold by seats and rarely by bags, which is why groups end up with suitcases in the aisle.
+# Awkward numbers
+Seven people is the hardest group: one too many for most cabs, small for a traveller. Compare a traveller with one SUV plus an app cab.
+? Which vehicle is best for 10 people?
+= A 12 seater tempo traveller with light luggage, or a 17 seater if everyone has a suitcase.
+
+@ /taxi/vehicles/ac-vs-non-ac-bus | - | village | Comfort
+T AC or Non-AC Bus for a Group Trip? Cost and Comfort
+H AC or non-AC? | Think about noon
+D AC versus non-AC bus hire for picnics, weddings and school trips near Mumbai: comfort, cost, monsoon use and ghat roads explained.
+A Choose AC for trips between March and June, wedding clothes, highway dust and older passengers. Non-AC can be fine for a short winter picnic or an early departure. Ask when the AC will be switched off: some operators limit it while parked or on steep ghats, and that should be agreed before payment.
+# Monsoon catch
+A non-AC bus with closed windows becomes stuffy in heavy rain. For a July outing, AC is useful even when the weather is cool.
+? Does AC increase bus rent?
+= Usually yes, because of the vehicle type and fuel. Compare the total trip amount and not only the rate per kilometre.
+
+@ /taxi/vehicles/wheelchair-and-senior-citizen-taxi | - | team | Easy travel
+T Taxi for Senior Citizens and Wheelchair Users: What to Ask
+H Travelling with a wheelchair | or an older parent
+D Booking a taxi for a senior citizen or wheelchair user near Mumbai: seat height, folding chairs, waiting time, stops and hospital trips.
+A Say at booking whether the wheelchair folds and whether the passenger can move to a car seat. A standard cab can carry many folding chairs, but it is not a vehicle with a ramp. For older parents, a mid-height car with separate middle seats is often easier than a very tall SUV.
+# Measure two things
+Give us the folded size of the chair and the height the passenger can step up. It is more helpful than asking for a “big car”.
+# Plan the journey around breaks
+Ask for clean toilet halts at known places and keep medicines in the cabin, not under suitcases in the boot.
+? Do you have wheelchair-ramp vehicles?
+= These are limited and must never be assumed. Tell us the need in advance and we will check, or say clearly if we cannot arrange one.
+
+@ /taxi/navi-mumbai/bus-on-rent-in-navi-mumbai | - | team | Bus hire
+T Bus on Rent in Navi Mumbai: Offices, Colleges, Weddings
+H Bus on rent in Navi Mumbai, | sector by sector
+D Bus on rent in Navi Mumbai for Mahape and Belapur offices, colleges, weddings and Pune or Lonavala outings, with pickup planning tips.
+A For a bus in Navi Mumbai, begin with the pickup list by node, not by passenger name. Airoli, Vashi, Nerul, Belapur, Kharghar and Panvel form a line, so stops in the right order save time. For Pune-side trips, start in the north and finish at Panvel; for Mumbai trips, do the reverse.
+# Good pickup spots
+Railway station forecourts look convenient but are crowded and restricted. Wide service roads or sector grounds nearby are easier for a coach.
+? Can we hire a bus for daily staff transport in Navi Mumbai?
+= Yes. Share shift times, head count by node and working days, so that the route can be priced for the month.
+
+@ /taxi/mumbai/bus-on-rent-in-mumbai | - | escapes | Bus hire
+T Bus on Rent in Mumbai with Driver: Sizes and Booking
+H Bus on rent in Mumbai, | without ten phone calls
+D Bus on rent in Mumbai with driver for weddings, picnics, offices and tours. Compare sizes, access limits and details needed for a quote.
+A To hire a bus in Mumbai, share the date, first pickup, last drop, passenger count, halts and return time. We suggest a size and check availability with operators. Private buses with drivers come from about 20 seats to full coaches. City lanes, parking and heavy-vehicle hours often decide which size is practical.
+# Local wedding or outstation tour?
+For a local function, you are mainly paying for hours. For a tour, kilometres and nights matter more. Ask for the right type of quote from the start.
+# Finding a public bus instead
+If you simply want a BEST bus near you, use a maps or transit app. This page is about hiring an entire bus.
+? What is the minimum booking for a bus in Mumbai?
+= Operators usually set minimum hours or kilometres, and these differ. We will state the minimum in your quote.
+
+@ /taxi/thane/tempo-traveller-on-rent-in-thane | - | team | Traveller
+T Tempo Traveller on Rent in Thane West and East
+H Tempo traveller on rent in Thane, | ready for the ghats
+D Tempo traveller on rent in Thane with driver for Nashik, Shirdi, Lonavala and weddings. Compare 12, 17, 20 and 26 seats before booking.
+A Thane is well placed for tempo traveller trips to Shirdi, Nashik, Igatpuri and Lonavala. Most groups choose between 12, 17, 20 and 26 seats. Share the real head count, number of bags and pickup points. Ghodbunder Road societies should agree on one meeting place outside the gate to avoid an hour of collecting people.
+# Popular trip styles
+- Shirdi and Trimbakeshwar over one or two days
+- A Karjat or Igatpuri resort drop and pickup
+- Wedding guests between Thane station and the hall
+? How early should I book a tempo traveller in Thane?
+= For a normal weekend, a week is sensible. For Diwali, Christmas or wedding dates, book as soon as the plan is fixed.
+
+@ /taxi/guides/how-to-book-a-taxi-on-whatsapp | - | village | Booking
+T How to Book a Taxi on WhatsApp: Message to Copy
+H Book a taxi on WhatsApp | with one good message
+D Copy this WhatsApp message to book a taxi or bus faster. It covers the pickup, time, passengers, bags, return and fare confirmation.
+A Send everything in one message: name, pickup pin, destination, date, reporting time, passengers, bags and one-way or return. Then ask for the vehicle type, total fare, included kilometres, tolls and driver allowance in writing. This avoids most booking mistakes and gets you a useful reply sooner than “Hi, taxi available?”
+# Copy and fill this
+- Pickup: building, landmark and map pin
+- Drop: full address and any stops
+- Date and time: include AM or PM
+- People and bags: adults, children, large suitcases
+- Trip: one-way, same-day return or number of nights
+# Before you say confirmed
+Read the date and time back. For a 12:30 am pickup, write both days, such as “Friday night, Saturday 12:30 am”.
+? How do I book a taxi by phone?
+= Use the call button on this page. Keep the destination, time and head count ready, and ask for the final details on WhatsApp too.
+
+@ /taxi/guides/outstation-taxi-fare-calculation | - | escapes | Fares
+T How Is Outstation Taxi Fare Calculated? Simple Example
+H How an outstation fare | is really calculated
+D Learn how outstation taxi fares work: per-km rate, minimum kilometres, driver allowance, toll, parking and garage distance, with a sum.
+A An outstation return fare is usually the billable kilometres multiplied by the rate, plus driver allowance, tolls, parking and permits. Billable kilometres are the greater of actual distance and the daily minimum. So a short two-day trip may be charged for more kilometres than you actually drive.
+# A sample sum, not our price
+Suppose the minimum is 300 km a day, the trip is two days and you drive 420 km. Billing uses 600 km. At an imaginary ₹10 per kilometre, that is ₹6,000 before tolls and allowances.
+# Why garage distance matters
+Some operators count from their garage and not from your home. Ask for the counting point in writing.
+? Which is better, per-km or fixed fare?
+= A fixed fare is easier for a simple drop. A per-km fare suits a tour with changing stops, provided the minimum and extras are clear.
+
+@ /taxi/guides/one-way-vs-round-trip-taxi | - | escapes | One way
+T One Way or Round Trip Taxi: Which One Is Cheaper?
+H One way or round trip? | Check the driver’s return
+D One-way or round-trip taxi: when each is cheaper, why some one-way fares look high, and which questions to ask before you confirm a cab.
+A A one-way taxi is best when you are not returning within a day or two and the operator can find a passenger back. A round trip is better for same-day visits and places with few taxis. On lesser-used routes, a one-way price may include the driver’s empty return.
+# The village rule
+From a big city you can easily find another cab. From a beach village or hill resort in the evening, you may not. Keep the car if the return matters.
+? Can I change one-way to round trip later?
+= Only if the driver and vehicle are free. Ask before the trip starts and agree the revised fare.
+
+@ /taxi/guides/toll-tax-taxi-mumbai-thane-palghar | - | village | Tolls
+T Who Pays Toll in a Taxi? Mumbai, Thane and Palghar Guide
+H Who pays the toll? | Settle it before the barrier
+D Taxi toll guide for Mumbai, Thane, Palghar and Navi Mumbai: entry point waiver, Atal Setu, expressways, FASTag and what to ask.
+A The passenger normally pays tolls, either inside a fixed fare or as an extra. Light motor vehicles do not pay at Mumbai’s five city entry points, a waiver in place since 14 October 2024. Highways, Atal Setu and the Mumbai–Pune Expressway are separate and still have their own charges.
+# FASTag does not mean free
+FASTag only pays automatically. If toll is extra in your booking, ask the driver for the FASTag message or the receipt at the end.
+# Buses are different
+The Mumbai entry waiver is for light vehicles. A full-size coach may be charged, so organisers should include it in the budget.
+? Is toll included in taxi fare?
+= Sometimes. The only safe answer is the one written in your quote: “toll included” or “toll extra”.
+
+@ /taxi/guides/driver-allowance-night-charge | - | village | Charges
+T Driver Allowance and Night Charge in Taxi: What Is Fair?
+H Driver allowance | and night charge, explained
+D What is driver allowance, night charge, waiting charge and extra kilometre in a taxi bill? Learn when each may apply before you book.
+A Driver allowance covers the driver’s food and basic costs on an outstation duty. A night charge pays for driving during agreed late hours. They are different, and a trip may have both. There is no single amount for every operator, so ask for the figure, the hours and whether it applies per night or per trip.
+# Four lines to get in writing
+- Allowance per day
+- Hours that count as night
+- Free waiting time and the charge after it
+- Extra-kilometre rate
+# Where the driver sleeps matters
+On an overnight trip, ask whether your hotel has a driver room. A rested driver is a safety matter, not a luxury.
+? Is a driver tip compulsory?
+= No. A tip is your choice and separate from allowance.
+
+@ /taxi/guides/early-morning-night-taxi | - | escapes | Night cab
+T Early Morning and Late Night Taxi: Book It the Right Way
+H The 3 am taxi | that actually arrives
+D Need a taxi at 3 am or late at night in Palghar, Vasai, Thane or Mumbai? Follow this timeline for confirming the driver and vehicle.
+A For an early-morning or late-night taxi, book during the previous day and get the driver’s name, number and vehicle registration before you sleep. Call once at night and again when you wake. Share a pin, because security gates and house numbers are hard to read in the dark.
+# A simple timeline
+1. Afternoon: confirm fare and reporting time.
+2. Before sleeping: call the driver, not only the office.
+3. One hour before: check that the car has started.
+4. Fifteen minutes before: bring bags to the gate.
+# Keep one alternative
+Know the first train or an app-cab option. You will probably not need it, but it removes panic.
+? Is there a taxi near me at night?
+= Send your live location on WhatsApp or call. Availability at night differs by area, so an advance booking is much safer than searching at the last minute.
+
+@ /taxi/guides/taxi-safety-checklist | - | team | Safety
+T Is This Taxi Safe? A 2-Minute Check Before You Ride
+H Two minutes | before you get in
+D A two-minute taxi safety check: number plate, driver, belts, tyres, live location and night travel tips for women and families.
+A Match the number plate and driver name with your booking before opening the door. Check for a commercial yellow plate, working seat belts and reasonable tyres. Share live location with someone at home. If the car or driver is different and nobody informed you, do not board; call the booking number first.
+# Emergency numbers
+Dial 112 for India’s single emergency response number. Keep your phone charged and in your hand, not in the boot bag.
+# If the driver is sleepy
+Ask to stop at a lit food plaza or fuel station. Tea is not a cure for exhaustion. A longer halt or replacement driver is the right answer.
+? How can I check whether a taxi is commercial?
+= Commercial passenger vehicles usually have a yellow plate with black letters; electric commercial vehicles have a green plate with yellow letters.
+
+@ /taxi/guides/interstate-taxi-permit | - | escapes | Permits
+T Taxi Permit for Gujarat, Goa or Daman: What to Ask
+H Crossing a state border | in a taxi
+D Going from Maharashtra to Gujarat, Goa, Daman or Silvassa by taxi? Understand permits, border tax and what to confirm with the driver.
+A A taxi leaving Maharashtra needs authorisation valid for the other state or union territory. The operator, not the passenger, should arrange it. Your job is to disclose the full route before booking and ask whether permit cost is included. Do not accept a private white-plate car for paid travel.
+# Border towns are easy to miss
+Vapi and Umbergaon are in Gujarat. Daman and Silvassa are in a union territory. A Dahanu day trip can cross a border without anyone thinking of it as interstate travel.
+? Do passengers need an e-pass to enter Gujarat or Goa?
+= Not for ordinary travel by an Indian resident. Carry photo identity, and check for temporary restrictions if there is unusual news.
+
+@ /taxi/guides/taxi-cancellation-refund | - | village | Cancel
+T Taxi Cancellation: Advance, Refund and Changed Plans
+H Plans changed? | Cancel without a fight
+D How to handle taxi cancellation, advance payment, delays and flight changes. Questions to ask before you pay for a cab or a bus.
+A Before paying an advance, ask three questions: how much is refundable, until what time, and what happens if the operator cancels. Save the answer on WhatsApp. Buses and wedding dates often have stricter terms because the vehicle turns away other work. Tell the driver about a delay as soon as you know.
+# Flight delayed or cancelled
+Send the airline’s message immediately. A driver who has not left can be moved more easily than one already waiting in airport parking.
+? Should I pay the full taxi fare in advance?
+= A reasonable advance can be normal for outstation trips and buses. Avoid full payment to an unknown person, and check the receiver’s name before you send money.
+
+@ /taxi/guides/hourly-car-rental-with-driver | - | team | Hourly
+T Car with Driver for 4, 8 or 12 Hours: How It Works
+H A car for the day, | not for one drop
+D Hourly car rental with driver in Mumbai, Thane and Vasai-Virar: how 8-hour packages work, extra charges and when they save money.
+A An hourly package gives you a car, a driver, a time limit and a kilometre limit. A common format is eight hours and eighty kilometres. It suits shopping, meetings, hospital visits or a city tour with several stops. If either limit is crossed, extra charges apply, so ask for both extra-hour and extra-kilometre rates.
+# When the clock starts
+It may start at your gate or at the garage. This single detail can use up an hour in Mumbai traffic.
+# When separate cabs are cheaper
+If you have only two stops with a four-hour gap, two app rides may cost less than keeping a car parked.
+? Can I take an hourly cab outside the city?
+= Only if agreed. Crossing city limits may change it to an outstation rate.
+
+@ /taxi/guides/monthly-car-with-driver | - | team | Monthly
+T Monthly Car with Driver: Office and Family Travel Plan
+H Monthly car with driver, | planned like a routine
+D Monthly car with driver in Thane, Mumbai, Navi Mumbai and Palghar: route, days, backup car, leave, overtime and written terms.
+A A monthly car makes sense when the same journey happens most working days or a family member needs regular help. Write down days, hours, kilometres, parking, overtime and a backup plan. Compare the monthly figure with your actual number of trips, not with thirty days of imagined use.
+# Do a one-week trial
+A trial week shows whether the driver knows the gates, how long traffic really takes and whether your timings are realistic.
+# Backup clause
+Ask what happens when the driver is ill or the car is in service. A phone number is not a backup; an agreed replacement is.
+? Can two colleagues share a monthly cab?
+= Yes, when both pickups lie on one route. Decide who waits for whom and how the cost is split before starting.
+
+@ /taxi/guides/wedding-guest-transport | - | village | Wedding
+T Wedding Bus and Car Hire: Move Guests Without Chaos
+H Move wedding guests | without missing the muhurat
+D Plan wedding cars, tempo travellers and buses in Thane, Vasai, Palghar and Mumbai: guest list, shuttle timing and return trips.
+A Start with the muhurat and count backwards. Put guests into three groups: those who need a station pickup, those staying at hotels and those who come on their own. One bus running two timed shuttles can replace several cars. Give the family’s oldest members a separate car that can leave at any time.
+# The return is harder than the arrival
+People arrive together but leave in small waves. Plan an early return after dinner, a second one and one last car for the family.
+# One person, one phone
+Appoint someone who is not in the photographs. The bride’s brother is rarely free to direct a bus.
+? How many buses are needed for 100 wedding guests?
+= Not everyone needs a seat at once. After removing self-drive guests, two 40 seaters or one coach with two shuttle runs may be enough.
+
+@ /taxi/guides/school-college-picnic-bus | - | escapes | School trip
+T School and College Picnic Bus Hire: Safety Checklist
+H A school picnic bus | parents can trust
+D School and college picnic bus hire near Mumbai: seat every child, check documents, plan halts and prepare a clear parent message.
+A Give each student a seat; do not calculate with three children on two seats. Ask the operator for fitness, permit, insurance and driver details, and carry a printed student list. A shorter destination with a relaxed return is better than a famous one that brings children home at midnight.
+# What to tell parents
+Send the vehicle number, teachers’ names, departure, last halt and expected return. Update once when the bus leaves for home.
+# Near water
+Beaches and waterfalls need a clear no-entry rule and adult supervision. A driver cannot be counted as a supervisor.
+? How many teachers should go with a school bus?
+= Follow your school or education department rule. Younger groups need more adults, including someone at each door during boarding.
+
+@ /taxi/guides/staff-transport-boisar-tarapur-midc | - | team | Staff bus
+T Staff Bus and Cab Hire for Boisar and Tarapur MIDC
+H Staff transport for Tarapur, | shift after shift
+D Staff bus, SUV and cab hire for factories in Boisar and Tarapur MIDC: route planning, shift timing, night duty and backup vehicles.
+A For staff transport at Tarapur MIDC, map employees by village and shift before choosing vehicles. A half-empty 40 seater may cost more than a smaller bus and one SUV. The quote should cover working days, waiting, night duty, diesel changes, replacement vehicles and the exact plant gate.
+# Shift change planning
+Many units release workers at similar times. Moving your reporting time by fifteen minutes can keep the bus out of the worst queue.
+# Records to maintain
+Keep driver details, vehicle papers and a daily boarding list. For women on night shifts, follow the labour-law transport requirements that apply to your unit.
+? Can we begin with a one-month contract?
+= Ask for a trial month with agreed performance points: arrival time, absences, cleanliness and backup response.
+
+@ /taxi/guides/hospital-visit-taxi | - | team | Hospital
+T Taxi for Hospital Visit from Palghar, Dahanu or Virar
+H A taxi for hospital day, | not an ambulance
+D Taxi for hospital visits from Palghar, Dahanu and Virar to Mumbai or Thane: waiting car, patient comfort, papers and emergency warning.
+A A taxi is suitable for a stable patient going to an appointment, test or discharge. It is not suitable for chest pain, stroke signs, serious injury or breathing difficulty: call 108 or 112 for an ambulance. For planned visits, keep the car waiting because consultation and test times are uncertain.
+# The front-seat bag
+Keep reports, prescriptions, insurance card, water and a change of clothes with you. The driver may have to park far away with the boot locked.
+# After a procedure
+Ask the hospital whether the patient may sit upright for the full journey. If not, a taxi is the wrong vehicle.
+? Which number should I call for an ambulance in Maharashtra?
+= Call 108 for the emergency ambulance service. You can also dial 112 for general emergencies.
+
+@ /taxi/guides/monsoon-taxi-travel | - | b-hero | Monsoon
+T Monsoon Taxi Travel near Mumbai: When to Go or Wait
+H Monsoon by road: | when to go, when to wait
+D Monsoon taxi travel tips for Mumbai, Thane and Palghar: waterlogging, highway potholes, high tide, ghats and safe trip changes.
+A In the monsoon, check the India Meteorological Department warning and local traffic police before leaving. On a red-alert day, postpone leisure trips. For flights and hospital visits, leave much earlier and tell the driver to avoid flooded underpasses. No fare or booking is worth driving into moving water.
+# Three local trouble patterns
+- Heavy rain at high tide drains slowly in low-lying Mumbai areas.
+- Potholes appear quickly on truck routes such as Ghodbunder Road.
+- Fog and stones can slow Jawhar and Nashik-side ghats.
+# If the car stalls in water
+Do not keep restarting it. Move people to safety first and call for help from higher ground.
+? Is it safe to go to a waterfall by taxi in July?
+= The road may be fine while the waterfall is not. Follow police and forest bans, and never enter a stream during rain.

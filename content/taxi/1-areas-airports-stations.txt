@@ -1,0 +1,436 @@
+@ /taxi | hub | escapes | Taxi
+T Taxi, SUV and Bus Booking: Palghar to Mumbai and Beyond
+H Taxi, SUV or bus, | booked on one call
+D Book a taxi, SUV, tempo traveller or bus in Palghar, Dahanu, Vasai-Virar, Mira Bhayandar, Thane, Mumbai and Navi Mumbai by call or WhatsApp.
+A MOTX arranges taxis, SUVs, tempo travellers and buses with drivers across Palghar, Dahanu, Vasai-Virar, Mira Bhayandar, Thane, Mumbai and Navi Mumbai. Call or send a WhatsApp message with your pickup point, destination, date, time and number of passengers. We check which vehicle is available and confirm the fare before you travel.
+# What to send us
+- Exact pickup point, with a landmark or map pin
+- Destination and any stops
+- Date, reporting time and whether you need a return
+- Number of passengers, large bags, children and older travellers
+? How do I get a taxi near me in Palghar, Thane or Mumbai?
+= Call or WhatsApp MOTX with your live location and destination. We check for a driver near you and tell you the vehicle, fare and expected arrival before you confirm.
+? Can I book a bus or tempo traveller as well?
+= Yes. Tell us the group size and route, and we will suggest a vehicle with the right number of seats.
+
+@ /taxi/palghar | hub | village | Palghar
+T Taxi in Palghar: Station, Kelva, Boisar and Airport Cabs
+H A taxi in Palghar, | from station to seaside
+D Need a taxi in Palghar? Book a car, SUV or bus for the station, Kelva, Boisar, Manor, Jawhar, Mumbai Airport or an outstation trip.
+A You can book a taxi in Palghar by calling or messaging MOTX with your pickup point and destination. Common trips run from the railway station to Kelva, Satpati, Boisar and Manor, and further to Mumbai Airport, Thane, Nashik and Surat. For early trains and flights, book the evening before.
+# Where people travel from Palghar
+Palghar town sits on the Western Railway line, while the Mumbai–Ahmedabad highway runs inland through Manor. Almost every long road trip starts with the Palghar–Manor stretch, so allow for it when you judge the time.
+
+The coast is a different direction: Kelva, Mahim and Satpati are short local trips, best booked with a return because empty cars are harder to find near the beaches in the evening.
+? Is there a taxi near Palghar railway station?
+= Shared and private autos wait near the station for local trips. For a car or SUV, call ahead with your train name and arrival time so the driver can meet you.
+
+@ /taxi/dahanu | hub | beach | Dahanu
+T Taxi in Dahanu: Cabs for Bordi, Mahalaxmi and Mumbai
+H A taxi in Dahanu, | for the beach and beyond
+D Book a taxi in Dahanu for Dahanu Road station, Bordi beach, Mahalaxmi temple, Vapi, Daman, Mumbai Airport and outstation family trips.
+A MOTX arranges taxis in Dahanu for station pickups, Bordi and Gholvad, Mahalaxmi temple, Vapi, Daman and longer trips to Mumbai or Nashik. Share your train time or hotel location on WhatsApp. Dahanu is close to the Gujarat border, so tell us early if your route leaves Maharashtra, because the car must carry the right permit.
+# Know the two Dahanus
+Dahanu Road is the railway station and the busy market side. Dahanu Beach and the old town lie to the west. The highway is well inland, reached at Charoti. Saying which side you are on saves a wrong pickup.
+? Can I get a cab from Dahanu to Gujarat?
+= Yes, trips to Vapi, Daman and Surat are possible with a vehicle that has the correct interstate permit. Mention the state when you book.
+
+@ /taxi/vasai-virar | hub | fort2 | Vasai
+T Taxi in Vasai-Virar: Local, Airport and Outstation Cabs
+H A taxi in Vasai-Virar, | east or west
+D Book a taxi, SUV or bus in Vasai, Nalasopara, Naigaon and Virar for airports, Mumbai stations, Jivdani temple, Vasai Fort and outstation trips.
+A For a taxi in Vasai, Nalasopara, Naigaon or Virar, send MOTX your location, side of the railway line and destination. We arrange cars and larger vehicles for airport drops, long-distance railway stations, temple visits, weddings and outstation travel. East or west matters here: crossing the tracks at a busy hour can take longer than the next several kilometres.
+# East side, west side
+The highway is on the east. From Vasai West, Nalasopara West or Virar West, your car must cross a railway bridge first. For a flight, add that crossing to your plan instead of measuring from the highway.
+? Is there a taxi near me in Virar at night?
+= Night pickups can be arranged when a driver is available. Book before evening where you can, and share a live location instead of only a building name.
+
+@ /taxi/mira-bhayandar | hub | team | Mira Road
+T Taxi in Mira Road and Bhayandar: Cab and Bus Booking
+H A taxi in Mira Bhayandar, | without the station rush
+D Book a taxi, SUV, tempo traveller or bus in Mira Road, Bhayandar and Kashimira for airports, Thane, Mumbai, Gorai and outstation trips.
+A MOTX arranges taxis from Mira Road, Bhayandar and Kashimira to Mumbai’s airports and stations, Thane, Navi Mumbai and outstation cities. Send your building gate or a map pin, the destination and the number of people. Kashimira junction, where Ghodbunder Road meets the highway, decides most journey times from here.
+# Pick the right meeting point
+For large groups, a coach often cannot turn inside society lanes. A pickup on Mira Bhayandar Road or near Kashimira is faster than moving a bus through parked cars.
+? Can a bus pick us up inside our society in Mira Road?
+= Sometimes, if the gate and turning space allow it. Send a photo of the entrance; otherwise we will suggest a main-road pickup close by.
+
+@ /taxi/thane | hub | escapes | Thane
+T Taxi in Thane: Airport, Outstation and Group Cabs
+H A taxi in Thane, | for every direction
+D Book a taxi, SUV or bus in Thane for Mumbai and Navi Mumbai airports, Nashik, Pune, Shirdi, Palghar and day trips in the hills.
+A Thane is one of the easiest places to start a road trip: the Eastern Express Highway leads to Mumbai, the Nashik highway goes north-east, Ghodbunder Road goes west and the Belapur Road goes to Navi Mumbai. MOTX arranges cars, SUVs and buses for all four directions. Call or WhatsApp your location and plan.
+# Tell us which part of Thane
+Thane West stretches from the station to Gaimukh on Ghodbunder Road. A pickup in Kasarvadavali and one in Kopri can need different routes and very different start times, even for the same flight.
+? Which airport is better from Thane, Mumbai or Navi Mumbai?
+= Choose by flight first. By road, Mumbai Airport is usually simpler from central Thane, while Navi Mumbai Airport suits Kalwa, Airoli and the Belapur Road side.
+
+@ /taxi/mumbai | hub | team | Mumbai
+T Taxi in Mumbai: Local, Outstation, SUV and Bus Booking
+H A taxi in Mumbai, | arranged before you step out
+D Book a taxi, SUV, tempo traveller or bus in Mumbai for airports, railway stations, weddings, day trips and outstation travel by call or WhatsApp.
+A MOTX arranges pre-booked taxis, SUVs, tempo travellers and buses in Mumbai. For a short hop across the city, a black-and-yellow taxi or app cab is often the quickest choice. A pre-booked car makes more sense for a fixed flight, several stops, a family with luggage, a whole day out or travel beyond the city.
+# When to book ahead
+Book ahead for very early departures, groups of more than four, long weekends and Ganeshotsav, when good outstation vehicles are taken first.
+? How can I find a bus near me in Mumbai for a group?
+= For public buses, use BEST’s app or a map app. For a private bus with a driver, send MOTX your date, route and head count.
+
+@ /taxi/navi-mumbai | hub | escapes | Navi Mumbai
+T Taxi in Navi Mumbai: Vashi, Panvel, Airport and Pune
+H A taxi in Navi Mumbai, | from Airoli to Panvel
+D Book a taxi or bus in Vashi, Nerul, Belapur, Kharghar and Panvel for both airports, Pune, Lonavala, Alibaug and Mumbai trips.
+A MOTX arranges taxis across Navi Mumbai, from Airoli and Vashi to Kharghar and Panvel. It is a strong starting point for Pune, Lonavala and Alibaug because you avoid crossing Mumbai first. Give your sector number as well as the node: Sector 10 exists in several places, and drivers do go to the wrong one.
+# The new airport has changed local trips
+Navi Mumbai International Airport at Ulwe has been handling flights since 25 December 2025. Check your ticket for the airport code: NMI is Navi Mumbai and BOM is Mumbai.
+? Which code is Navi Mumbai Airport?
+= NMI. Mumbai’s Chhatrapati Shivaji Maharaj International Airport is BOM.
+
+@ /taxi/mumbai-airport | hub | escapes | Airport
+T Mumbai Airport Taxi to Any City: Outstation Cabs by State
+H Mumbai Airport to anywhere | in India, by road
+D Outstation taxi from Mumbai Airport to Pune, Goa, Gujarat, Shirdi, Bengaluru, Delhi and more, with real distances, stops and days needed.
+A You can book an outstation taxi from Mumbai Airport to almost any city in India that has a road connection. Trips up to about 500 kilometres usually fit in a day. Longer ones need a night halt or a second driver, and for the farthest cities a connecting flight is often cheaper and quicker. Pick your city below for the road plan.
+# Before you land
+Message us the flight number, terminal, passenger count, bags and final address. T1 and T2 have separate pickup areas and are not next door to each other, so check the terminal on your ticket.
+? Can I get a taxi from Mumbai Airport to another state?
+= Yes. The car needs a valid permit for the states on the route, so tell us the destination when booking and not after pickup.
+
+@ /taxi/vehicles | hub | team | Vehicles
+T Which Vehicle to Book: Sedan, SUV, Traveller or Bus
+H The right vehicle | for your group
+D Compare sedans, seven-seaters, SUVs, tempo travellers, minibuses and coaches by real seating, luggage space, road type and comfort.
+A Choose by people and bags together, not by seats alone. A sedan suits three or four, a seven-seater works best for five or six with luggage, a tempo traveller for roughly nine to fifteen, and a minibus or coach for bigger groups. These guides explain the trade-offs before you book.
+
+@ /taxi/guides | hub | village | Travel smart
+T Taxi Booking Guides: Fares, Tolls, Safety and Planning
+H Book a cab | without surprises
+D Plain answers on taxi fares, tolls, night travel, permits, cancellations, group trips and safe booking in Mumbai, Thane and Palghar.
+A These guides explain how outstation and local cab booking works: what goes into a fare, which charges to ask about, how to check a car and driver, and how to plan for weddings, school trips, hospital visits and the monsoon.
+
+@ /taxi/palghar/palghar-to-mumbai-airport | palghar>bom | escapes | Palghar
+T Palghar to Mumbai Airport Taxi: Distance, Time and Tips
+H Palghar to Mumbai Airport, | without missing the flight
+D Palghar to Mumbai Airport by taxi: road distance, how early to leave, the Manor and Versova bridge bottlenecks, and when the train is better.
+A A Palghar to Mumbai Airport taxi normally goes through Manor, joins the Mumbai–Ahmedabad highway and enters the city at Dahisar. The two places to respect are Ghodbunder junction and the Western Express Highway after Dahisar. For a morning flight, leaving before the city wakes up is the simplest protection.
+# Plan backwards from the terminal
+Start with the time your airline wants you at the terminal, take off the traffic allowance below, then take off thirty minutes more for a fuel stop or a slow truck lane. That gives you the pickup time.
+# When the train wins
+If you have one bag and a daytime flight, a train to Andheri and a short auto or cab can beat the road. With three suitcases, small children or a 5 am check-in, a door-to-door car is worth it.
+? What time should I leave Palghar for a 9 am domestic flight?
+= Aim to reach by about 7 am. Many travellers would leave around 4 am, which allows a comfortable margin for the highway.
+
+@ /taxi/palghar/palghar-to-navi-mumbai-airport | palghar>nmi | escapes | Palghar
+T Palghar to Navi Mumbai Airport Taxi (NMI): Route Guide
+H Palghar to Navi Mumbai Airport, | the long way done right
+D Palghar to Navi Mumbai Airport by taxi: distance, the Ghodbunder and Thane–Belapur route, timing advice and how to avoid the wrong airport.
+A From Palghar, the usual road to Navi Mumbai Airport uses the Ahmedabad highway, Ghodbunder Road, Thane and the Thane–Belapur side. It crosses several busy commuter areas, so it is more sensitive to the clock than its distance suggests. Travel very early, or leave a wide margin.
+# Check the code first
+NMI is Navi Mumbai and BOM is Mumbai. They are far enough apart that a mistake usually costs the flight. Send us a picture of the ticket if you are unsure.
+# Peak hours to avoid
+The Ghodbunder and Kalwa stretches carry school, office and truck traffic together. A mid-morning departure from Palghar often meets less trouble than one timed to cross Thane at office hours.
+? Is there a direct train from Palghar to Navi Mumbai Airport?
+= Do not count on a direct service. Rail journeys generally involve changes, which is why families with bags often prefer a car.
+
+@ /taxi/dahanu/dahanu-to-mumbai-airport | dahanu>bom | beach | Dahanu
+T Dahanu to Mumbai Airport Taxi: Drive Time and Pickup Plan
+H Dahanu to Mumbai Airport, | from the last stop on the local
+D Dahanu to Mumbai Airport cab guide: highway access at Charoti, travel time, sensible breaks, and what to do for early international flights.
+A A cab from Dahanu to Mumbai Airport goes inland to Charoti, then south on the Mumbai–Ahmedabad highway. The first part is a two-way road, so night driving is slower than the map suggests. For an international departure, many families prefer to leave after dinner and wait at the airport over risking the morning traffic.
+# A break that costs little time
+Highway food stops around Manor make a natural halfway pause. Take it early in the trip. A break just before Dahisar puts you into the queue you were trying to avoid.
+# Orchard-country luggage
+Travellers from Dahanu and Gholvad often carry fruit boxes. Check the airline’s rules first and tell us the number of boxes, because they fill a sedan boot quickly.
+? Can I take the train from Dahanu to the airport?
+= Yes, suburban and longer-distance trains run towards Mumbai, with Andheri the usual stop for the airport. It suits light luggage and daytime flights.
+
+@ /taxi/dahanu/dahanu-to-navi-mumbai-airport | dahanu>nmi | beach | Dahanu
+T Dahanu to Navi Mumbai Airport Taxi: Is It Worth It?
+H Dahanu to Navi Mumbai Airport, | before you book that flight
+D Flying from NMI and living in Dahanu? See the road distance, the slow parts, and when a flight from Mumbai or Surat makes more sense.
+A Dahanu to Navi Mumbai Airport is a long cross-region drive through Charoti, Manor, Ghodbunder and Thane. Compare flights before choosing it: Mumbai Airport is on the same highway and closer, and Surat may suit some domestic trips. If NMI has the best flight, book the car with a generous buffer.
+# Compare the whole cost
+A cheaper ticket from NMI can lose its advantage once you add extra kilometres and hours on the road. Ask us for both airport fares before you buy the ticket.
+# Best departure window
+Try to pass Ghodbunder and Thane before about 7 am or after the morning rush has cleared. For an evening flight, avoid reaching Thane between 5 and 9 pm.
+? Which airport is closest to Dahanu?
+= It depends on your exact starting point and flight. Mumbai, Surat and Daman-side options are worth comparing, but Mumbai has far more scheduled flights.
+
+@ /taxi/palghar/boisar-to-mumbai-airport | boisar>bom | team | Boisar
+T Boisar to Mumbai Airport Taxi for Tarapur MIDC Travellers
+H Boisar to Mumbai Airport, | after the shift or before the meeting
+D Boisar to Mumbai Airport taxi for families and Tarapur MIDC visitors: route, timing, invoices, shift traffic and shared pickups explained.
+A Cabs from Boisar to Mumbai Airport use the Chilhar road to reach the highway, then continue south through Manor. Factory shift changes and heavy vehicles slow the first section, so a pickup just before a shift ends is better than one just after it. Company travellers can ask for trip details needed for reimbursement.
+# For plant visitors and auditors
+Send the factory gate number and the name on your entry pass. Drivers may have to wait outside the gate, so agree the waiting arrangement before the meeting begins.
+# Two colleagues, two flights
+Sharing works when the flights are within about two hours. Beyond that, the first traveller’s safety margin turns into a very long wait for the second.
+? Can a company book regular airport cars from Boisar?
+= Yes. Share the usual dates, gate locations, passenger count and billing details, and ask for a quote covering the month.
+
+@ /taxi/vasai-virar/virar-to-mumbai-airport | virar>bom | escapes | Virar
+T Virar to Mumbai Airport Taxi: Time, Route and Night Pickup
+H Virar to Mumbai Airport, | bags and all
+D Virar to Mumbai Airport by cab: distance, how long to allow from Virar West, night pickups, and when the local train is the smarter choice.
+A A Virar to Mumbai Airport taxi reaches the highway on the east side, crosses the creek near Ghodbunder and follows the Western Express Highway. From Virar West you must first cross the railway. In light traffic the drive is simple. At office hours a local train to Andheri can be faster for one person with a small bag.
+# Virar West needs a head start
+Agashi, Arnala and Bolinj residents should add the time taken to reach the east side. Measure from your gate, not from Virar station.
+# Late-night flights
+Overnight, trains thin out and a pre-booked car becomes far more practical. Keep the driver’s number, not only the booking message, in case the building network is weak.
+? How early should I leave Virar for an international flight?
+= Work back from a terminal arrival about three hours before departure, then add the peak-hour drive time given on this page.
+
+@ /taxi/vasai-virar/vasai-to-mumbai-airport | vasai>bom | fort2 | Vasai
+T Vasai to Mumbai Airport Taxi: Distance and When to Leave
+H Vasai to Mumbai Airport, | bridge by bridge
+D Vasai to Mumbai Airport taxi guide with road distance, creek bridge delays, terminal tips and pickup advice for Vasai East and West.
+A From Vasai, airport cabs join the highway on the east, cross the Vasai creek and continue through Dahisar and Borivali. There is no quick parallel road when the creek crossing is blocked, so the time buffer matters more than the choice of driver. Check traffic an hour before pickup and be ready to leave early.
+# T1 or T2?
+Tell the driver the terminal at the start. T1 at Santacruz and T2 at Sahar are approached differently, and correcting it late can mean a slow U-turn.
+# Travelling as a family of five
+Five people with check-in bags rarely fit well in a sedan. A seven-seater with the last row partly folded is the practical minimum.
+? How far is Vasai from Mumbai Airport?
+= The road distance from Vasai Road station is listed on this page. Add the extra distance if you live near Vasai Fort or Arnala.
+
+@ /taxi/vasai-virar/vasai-virar-to-navi-mumbai-airport | vasai>nmi | escapes | Vasai
+T Vasai-Virar to Navi Mumbai Airport Taxi: Route and Timing
+H Vasai-Virar to Navi Mumbai Airport, | through Thane
+D How to reach Navi Mumbai Airport from Vasai, Nalasopara and Virar by taxi: Ghodbunder route, distance, bottlenecks and safe departure times.
+A The practical route from Vasai-Virar to Navi Mumbai Airport is the Ahmedabad highway, Ghodbunder Road, Thane and then the Thane–Belapur side towards Ulwe. Going through Mumbai and Atal Setu can work at certain hours, but it adds a toll. Let live traffic decide on the day.
+# Two routes, one decision point
+The choice is made at Ghodbunder junction: left for Thane or straight for Dahisar. Ask the driver to check both routes there, because changing your mind later is expensive in time.
+# Going to receive someone
+Use the airport’s live arrivals page and leave when the flight takes off, not when it lands, if it is a short domestic hop.
+? Should I take Atal Setu from Vasai to Navi Mumbai Airport?
+= Only when Thane is badly blocked and the Western Express Highway is moving. It usually means more city driving and the bridge toll.
+
+@ /taxi/mira-bhayandar/mira-road-to-mumbai-airport | mira>bom | team | Mira Road
+T Mira Road to Mumbai Airport Taxi: Fare Factors and Time
+H Mira Road to Mumbai Airport, | the short trip that can run long
+D Mira Road and Bhayandar to Mumbai Airport by taxi: distance, peak-hour delays, Dahisar traffic, terminal choice and metro alternatives.
+A Mira Road to Mumbai Airport is a short distance with a wide range of journey times. The queue at Dahisar and the slow stretch through Borivali and Goregaon decide the trip. For office-hour flights, allow about double the clear-road time. App cabs work well by day; pre-book for early mornings and big families.
+# One small habit that helps
+Ask the driver to reach ten minutes early and load the bags before the final check of passports and tickets. Most late starts happen at the gate, not on the highway.
+# Bhayandar West pickups
+Allow extra time to come across from Bhayandar West to the highway, particularly in the evening market hours.
+? Do cars pay toll at Dahisar?
+= Light motor vehicles have been exempt at Mumbai’s five entry toll points since 14 October 2024. Buses and trucks follow different rules.
+
+@ /taxi/mira-bhayandar/mira-road-to-navi-mumbai-airport | mira>nmi | escapes | Mira Road
+T Mira Road to Navi Mumbai Airport Taxi: Best Road to Take
+H Mira Road to Navi Mumbai Airport, | via Ghodbunder
+D Mira Road and Bhayandar to Navi Mumbai Airport by cab: Ghodbunder versus Atal Setu, distances, timing and tips for early departures.
+A For most Mira Road and Bhayandar travellers, Ghodbunder Road to Thane and then the Belapur Road is the natural way to Navi Mumbai Airport. Ghodbunder has long-running roadworks and heavy trucks, so check it on the day. The alternative through Mumbai and Atal Setu is smoother late at night but longer.
+# When the longer road is better
+If Ghodbunder is at a standstill, a moving highway through the city can still win. Compare arrival times, not kilometres, and agree who pays the bridge toll before changing route.
+# Meeting point
+Kashimira side pickups reach Ghodbunder Road quickly. From Mira Road East interiors, ten minutes of internal traffic is normal.
+? How long does Mira Road to Navi Mumbai Airport take?
+= See the estimate on this page. It varies sharply with Ghodbunder Road traffic, so treat the upper figure as your planning time.
+
+@ /taxi/thane/thane-to-mumbai-airport | thane>bom | team | Thane
+T Thane to Mumbai Airport Taxi: T1, T2, Time and Route
+H Thane to Mumbai Airport, | which road today?
+D Thane to Mumbai Airport taxi guide: Eastern Express Highway, JVLR and other links compared, with distance, T1 and T2 tips and timing.
+A Thane to Mumbai Airport cabs take the Eastern Express Highway and then cross west by one of the link roads, such as JVLR or the Santacruz–Chembur side. The right crossing changes by the hour. T2 is usually easier from Thane than T1. Allow a real buffer in the evening, when all the links fill together.
+# From Ghodbunder Road
+If you live beyond Manpada, reaching the Eastern Express Highway is a journey of its own. Some drivers may prefer to go around by Dahisar. Ask for the reason, then follow live traffic.
+# For parents receiving students
+International arrivals can take an hour or more to clear immigration and baggage. Agree the waiting charge beforehand so there is no hurry at the gate.
+? Is T2 closer to Thane than T1?
+= T2 is generally the simpler terminal to reach from Thane because it is on the Sahar side. Always go by the terminal printed on your ticket.
+
+@ /taxi/thane/thane-to-navi-mumbai-airport | thane>nmi | escapes | Thane
+T Thane to Navi Mumbai Airport Taxi: Route via Belapur Road
+H Thane to Navi Mumbai Airport, | straight down Belapur Road
+D Thane to Navi Mumbai Airport by cab: Kalwa or Airoli, Palm Beach or Belapur Road, distance and the time to allow before your flight.
+A A Thane to Navi Mumbai Airport taxi usually crosses to the Belapur Road through Kalwa or Airoli and runs south to Ulwe. Kalwa is shorter from the station but slows down badly at peak time. From Mulund or Kopri, Airoli bridge can be easier. The airport code to look for is NMI.
+# Which part of Thane are you in?
+- **Kalwa and Vitava:** go directly down Belapur Road.
+- **Kopri and Naupada:** compare Kalwa with Airoli.
+- **Ghodbunder Road:** add time to come through the city first.
+# Drop-off
+Follow the airport’s departure signs, not only the map pin. Access roads in Ulwe are still changing and phone maps can lag behind.
+? Are there buses from Thane to Navi Mumbai Airport?
+= Bus services in the region are being expanded, so check TMT and NMMT for the current timetable. A cab is simpler when you have heavy bags or odd hours.
+
+@ /taxi/navi-mumbai/navi-mumbai-to-mumbai-airport | vashi>bom | team | Vashi
+T Navi Mumbai to Mumbai Airport Taxi from Vashi and Kharghar
+H Navi Mumbai to Mumbai Airport, | across the creek
+D Vashi, Nerul, Belapur, Kharghar and Panvel to Mumbai Airport by taxi: distance, the Vashi bridge, Chembur links and how early to leave.
+A From Navi Mumbai, cabs to Mumbai Airport cross Vashi bridge, pass Mankhurd and Chembur, and use the Santacruz–Chembur link. Airoli bridge is an option for Airoli, Rabale and Ghansoli. The bridge itself is seldom the problem; the signals and merges after Mankhurd are.
+# Vashi or Airoli bridge?
+Use Vashi from Nerul, Belapur, Kharghar and Panvel. Use Airoli when starting north of Koparkhairane or when Mankhurd is blocked.
+# Did you mean NMI?
+Since the new airport opened, some Navi Mumbai residents have flights from both. Read the code each time, including for the return flight.
+? Do I pay toll at Vashi when going by taxi?
+= Light motor vehicles are exempt at the Vashi entry point. A bus or other heavy vehicle may be charged.
+
+@ /taxi/navi-mumbai/mumbai-airport-to-navi-mumbai-airport | bom>nmi | escapes | Transfer
+T Mumbai Airport to Navi Mumbai Airport Taxi: BOM to NMI
+H BOM to NMI, | when your flights use two airports
+D Changing from Mumbai Airport to Navi Mumbai Airport? See the road distance, the time to leave between flights and how to arrange the taxi.
+A Mumbai Airport and Navi Mumbai Airport are separate airports on opposite sides of the creek. A taxi between them can use the Vashi route or Atal Setu. If your flights are on separate tickets, leave a very wide gap: you must land, collect bags, cross the city, check in again and pass security.
+# A sensible gap
+For two domestic flights on separate tickets, five to six hours is a cautious plan. For an international arrival, allow more for immigration and bags. A same-day meeting between flights is a poor idea.
+# Which route?
+Vashi avoids the sea bridge toll. Atal Setu can be the better road when Chembur or Mankhurd is slow, though the approach through the city still takes time.
+? Is there a free transfer between Mumbai and Navi Mumbai airports?
+= Do not assume so. Ask your airline before travel; otherwise plan and pay for your own transport.
+
+@ /taxi/mumbai/south-mumbai-to-navi-mumbai-airport | csmt>nmi | escapes | Atal Setu
+T South Mumbai to Navi Mumbai Airport Taxi via Atal Setu
+H South Mumbai to Navi Mumbai Airport, | over the sea
+D Fort, Colaba, Byculla or Sewri to Navi Mumbai Airport by taxi: Atal Setu route, toll, distance and when the Vashi road is still useful.
+A Atal Setu makes Navi Mumbai Airport surprisingly practical from South Mumbai. Cabs join the bridge at Sewri and come down on the Ulwe side. In 2026 the car toll was ₹250 one way, with a return ticket of ₹375 reported. The concession was due for review at the end of December 2026, so confirm the current rate.
+# Getting to Sewri is the real trip
+From Colaba and Cuffe Parade, use the Eastern Freeway if it is moving. From Worli and Lower Parel, the cross-town roads to Sewri can take longer than the bridge.
+# Rules on the bridge
+Two-wheelers, autos and slow vehicles are not allowed, and stopping for photographs is not permitted. Your driver should never agree to a selfie halt.
+? How much is Atal Setu toll for a car?
+= It was ₹250 for a single trip during 2026 under a government concession. Check the MMRDA rate before travel because the concession is reviewed yearly.
+
+@ /taxi/mumbai/south-mumbai-to-mumbai-airport | csmt>bom | team | Airport
+T South Mumbai to Mumbai Airport Taxi: Fort and Colaba Guide
+H South Mumbai to the airport, | sea link or Eastern Freeway
+D Colaba, Fort or Churchgate to Mumbai Airport by taxi: Coastal Road and Sea Link or the Eastern Freeway, plus timing for T1 and T2.
+A From South Mumbai, taxis to the airport can go up the west side by the Coastal Road and Bandra–Worli Sea Link, or up the east by the Eastern Freeway. West is usually natural for T1 and east is worth checking for T2. A black-and-yellow taxi is easy by day; a pre-booked SUV helps with many bags.
+# Hotel pickups
+Porches at older hotels in Fort and Colaba are tight. Ask reception where a large vehicle may stop, particularly for a tempo traveller.
+# Paying for the sea link
+Ask whether the sea link toll is included. A driver may choose a slower free road unless you say you prefer the link.
+? Is the metro useful for Mumbai Airport?
+= Yes, for light luggage. Metro Line 3 connects South Mumbai with the airport area, but check the last train and the walk to your terminal.
+
+@ /taxi/dahanu/dahanu-road-station-taxi | - | beach | Dahanu
+T Dahanu Road Station Taxi: Pickup for Beach and Temple
+H Dahanu Road station, | and what comes next
+D Taxi from Dahanu Road station to Dahanu Beach, Bordi, Gholvad and Mahalaxmi temple, with pickup tips and return trip advice.
+A Dahanu Road is the station for Dahanu town, the beach, Bordi, Gholvad and Mahalaxmi temple. Autos serve nearby places. Book a car if you are a family, want several stops or plan to return after dark. Send your train number and coach so the driver knows when and where to look.
+# Local or express?
+Suburban trains from Mumbai end here and are cheap but long. Some express trains also stop. Check the exact stop list, as many fast trains pass through without halting.
+# Three trips, three kinds of car
+For Dahanu Beach, an auto is enough. Bordi and Gholvad are nicer in a car with the windows down. Mahalaxmi temple is inland near the highway, so ask for a waiting return.
+? Do autos go from Dahanu Road station to Bordi?
+= Yes, autos and local buses work on that road, though frequency falls in the evening. Fix the return before you settle down at the beach.
+
+@ /taxi/palghar/palghar-station-taxi | - | village | Palghar
+T Palghar Railway Station Taxi: Kelva, Manor and Town Cabs
+H Palghar station, | and the last few kilometres
+D Get a taxi from Palghar railway station to Kelva, Satpati, Manor or the district offices, with advice on autos, trains and night pickup.
+A Palghar station is the district’s main rail stop for government offices, colleges and the coast. Autos are fine for town and nearby villages. A pre-booked taxi helps for Manor resorts, factory visits, wedding venues or several people with bags. Tell us whether you will come out on the east or west side.
+# District office visitors
+Government offices are away from the station, and closing times are firm. If your work may need two offices or photocopies in between, keep the vehicle on an hourly basis.
+# Highway resorts
+Many resorts write “Palghar” in their address but are actually near Manor on the highway. Check the pin: a different railway station or a direct car may suit you better.
+? Which station should I use for Kelva Beach?
+= Kelve Road is the closest station by name and has local services. Palghar has more trains and transport. Choose by the train you can catch.
+
+@ /taxi/palghar/boisar-station-taxi | - | team | Boisar
+T Boisar Station Taxi for Tarapur MIDC and Guest Houses
+H Boisar station, | the gate to Tarapur
+D Taxi from Boisar railway station to Tarapur MIDC, TAPS colony, Chinchani beach and hotels, for engineers, auditors and families.
+A Boisar is the railway station for Tarapur MIDC, the atomic power station township and Chinchani beach. Industrial visitors should send the company name, plot number and gate, because many plants have more than one entrance. For meetings in several units, a car for the day is better than a chain of autos.
+# What plant visitors often forget
+- Safety shoes and photo identity
+- The contact person’s phone number
+- A cut-off time for leaving the plant before the evening shift rush
+# An hour to spare?
+Chinchani beach is close enough for a short evening visit. Check the tide and do not drive onto the sand.
+? Is Tarapur the same as Boisar?
+= They are neighbouring places. Boisar is the railway station and main town, and Tarapur gives its name to the industrial area and power station.
+
+@ /taxi/vasai-virar/virar-station-taxi | - | fort2 | Virar
+T Virar Station Taxi: East, West, Jivdani and Arnala Rides
+H Virar station, | choose your side first
+D Virar station taxi tips: which exit to use for Jivdani temple, Arnala, Global City and the highway, plus group and late-night pickups.
+A At Virar station, decide the side before you call a cab. Use the east for Jivdani temple and the highway. Use the west for Arnala, Agashi, Bolinj and Global City. A driver waiting on the wrong side may need a long loop to reach you, although you can cross by the footbridge in a few minutes.
+# Crowded hours
+Evening trains arrive full and the station roads clog with autos. Walk a short distance to a clear landmark and share that pin.
+# Groups for Jivdani
+On Sundays and during Navratri, set one meeting point for the way back. Phones often fail to connect in thick crowds.
+? Which side of Virar station is Jivdani temple on?
+= The east side. The hill is visible from much of Virar East.
+
+@ /taxi/vasai-virar/vasai-to-bandra-terminus | vasai>bdts | team | Vasai
+T Vasai to Bandra Terminus Taxi: Catch Your Train on Time
+H Vasai to Bandra Terminus, | not Bandra station
+D Vasai to Bandra Terminus by taxi: road distance, the difference from Bandra local station, time buffers and luggage advice for long trains.
+A Bandra Terminus is a separate long-distance station from Bandra’s suburban station, and the mix-up makes people miss trains. From Vasai, a taxi takes you to the terminus entrance with your luggage. By local train you must get down at Bandra or Khar and cover the last bit by footbridge or auto.
+# Check Borivali first
+Many northbound long-distance trains from Bandra Terminus also stop at Borivali, and some at Vasai Road or Virar. Boarding there could save the whole city drive. Your ticket must allow that boarding point.
+# Buffer
+For a train there is no late check-in desk. Aim to be on the platform thirty minutes before departure.
+? Is Bandra Terminus the same as Bandra station?
+= No. They are close but have separate platforms and entrances. Tell the driver “Bandra Terminus” in full.
+
+@ /taxi/vasai-virar/virar-to-ltt-kurla | virar>ltt | team | Virar
+T Virar to LTT Kurla Taxi for Long-Distance Trains
+H Virar to LTT, | the cross-city train run
+D Virar to Lokmanya Tilak Terminus by cab: distance, the slow east-west crossing, best time to leave and what to do with heavy luggage.
+A Lokmanya Tilak Terminus, or LTT, is in the Kurla–Tilak Nagar area on the Central side of Mumbai. From Virar, a cab must come down the west and then cross east, which is the unpredictable part. Leave early for daytime trains. With large bags, a car avoids two local trains and a crowded change.
+# Why not the usual local?
+You can go by Western line and change towards the Harbour or Central side, but stairs and rush-hour coaches are difficult with four suitcases or an elderly parent.
+# Last kilometre
+Lanes near LTT are narrow and full of autos. If the queue stops moving close to the terminus, unloading at a safe legal point and walking may be quicker.
+? What is the full form of LTT?
+= Lokmanya Tilak Terminus. It is often called Kurla Terminus, but it is not the same place as Kurla suburban station.
+
+@ /taxi/thane/thane-to-ltt-kurla | thane>ltt | team | Thane
+T Thane to LTT Taxi: Kurla Terminus Drop with Luggage
+H Thane to LTT, | short, straight and still risky
+D Thane to Lokmanya Tilak Terminus taxi: distance, Eastern Express Highway timing, entrance tips and trains you may board at Thane instead.
+A Thane to LTT is mostly a straight run down the Eastern Express Highway. The delay comes at the end, around Chembur and Tilak Nagar. Before booking, check whether your train stops at Thane or Kalyan, because many Central Railway trains do, and boarding nearby could remove the drive altogether.
+# Change your boarding point properly
+IRCTC permits a boarding-point change within its rules and time limits. Do it before you travel, as simply turning up at another station can put your berth at risk.
+# Families with bedding and boxes
+Tell us if you are shifting house or carrying cartons. A passenger car is not a goods vehicle, and a roof carrier may be needed.
+? Do trains from LTT stop at Thane?
+= Many do, but not all. Check your own train number on the railway enquiry site.
+
+@ /taxi/mira-bhayandar/mira-road-to-mumbai-central | mira>bct | team | Mira Road
+T Mira Road to Mumbai Central Taxi for Rajdhani and Express
+H Mira Road to Mumbai Central, | or simply Borivali?
+D Mira Road to Mumbai Central by cab: distance, timing, luggage and why boarding at Borivali may save you an hour in city traffic.
+A A taxi from Mira Road to Mumbai Central runs through most of the western suburbs, so an evening train needs an early start. First check Borivali: many Western Railway express trains stop there, and it is far closer to Mira Road. Choose Mumbai Central if your train skips Borivali or you want extra time to settle luggage.
+# Coming back at dawn
+Several overnight trains reach in the early morning. A pre-booked car is easier than bargaining outside with sleeping children.
+# Bus passengers
+Mumbai Central also has a large MSRTC bus depot. Tell the driver whether you need the railway station or the depot gate.
+? Is Mumbai Central the same as CSMT?
+= No. Mumbai Central is on the Western line and CSMT is on the Central line. They are different termini.
+
+@ /taxi/palghar/palghar-to-mumbai-central | palghar>bct | team | Palghar
+T Palghar to Mumbai Central Taxi: Hospital and Train Trips
+H Palghar to Mumbai Central, | with someone to look after
+D Palghar to Mumbai Central by taxi for hospital visits, trains and family trips, with distance, rest stops, parking and return planning.
+A People from Palghar go to the Mumbai Central area for trains, Nair Hospital, government work and shopping. For a healthy solo traveller the train is quicker and cheaper. A taxi earns its price when a patient, an older parent or bulky luggage is involved, or when the day includes several stops.
+# For a hospital day
+Ask for a car that waits, keep reports in hand luggage and save the driver’s number on two phones. Outpatient queues are unpredictable, so do not promise an exact return time.
+# Parking
+Street parking is scarce here. The driver may wait some distance away; call fifteen minutes before you are ready.
+? Is there a direct train from Palghar to Mumbai Central?
+= Some long-distance trains stop at both. Others run to Bandra Terminus or Dadar, so check the train’s final station.
+
+@ /taxi/dahanu/dahanu-to-borivali | dahanu>borivali | beach | Dahanu
+T Dahanu to Borivali Taxi: Price Factors, Time and Route
+H Dahanu to Borivali, | door to door
+D Dahanu to Borivali by cab for families, students and shopping trips: distance, highway time, one-way or return and train comparison.
+A Dahanu to Borivali is the most common gateway trip into Mumbai’s suburbs. The local train is good value for one or two people. A cab becomes sensible for four people sharing, wedding clothes, a medical visit or a home shift with bags. Ask for one-way and same-day return quotes together, as the difference may be small.
+# Avoid the wrong evening
+On Sundays, weekend traffic returns to Mumbai along the same highway. Start back after lunch or wait until late evening.
+# A useful multi-stop plan
+Put time-fixed work first, such as a doctor’s appointment, and shopping last. It keeps bags out of the car during the rest of the day.
+? Is a one-way taxi from Dahanu cheaper than a return?
+= Not always. The driver may return empty, so a one-way fare can include part of that cost. Compare both.
+
+@ /taxi/thane/thane-to-panvel-station | thane>panvel | escapes | Panvel
+T Thane to Panvel Station Taxi for Konkan and Goa Trains
+H Thane to Panvel, | where Konkan trips begin
+D Thane to Panvel railway station by taxi: distance, Belapur Road or bypass, timing for Konkan and Goa trains, and night pickup advice.
+A Panvel is an important stop for trains to Konkan, Goa, Kerala and other southern places. A cab from Thane goes down through Navi Mumbai or uses the Mumbra bypass side. Choose Panvel when your train does not stop at Thane, or when you want a less hectic boarding point than LTT.
+# Festival rush
+Before Ganeshotsav, Konkan-bound crowds are heavy at Panvel station and on the highway. Book the car as soon as the train ticket is confirmed.
+# Which entrance?
+Ask someone to check whether your platform is easier from old Panvel or New Panvel. The two sides feel close on foot and far by car.
+? Is the trans-harbour local an option?
+= Yes. Direct suburban trains link Thane and Panvel and are excellent by day with light luggage.
