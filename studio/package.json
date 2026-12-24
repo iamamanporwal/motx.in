@@ -1,0 +1,19 @@
+{
+  "name": "motx-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.21" },
+  "scripts": {
+    "dev": "sanity dev",
+    "check": "sanity schema validate",
+    "deploy": "sanity deploy"
+  },
+  "dependencies": {
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
+  }
+}

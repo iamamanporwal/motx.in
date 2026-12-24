@@ -1,0 +1,511 @@
+/* MOTX design system
+   The layout is written in the coordinates of the approved artwork:
+     >= 960px  design2.png / blog.png, 1024 units wide
+     560-959   design1.png, 887 units wide
+     < 560     design1 composition, with type held at readable sizes
+   --u is one artwork unit. Inside .home, --x/--y are read straight off the artwork,
+   and --t/--l are the top/left of the containing box. */
+
+@font-face { font-family: Display; src: url(/fonts/display.woff2) format("woff2"); font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 0% }
+@font-face { font-family: DisplayI; src: url(/fonts/display-italic.woff2) format("woff2"); font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 0% }
+@font-face { font-family: Title; src: url(/fonts/title-italic.woff2) format("woff2"); font-display: swap; ascent-override: 75%; descent-override: 25%; line-gap-override: 0% }
+@font-face { font-family: Text; src: url(/fonts/text.woff2) format("woff2"); font-weight: 400 700; font-display: swap; ascent-override: 78%; descent-override: 22%; line-gap-override: 0% }
+@font-face { font-family: Label; src: url(/fonts/label.woff2) format("woff2"); font-weight: 800; font-display: swap }
+/* Only the few Devanagari words used on English pages: 3 KB each */
+@font-face { font-family: DevaMin; src: url(/fonts/deva-min.woff2) format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0900-097F }
+@font-face { font-family: DevaMin; src: url(/fonts/deva-min-bold.woff2) format("woff2"); font-weight: 800; font-display: swap; unicode-range: U+0900-097F }
+/* Full Devanagari, requested by Hindi pages only */
+@font-face { font-family: Deva; src: url(/fonts/deva.woff2) format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0900-097F, U+200C-200D, U+25CC }
+@font-face { font-family: Deva; src: url(/fonts/deva-bold.woff2) format("woff2"); font-weight: 800; font-display: swap; unicode-range: U+0900-097F, U+200C-200D, U+25CC }
+
+:root {
+  --bg: #020101; --cream: #fbeedb; --soft: #f1e5d3; --dim: #c9bca9; --yellow: #fccf3b; --red: #ef3a2d; --teal: #17a79f;
+  --tag: #f6bd1b; --orange: #f26f38; --wa: #04614b; --rule: #efe3d1;
+  --u: calc(min(100vw, 1440px) / 1024);
+  --deva: DevaMin;
+  color-scheme: dark; -webkit-text-size-adjust: 100%; text-size-adjust: 100%;
+}
+:root:lang(hi) { --deva: Deva }
+*, ::before, ::after { box-sizing: border-box }
+html { background: var(--bg); scroll-behavior: smooth }
+body, h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0 }
+ul, ol { list-style: none }
+i, em { font-style: normal }
+body { background: var(--bg); color: var(--soft); font: 400 17px/1.5 Text, var(--deva), Georgia, serif; overflow-x: hidden }
+a { color: inherit; text-decoration: none }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px }
+img, svg, picture { display: block }
+picture img { width: 100%; height: 100%; object-fit: cover }
+.skip { position: absolute; left: -999px; top: 0; z-index: 9; background: var(--yellow); color: #000; padding: 12px 18px }
+.skip:focus { left: 0 }
+.site { width: 100%; max-width: 1440px; margin: 0 auto; position: relative; overflow: clip }
+
+/* ── voices ── */
+.hd { font-family: Display, var(--deva), Georgia, serif; font-weight: 400; color: var(--cream) }
+.hi-i { font-family: DisplayI, var(--deva), Georgia, serif; font-weight: 400; color: var(--cream) }
+h3 { font-family: Title, var(--deva), Georgia, serif; font-weight: 400; color: var(--cream); letter-spacing: .015em }
+:lang(hi) .hd, :lang(hi) .hi-i, :lang(hi) h3, .deva { font-weight: 800 }
+:lang(hi) h3 { letter-spacing: 0 }
+.sw { display: block; background: currentColor; -webkit-mask: url(/img/swoosh.webp) 0 0/100% 100% no-repeat; mask: url(/img/swoosh.webp) 0 0/100% 100% no-repeat }
+.red { color: var(--red) } .teal { color: var(--teal) } .yellow { color: var(--yellow) }
+.tag { display: inline-block; background: var(--tag); color: #120a02; font: 800 11px/1.55 Label, var(--deva), sans-serif; letter-spacing: .13em; text-transform: uppercase; padding: 0 .85em; white-space: nowrap }
+.tag.or { background: var(--orange) }
+:lang(hi) .tag { letter-spacing: .02em }
+.arrow { width: .8em; height: .8em; flex: none }
+.ln { display: block }
+.txt { display: block; color: var(--soft) }
+.cta { display: inline-flex; align-items: center; gap: .42em; color: var(--cream); white-space: nowrap; position: relative }
+.cta::after { content: ""; position: absolute; left: 0; right: -.2em; bottom: 0; height: max(1.5px, .09em); background: var(--cream); transition: transform .2s; transform-origin: 0 }
+@media (hover: hover) {
+  .cta:hover::after { transform: scaleX(.8) }
+  .nav a:hover, .fnav a:hover, .legal a:hover, .home a:hover h3, .mini:hover h3, .toc a:hover { color: var(--yellow) }
+}
+
+/* ── postcard tickets: perforated ends, punched notches, dashed tear line ── */
+.tickets { display: flex; flex-wrap: wrap; gap: 12px }
+.ticket {
+  --s: 4px; --stub: 3.1em; --n: 7px;
+  display: inline-flex; align-items: center; min-height: 50px; padding: 0 calc(var(--s) * 2.4) 0 0; position: relative;
+  background: #fdf0d6; color: #1a0f08; font: 600 18px/1.12 Text, var(--deva), Georgia, serif;
+  -webkit-mask:
+    radial-gradient(circle var(--s) at 0 50%, #0000 96%, #000) 0 0/51% calc(var(--s) * 3) repeat-y,
+    radial-gradient(circle var(--s) at 100% 50%, #0000 96%, #000) 100% 0/51% calc(var(--s) * 3) repeat-y;
+  mask:
+    radial-gradient(circle var(--s) at 0 50%, #0000 96%, #000) 0 0/51% calc(var(--s) * 3) round repeat-y,
+    radial-gradient(circle var(--s) at 100% 50%, #0000 96%, #000) 100% 0/51% calc(var(--s) * 3) repeat-y;
+}
+@supports (mask-composite: intersect) {
+  .ticket {
+    mask:
+      radial-gradient(circle var(--n) at var(--stub) 0, #0000 96%, #000) 0 0/100% 100% no-repeat,
+      radial-gradient(circle var(--n) at var(--stub) 100%, #0000 96%, #000) 0 0/100% 100% no-repeat,
+      radial-gradient(circle var(--s) at 0 50%, #0000 96%, #000) 0 0/100% calc(var(--s) * 3) no-repeat round,
+      radial-gradient(circle var(--s) at 100% 50%, #0000 96%, #000) 0 0/100% calc(var(--s) * 3) no-repeat round;
+    mask-composite: intersect;
+  }
+}
+.ticket::before { content: ""; position: absolute; inset: 4px calc(var(--s) * 1.9); border: 1px solid currentColor; opacity: .38 }
+.ticket i { width: var(--stub); align-self: stretch; display: grid; place-items: center; flex: none; border-right: 2px dashed color-mix(in srgb, currentColor 65%, transparent); margin: 9px 0 }
+.ticket .ico { width: 1.55em; height: 1.55em; margin-left: .2em }
+.ticket span { flex: 1; text-align: center; padding: .35em .8em }
+.ticket.wa { background: var(--wa); color: #fff }
+@media (hover: hover) { .ticket { transition: transform .15s } .ticket:hover { transform: rotate(-1.2deg) } }
+
+/* ── header ── */
+.top { position: relative; z-index: 5 }
+.logo { width: 100%; height: auto; color: var(--cream) }
+.nav a, .lang, .fnav a { color: var(--cream) }
+.lang { white-space: nowrap }
+.lang a { position: relative; display: inline-block }
+.lang [aria-current]::after { content: ""; position: absolute; left: 0; right: 0; bottom: -.08em; height: .13em; background: var(--red) }
+.menu summary { list-style: none; cursor: pointer; display: grid; place-items: center }
+.menu summary::-webkit-details-marker { display: none }
+.menu b { display: block; width: 100%; height: 3px; background: var(--cream); box-shadow: 0 var(--g) var(--cream), 0 calc(var(--g) * -1) var(--cream) }
+.menu nav { position: absolute; right: 0; top: 100%; left: 0; background: #0b0706; border-block: 1px solid var(--rule); padding: 8px 20px 16px; display: grid }
+.menu nav a { font: 400 26px/1 Title, var(--deva), serif; color: var(--cream); padding: 15px 0; border-bottom: 1px solid #3b2f28 }
+.menu nav a:last-child { border: 0 }
+
+/* ── home: artwork coordinates ── */
+.home section { position: relative }
+@media (min-width: 560px) {
+  .home section > *, .home section > a:not(.cta) > * { position: absolute; left: calc((var(--x) - var(--l, 0)) * var(--u)); top: calc((var(--y) - var(--t)) * var(--u)); font-size: calc(var(--f) * var(--u)) }
+  .home section { height: calc(var(--h) * var(--u)) }
+  .home h1, .home h2 { line-height: 1; z-index: 1 } .home section > .sw, .home .sub { z-index: 1 }
+  .home p, .home .txt { letter-spacing: .012em }
+  .home h1 > *, .home h2 > * { display: block; font-size: calc(var(--f) * var(--u)); margin: calc(var(--m, 0) * var(--u)) 0 0 calc(var(--i, 0) * var(--u)); white-space: nowrap; transform: scaleX(var(--k, 1)); transform-origin: 0 0 }
+  .home .art, .home .sw { width: calc(var(--w) * var(--u)); height: calc(var(--ht) * var(--u)) }
+  .home p, .home .txt { width: calc(var(--w) * var(--u)); line-height: calc(var(--p) * var(--u)) }
+  .home h3 { font-size: calc(var(--f) * var(--u)); line-height: calc(var(--p) * var(--u)); white-space: nowrap }
+  .home .tag { font-size: calc(var(--f) * var(--u)) }
+  .home .cta { height: calc(var(--p) * var(--u)); line-height: 1 }
+  .home .cap { left: 0; top: 0; width: 100%; height: 100% }
+  .home .cap > * { position: absolute; left: calc((var(--x) - var(--l)) * var(--u)); top: calc((var(--y) - var(--t)) * var(--u)); font-size: calc(var(--f) * var(--u)) }
+  .home a:not(.cta) > .arrow { width: calc(var(--w) * var(--u)); height: calc(var(--w) * var(--u)); color: var(--cream) }
+  .home section::after, .top::after, .foot::before { content: ""; position: absolute; background: var(--rule); height: max(1px, calc(1.6 * var(--u))) }
+  .home section::after { left: calc(var(--r0) * var(--u)); right: calc(var(--r1) * var(--u)); bottom: 0 }
+}
+.home h2 .hi-i, .home .taste h2 .hi-i { color: var(--yellow) }
+.home .trips h2 .hi-i, .home h1 .hi-i { color: var(--cream) }
+.tagline { font-family: var(--deva), DisplayI, serif; color: var(--cream) }
+.tagline:lang(en) { font-family: DisplayI, serif }
+.deva { font-family: DevaMin, var(--deva), serif; color: var(--cream) }
+
+@media (min-width: 960px) {
+  .menu { display: none }
+  .home { --r0: 28; --r1: 26 }
+  .top { height: calc(48 * var(--u)); font-size: calc(19.4 * var(--u)); line-height: 1 }
+  .top > * { position: absolute }
+  .top::after { left: calc(168 * var(--u)); right: calc(26 * var(--u)); top: calc(46 * var(--u)) }
+  .top .brand { left: calc(31 * var(--u)); top: calc(9 * var(--u)); width: calc(126 * var(--u)) }
+  .nav { left: calc(353 * var(--u)); top: calc(6.5 * var(--u)); display: flex; gap: calc(33.5 * var(--u)) }
+  .nav a { padding: calc(7 * var(--u)) 0 }
+  .nav a[aria-current] { box-shadow: 0 calc(-3 * var(--u)) 0 var(--bg) inset, 0 calc(-4.6 * var(--u)) 0 var(--red) inset }
+  .lang { right: calc(26 * var(--u)); top: calc(6 * var(--u)); word-spacing: .12em }
+  .lang a { padding: calc(7 * var(--u)) 0 calc(5 * var(--u)) }
+
+  .hero { --t: 48; --h: 435 }
+  .hero .art { --x: 235; --y: 48; --w: 789; --ht: 434 }
+  .hero h1 { --x: 33; --y: 85.5; --f: 76 }
+  .hero h1 em { --f: 62.5; --m: -8; --i: -5 }
+  .hero h1 .hd:last-child { --f: 77; --m: -6; --i: -5 }
+  .hero .sw { --x: 29; --y: 276; --w: 108; --ht: 19 }
+  .hero .tagline { --x: 33; --y: 301; --f: 24.8; --p: 34; letter-spacing: .03em; --w: 300; white-space: nowrap }
+  .hero .lead { --x: 31; --y: 344; --f: 16.7; --p: 18.6; --w: 285 }
+  .hero .cta { --x: 32; --y: 415; --f: 22; --p: 28 }
+
+  .travel { --t: 483; --h: 288 }
+  .travel h2 { --x: 29; --y: 521.5; --f: 64 }
+  .travel h2 em { --f: 56.5; --m: -8; --i: -3 }
+  .travel .sw { --x: 37; --y: 632; --w: 149; --ht: 24 }
+  .travel .sub { --x: 31; --y: 661.5; --f: 17.6; --p: 20; --w: 250; letter-spacing: .035em }
+  .home .fort { --x: 225; --y: 498; width: calc(504 * var(--u)); height: calc(270 * var(--u)) }
+  .fort > *, .fort .cap > * { --t: 498; --l: 225 }
+  .fort .art { --x: 225; --y: 498; --w: 504; --ht: 270 }
+  .fort .tag { --x: 306; --y: 666; --f: 10.6 }
+  .fort h3 { --x: 306; --y: 690; --f: 21.8; --p: 23.8 }
+  .fort .txt { --x: 306; --y: 738.5; --f: 14.8; --p: 19; --w: 340; letter-spacing: .02em }
+  .fort > .arrow { --x: 699; --y: 740; --w: 14 }
+  .home .village { --x: 756; --y: 499; width: calc(244 * var(--u)); height: calc(262 * var(--u)) }
+  .village > * { --t: 499; --l: 756 }
+  .village::before { content: ""; position: absolute; left: calc(-15 * var(--u)); top: 0; width: max(1px, calc(1.2 * var(--u))); height: 100%; background: var(--rule) }
+  .village .art { --x: 756; --y: 499; --w: 244; --ht: 165 }
+  .village .tag { --x: 759; --y: 674; --f: 10.4 }
+  .village h3 { --x: 762; --y: 703; --f: 20.4; --p: 22.6 }
+  .village > .arrow { --x: 984; --y: 737; --w: 14 }
+
+  .taste { --t: 771; --h: 255 }
+  .taste .art { --x: 0; --y: 772; --w: 1024; --ht: 253 }
+  .taste h2 { --x: 37; --y: 802.5 }
+  .taste .deva { --f: 74; --k: .857; line-height: 1.17 }
+  .taste h2 em { --f: 43; --m: -21.5; --i: 18; letter-spacing: .012em }
+  .taste .sub { --x: 111; --y: 914.5; --f: 16.6; --p: 17.4; --w: 250 }
+  .taste .cta { --x: 155; --y: 969; --f: 18.6; --p: 23 }
+  .home .feature { --x: 818; --y: 804; width: calc(190 * var(--u)); height: calc(182 * var(--u)) }
+  .feature > * { --t: 804; --l: 818 }
+  .feature .tag { --x: 820; --y: 806; --f: 10.4 }
+  .feature h3 { --x: 820; --y: 834; --f: 23.8; --p: 27 }
+  .feature .txt { --x: 824; --y: 922; --f: 15.4; --p: 16.4; --w: 185 }
+  .feature > .arrow { --x: 984; --y: 967; --w: 14 }
+
+  .trips { --t: 1026; --h: 236 }
+  .trips h2 { --x: 28; --y: 1049; --f: 60 }
+  .trips h2 .two { --f: 55.5; --m: -12; --i: 1 }
+  .trips .sw { --x: 46; --y: 1146; --w: 160; --ht: 21 }
+  .trips .sub { --x: 34; --y: 1176; --f: 16.7; --p: 17.8; --w: 233 }
+  .home .card { --y: 1042; height: calc(208 * var(--u)) }
+  .card > *, .card .cap > * { --t: 1042 }
+  .card .art { --y: 1042; --ht: 208 }
+  .card h3 { --y: 1188; --f: 22.2; --p: 25 }
+  .card .txt { --y: 1214; --f: 15; --p: 15.6; --w: 254 }
+  .card > .arrow { --y: 1227; --w: 14 }
+  .home .one { --x: 293; width: calc(356 * var(--u)) }
+  .one > *, .one .cap > * { --l: 293 }
+  .one .art { --x: 293; --w: 356 } .one h3, .one .txt { --x: 311 } .one > .arrow { --x: 622 }
+  .home .card.two { --x: 673; width: calc(325 * var(--u)) }
+  .card.two > *, .card.two .cap > * { --l: 673 }
+  .card.two .art { --x: 673; --w: 325 } .card.two h3, .card.two .txt { --x: 688 } .card.two > .arrow { --x: 971 }
+  .card.two::before { content: ""; position: absolute; left: calc(-12 * var(--u)); top: 0; width: max(1px, calc(1.2 * var(--u))); height: 100%; background: var(--rule) }
+
+  .motion { --t: 1262; --h: 191 }
+  .motion h2 { --x: 31; --y: 1280; --f: 55 }
+  .motion h2 em { --f: 48; --m: -12.5; --i: 3 }
+  .motion .sw { --x: 32; --y: 1363; --w: 114; --ht: 16 }
+  .motion .sub { --x: 33; --y: 1382; --f: 14.2; --p: 15.6; --w: 221 }
+  .motion .cta { --x: 33; --y: 1418.5; --f: 16.6; --p: 21 }
+  .motion .s { --x: 255; --y: 1278; --w: 269; --ht: 164 }
+  .home .sound { --x: 548; --y: 1294; width: calc(172 * var(--u)); height: calc(136 * var(--u)) }
+  .sound > * { --t: 1294; --l: 548 }
+  .sound .tag { --x: 548; --y: 1295; --f: 10.4 }
+  .sound h3 { --x: 553; --y: 1321; --f: 21.6; --p: 23 }
+  .sound .txt { --x: 551; --y: 1374; --f: 15; --p: 15.6; --w: 176 }
+  .sound > .arrow { --x: 554; --y: 1413; --w: 14 }
+  .home .g { --x: 727; --y: 1278; width: calc(271 * var(--u)); height: calc(163 * var(--u)) }
+  .g > * { --t: 1278; --l: 727 } .g .art { --x: 727; --y: 1278; --w: 271; --ht: 163 }
+
+  .foot { position: relative; height: calc(112 * var(--u)); font-size: calc(14.6 * var(--u)); line-height: 1 }
+  .foot > * { position: absolute; top: calc(18 * var(--u)) }
+  .foot .brand { left: calc(32 * var(--u)); top: calc(25 * var(--u)); width: calc(98 * var(--u)) }
+  .motto { left: calc(168 * var(--u)); padding-left: calc(41 * var(--u)); border-left: max(1px, calc(1.2 * var(--u))) solid var(--rule); height: calc(38 * var(--u)); top: calc(22 * var(--u)); font-size: calc(12.8 * var(--u)); line-height: calc(13.3 * var(--u)) }
+  .motto span:first-child { margin-top: calc(-8 * var(--u)) }
+  .fnav { left: calc(445 * var(--u)); top: calc(15 * var(--u)); display: grid; grid-template: auto auto/114fr 160fr; grid-auto-flow: column; width: calc(274 * var(--u)); border-right: max(1px, calc(1.2 * var(--u))) solid var(--rule) }
+  .fnav a { padding: calc(3.5 * var(--u)) 0 }
+  .social { right: calc(44 * var(--u)); top: calc(26 * var(--u)); display: flex; gap: calc(31 * var(--u)) }
+  .social svg { width: calc(21 * var(--u)) }
+  .legal { left: calc(32 * var(--u)); right: calc(26 * var(--u)); top: calc(82 * var(--u)) !important; display: flex; gap: calc(26 * var(--u)); font-size: calc(12.6 * var(--u)) }
+}
+.motto span { display: block } .motto em { display: block; font-family: Title, var(--deva), serif }
+.motto { color: var(--cream) }
+.social svg { height: auto; color: var(--cream) } .social a { display: block; padding: 6px; margin: -6px }
+.legal { color: var(--dim) } .legal a { padding: 6px 0 }
+
+@media (min-width: 560px) and (max-width: 959px) {
+  :root { --u: calc(100vw / 887) }
+  .home { --r0: 24; --r1: 24 }
+  .nav, .village, .feature, .sound, .home .g, .bm { display: none !important }
+  .top { height: calc(74 * var(--u)); font-size: calc(26 * var(--u)); line-height: 1; --g: calc(12 * var(--u)) }
+  .top > * { position: absolute }
+  .top::after { left: calc(201 * var(--u)); width: calc(390 * var(--u)); top: calc(54.5 * var(--u)) }
+  .top .brand { left: calc(36 * var(--u)); top: calc(14 * var(--u)); width: calc(147 * var(--u)) }
+  .lang { left: calc(638 * var(--u)); top: calc(12 * var(--u)); word-spacing: .13em }
+  .lang a { padding: calc(8 * var(--u)) 0 }
+  .menu { right: 0; left: 0; top: 0; height: 100% }
+  .menu summary { position: absolute; right: calc(24 * var(--u)); top: calc(4 * var(--u)); width: calc(64 * var(--u)); height: calc(60 * var(--u)); padding: 0 calc(12 * var(--u)) }
+
+  .hero { --t: 74; --h: 438 }
+  .hero .art { --x: 235; --y: 74; --w: 652; --ht: 437 }
+  .hero h1 { --x: 32; --y: 103.4 } .hero h1 .hd { --f: 71.5; --k: 1.15 }
+  .hero h1 em { --f: 59; --m: -6; --i: -3; --k: 1.06 }
+  .hero h1 .hd:last-child { --f: 74; --m: -5; --i: -4; --k: 1.055 }
+  .hero .sw { --x: 33; --y: 293; --w: 106; --ht: 17 }
+  .hero .tagline { --x: 35; --y: 313; --f: 25.4; letter-spacing: .035em; --p: 36; --w: 300; white-space: nowrap }
+  .hero .lead { --x: 35; --y: 357.5; --f: 20; --p: 20.6; --w: 275 }
+  .hero .cta { --x: 36; --y: 452; --f: 25.5; --p: 31 }
+
+  .travel { --t: 512; --h: 323 }
+  .travel h2 { --x: 30; --y: 551.5 } .travel h2 .hd { --f: 68.6; --k: 1.045 }
+  .travel h2 em { --f: 65.5; --m: -5; --i: -2 }
+  .travel .sw { --x: 40; --y: 680; --w: 165; --ht: 25 }
+  .travel .sub { --x: 34; --y: 709.5; --f: 20.6; --p: 24; --w: 300; letter-spacing: .035em }
+  .home .fort { --x: 235; --y: 521; width: calc(652 * var(--u)); height: calc(311 * var(--u)) }
+  .fort > *, .fort .cap > * { --t: 521; --l: 235 }
+  .fort .art { --x: 235; --y: 521; --w: 652; --ht: 311 }
+  .fort .tag { --x: 351; --y: 705; --f: 13.8 }
+  .fort h3 { --x: 349; --y: 736; --f: 29; --p: 29.5 }
+  .fort .txt { --x: 349; --y: 795; --f: 19.2; --p: 22; --w: 450; letter-spacing: .03em }
+  .fort > .arrow { --x: 839; --y: 796; --w: 19 }
+
+  .taste { --t: 835; --h: 277 }
+  .taste .art { --x: 0; --y: 837; --w: 887; --ht: 273 }
+  .taste h2 { --x: 37; --y: 861 }
+  .taste .deva { --f: 89; --k: .88; line-height: 1.17 }
+  .taste h2 em { --f: 48.5; --m: -29; --i: 20; letter-spacing: .02em }
+  .taste .sub { --x: 122; --y: 981; --f: 19.2; --p: 20.3; --w: 265 }
+  .taste .cta { --x: 176; --y: 1048; --f: 22.5; --p: 28 }
+
+  .trips { --t: 1112; --h: 359 }
+  .trips h2 { --x: 32; --y: 1134.5 } .trips h2 .hd { --f: 54; --k: 1.24 }
+  .trips h2 .two { --f: 49.5; --m: -3.5; --i: 1; --k: 1.17 }
+  .trips .sw { --x: 40; --y: 1232; --w: 193; --ht: 24 }
+  .trips .sub { --x: 40; --y: 1275.5; --f: 21; --p: 23.2; --w: 262 }
+  .home .card { --x: 314; width: calc(548 * var(--u)) }
+  .card > *, .card .cap > * { --l: 314 }
+  .card .art { --x: 314; --w: 548 }
+  .card h3 { --x: 335; --f: 27.8; --p: 30 } .card .txt { --x: 337; --f: 17.9; --p: 18; --w: 306 } .card > .arrow { --x: 829; --w: 19 }
+  .home .one { --y: 1128; height: calc(171 * var(--u)) }
+  .one > *, .one .cap > * { --t: 1128 }
+  .one .art { --y: 1128; --ht: 171 } .one h3 { --y: 1226 } .one .txt { --y: 1253 } .one > .arrow { --y: 1265 }
+  .home .card.two { --y: 1310; height: calc(151 * var(--u)) }
+  .card.two > *, .card.two .cap > * { --t: 1310 }
+  .card.two .art { --y: 1310; --ht: 151 } .card.two h3 { --y: 1391 } .card.two .txt { --y: 1419 } .card.two > .arrow { --y: 1431 }
+  .card.two::before { content: ""; position: absolute; top: calc(-11 * var(--u)); height: max(1px, calc(1.6 * var(--u))); width: 100%; background: var(--rule) }
+
+  .motion { --t: 1471; --h: 221 }
+  .motion h2 { --x: 33; --y: 1487.6 } .motion h2 .hd { --f: 50.5; --k: 1.26 }
+  .motion h2 em { --f: 46.5; --m: -5.5; --i: 3; --k: 1.22 }
+  .motion .sw { --x: 34; --y: 1576; --w: 139; --ht: 16 }
+  .motion .sub { --x: 36; --y: 1592.5; --f: 18; --p: 18; --w: 204 }
+  .motion .cta { --x: 36; --y: 1648; --f: 20; --p: 26 }
+  .motion .s { --x: 269; --y: 1486; --w: 593; --ht: 187 }
+
+  .foot { position: relative; height: calc(136 * var(--u)); font-size: calc(17.5 * var(--u)); line-height: 1 }
+  .foot > * { position: absolute; top: calc(20 * var(--u)) }
+  .foot .brand { left: calc(36 * var(--u)); width: calc(115 * var(--u)) }
+  .motto { left: calc(185 * var(--u)); width: calc(171 * var(--u)); height: calc(35 * var(--u)); border-inline: max(1px, calc(1.6 * var(--u))) solid var(--rule); padding-left: calc(33 * var(--u)); font-size: calc(14.4 * var(--u)); line-height: calc(14.3 * var(--u)) }
+  .motto span:first-child { margin-top: calc(-11 * var(--u)) }
+  .fnav { left: calc(390 * var(--u)); display: flex; gap: calc(25 * var(--u)); top: calc(18 * var(--u)) }
+  .fnav a { padding: calc(8 * var(--u)) 0 }
+  .social { right: calc(31 * var(--u)); padding-left: calc(32 * var(--u)); border-left: max(1px, calc(1.6 * var(--u))) solid var(--rule); height: calc(35 * var(--u)); align-items: center; display: flex; gap: calc(27 * var(--u)) }
+  .social svg { width: calc(25 * var(--u)) }
+  .legal { left: calc(36 * var(--u)); top: calc(82 * var(--u)) !important; display: flex; gap: calc(30 * var(--u)); font-size: max(13px, calc(16 * var(--u))) }
+}
+
+/* ── phones: same composition, readable type ── */
+@media (max-width: 559px) {
+  :root { --u: calc(100vw / 390) }
+  .nav, .village, .feature, .sound, .bm { display: none !important }
+  .top { height: 52px; display: flex; align-items: center; padding: 0 4px 0 16px; --g: 7px }
+  .top .brand { width: 86px }
+  .top::after { content: ""; order: 1; flex: 1; height: 1px; background: var(--rule); margin: 20px 14px 0 10px }
+  .lang { order: 2; font-size: 17px; line-height: 1 } .lang a { padding: 15px 2px } .lang [aria-current]::after { bottom: 10px }
+  .menu { order: 3 } .menu summary { width: 48px; height: 48px; padding: 0 12px } .menu b { height: 2px }
+  .home section { padding: 14px 16px 16px; border-bottom: 1px solid var(--rule) }
+  .home h1 > *, .home h2 > * { display: block; line-height: .9 } .home h2 { position: relative; z-index: 1 }
+  .home p { font-size: 16px; line-height: 1.38 }
+  .home .cta { font-size: 18px; min-height: 44px } .home .cta::after { bottom: 7px }
+
+  .home .hero { padding-top: 10px }
+  .hero .art { position: absolute; right: 0; top: 0; width: 74%; height: calc(224 * var(--u)) } .hero .art img { object-position: 12% 50% }
+  .hero h1 { position: relative; font-size: calc(35.5 * var(--u)); width: calc(140 * var(--u)) }
+  .hero h1 em { font-size: calc(31 * var(--u)); padding-left: 0 }
+  .hero .sw { position: relative; width: calc(56 * var(--u)); height: calc(10 * var(--u)); margin: 6px 0 4px }
+  .home .tagline { position: relative; width: calc(124 * var(--u)); font-size: calc(16.5 * var(--u)); line-height: 1.4; min-height: calc(224 * var(--u) - 10px - calc(110 * var(--u)) - 20px) }
+  .hero .lead { padding-top: 24px }
+
+  .home .travel { padding-top: 10px }
+  .travel h2 { font-size: calc(33 * var(--u)); position: relative; padding-top: calc(8 * var(--u)) } .travel h2 em { font-size: calc(28.5 * var(--u)) }
+  .travel .sw { position: relative; width: calc(74 * var(--u)); height: calc(12 * var(--u)); margin: 5px 0 6px 4px }
+  .travel .sub { position: relative; width: calc(122 * var(--u)); min-height: calc(62 * var(--u)); z-index: 1; font-size: 15px !important }
+  .fort .art { position: absolute; right: 0; top: calc(6 * var(--u)); width: 76%; height: calc(176 * var(--u)) } .fort .art img { object-position: 30% 0 }
+  .fort .art::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(#0000, #020101b0 45%, var(--bg) 96%) }
+  .fort { display: block; position: static }
+  .fort .cap { display: block; position: relative; padding-right: 34px }
+  .home h3 { font-size: 21px; line-height: 1.16; margin: 7px 0 4px }
+  .home .txt { font-size: 15.5px; line-height: 1.35 }
+  .fort > .arrow { position: absolute; right: 18px; bottom: 20px; width: 18px; height: 18px }
+
+  .home .taste { padding: 12px 16px 14px; overflow: hidden }
+  .taste .art { position: absolute; inset: 0 } .taste .art img { object-position: 9% 50% }
+  .taste h2, .taste .sub, .taste .cta { position: relative }
+  .taste .deva { font-size: calc(31 * var(--u)); line-height: 1.3 !important }
+  .taste h2 em { font-size: calc(25 * var(--u)); margin-left: 8px }
+  .taste .sub { width: calc(176 * var(--u)); margin: 8px 0 2px calc(44 * var(--u)); font-size: 15px !important; line-height: 1.32 !important }
+  .taste .cta { margin-left: calc(92 * var(--u)) }
+
+  .home .trips { display: grid; grid-template-columns: 35.5% 1fr; grid-template-rows: auto auto auto 1fr; column-gap: 12px; padding-right: 12px }
+  .trips h2 { font-size: calc(30.5 * var(--u)); white-space: nowrap; position: relative; z-index: 1 } .trips h2 .two { font-size: calc(26 * var(--u)) }
+  .trips .sw { width: calc(88 * var(--u)); height: calc(12 * var(--u)); margin: 6px 0 8px 4px }
+  .trips .sub { font-size: 14.5px !important }
+  .card { grid-column: 2; position: relative; min-height: calc(124 * var(--u)); display: flex; align-items: flex-end }
+  .trips .card.one { grid-row: 1/4 } .trips .card.two { grid-row: 4; margin-top: 10px }
+  .card .art { position: absolute; inset: 0 } .card.one .art img { object-position: 12% 50% } .card .art::after { content: ""; position: absolute; inset: 30% 0 0; background: linear-gradient(#0000, #020101d9 70%) }
+  .card .cap { position: relative; padding: 50px 30px 9px 10px } .card h3 { font-size: calc(17.6 * var(--u)); letter-spacing: -.01em; margin: 0 0 3px } .card .txt { font-size: 14px; line-height: 1.25 }
+  .card > .arrow { position: absolute; right: 9px; bottom: 11px; width: 15px; height: 15px }
+
+  .home .motion { display: grid; grid-template-columns: 33.5% 1fr; column-gap: 12px; padding-right: 12px }
+  .motion h2 { font-size: calc(33 * var(--u)) } .motion h2 em { font-size: calc(30 * var(--u)) }
+  .motion .sw { width: calc(66 * var(--u)); height: calc(9 * var(--u)); margin: 5px 0 4px }
+  .motion .sub { font-size: 14.5px !important; line-height: 1.32 !important }
+  .motion .cta { font-size: min(16px, calc(16 * var(--u))) !important; justify-self: start }
+  .motion .s, .motion .g { grid-column: 2; position: relative; min-height: calc(112 * var(--u)) } .motion .s { grid-row: 1/4 } .motion .g { grid-row: 4/6; margin-top: 8px } .motion .s img, .motion .g img { position: absolute; inset: 0; object-position: 11% 50% } .motion .g img { object-position: 40% 50% }
+
+  .foot { padding: 18px 16px 24px; display: grid; grid-template-columns: auto 1fr auto; gap: 14px 16px; align-items: center }
+  .foot .brand { width: 96px } .motto { font-size: 13px; line-height: 1.15; border-left: 1px solid var(--rule); padding-left: 16px }
+  .social { display: flex; gap: 16px; align-items: center } .social svg { width: 24px }
+  .fnav, .legal { grid-column: 1/-1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 14px; font-size: 16.5px } .fnav a { padding: 10px 0 }
+  .legal { font-size: 14px } .legal a { padding: 11px 0 }
+}
+
+/* ── Hindi: Devanagari needs air above and below the line ── */
+@media (min-width: 560px) {
+  .hi .home h1 > *, .hi .home h2 > :not(.deva) { --k: 1 !important } .hi .home h1 > * { line-height: 1.2; --m: 0 !important; --i: 0 !important } .hi .home h2 > * { line-height: 1.16; --i: 0 !important }
+  .hi .home p, .hi .home .txt { line-height: calc(var(--p) * var(--u) * 1.17); font-size: calc(var(--f) * var(--u) * .92); letter-spacing: 0 }
+  .hi .home h3 { font-size: calc(var(--f) * var(--u) * .86); line-height: calc(var(--p) * var(--u) * 1.04) }
+  .hi .hero h1 > .hd, .hi .hero h1 > .hd:last-child { --f: 62 } .hi .hero h1 em { --f: 52 }
+  .hi .hero h1 { margin-top: calc(-16 * var(--u)) }
+  .hi .travel h2, .hi .trips h2, .hi .motion h2 { margin-top: calc(-6 * var(--u)) }
+  .hi .travel h2 > .hd { --f: 50 } .hi .travel h2 em { --f: 44; --m: 0 }
+  .hi .taste h2 em { --f: 36; --m: -18 }
+  .hi .trips h2 > .hd { --f: 47 } .hi .trips h2 .two { --f: 40; --m: 0 }
+  .hi .motion h2 > .hd { --f: 42 } .hi .motion h2 em { --f: 36; --m: 0 }
+}
+@media (min-width: 560px) and (max-width: 959px) {
+  .hi .travel h2 > .hd { --f: 60 } .hi .travel h2 em { --f: 50 } .hi .hero h1 > .hd, .hi .hero h1 > .hd:last-child { --f: 65 }
+  .hi .trips h2 > .hd { --f: 54 } .hi .trips h2 .two { --f: 46 } .hi .motion h2 > .hd { --f: 47 } .hi .motion h2 em { --f: 41 }
+}
+@media (max-width: 559px) {
+  .hi .home h1 > *, .hi .home h2 > * { line-height: 1.18 }
+  .hi .hero h1 { font-size: calc(32 * var(--u)) } .hi .hero h1 em { font-size: calc(26 * var(--u)) }
+  .hi .travel h2 { font-size: calc(26 * var(--u)); padding-top: 0; width: calc(120 * var(--u)) } .hi .travel h2 em { font-size: calc(21 * var(--u)) }
+  .hi .trips h2 { font-size: calc(25 * var(--u)) } .hi .trips h2 .two { font-size: calc(22 * var(--u)) }
+  .hi .motion h2 { font-size: calc(24 * var(--u)) } .hi .motion h2 em { font-size: calc(20 * var(--u)) }
+  .hi .home h3 { font-size: 18px; line-height: 1.3 }
+}
+
+/* ── story, recipe, itinerary, hub ── */
+.bhero { position: relative }
+.bhero .art { position: absolute; right: 0 }
+.bhero .right img { object-position: 100% 50% !important }
+.edge { -webkit-mask: url(/img/edge.webp) 0 0/85% 100% no-repeat, linear-gradient(#000 0 0) 100% 0/16% 100% no-repeat; mask: url(/img/edge.webp) 0 0/85% 100% no-repeat, linear-gradient(#000 0 0) 100% 0/16% 100% no-repeat }
+.crumbs ol { display: flex; flex-wrap: wrap } .crumbs li + li::before { content: "/"; margin: 0 .5em }
+.bhero h1 { position: relative } .bhero h1 > * { display: block; line-height: .98 } .bhero h1 em { color: var(--yellow) }
+.hi .bhero h1 > * { line-height: 1.2 }
+.bhero .sw, .dek, .crumbs, .meta { position: relative }
+.dek { font-family: Title, var(--deva), serif; color: var(--cream) } .hi .dek { font-weight: 400 }
+.body h2 { position: relative; scroll-margin-top: 20px } .body h2.hi-i { font-family: Title, var(--deva), serif }
+.body p + p, .body ul + p, .body p + ul { margin-top: .7em }
+.body strong { font-weight: 700; color: var(--cream) }
+.body p a, .body li a, .faq a { text-decoration: underline; text-decoration-color: var(--yellow); text-underline-offset: .18em }
+.body section ul:not([class]) li, .ing li { position: relative; padding-left: 1.2em } .body section ul:not([class]) li + li { margin-top: .35em }
+.body section ul:not([class]) li::before, .ing li::before { content: ""; position: absolute; left: .1em; top: .52em; width: .42em; height: .42em; background: var(--red); transform: rotate(45deg) }
+.answer::first-letter { font-family: Display, var(--deva), serif; color: var(--cream); float: left; font-size: 4.15em; line-height: .76; padding: .06em .1em 0 0 }
+.hi .answer::first-letter { font: inherit; float: none; padding: 0; color: inherit } .hi .answer { font-size: 1.06em }
+.facts { display: flex; flex-wrap: wrap; border-block: 1px solid #5b4c40; margin-top: 1.2em } .facts div { flex: 1 0 auto; padding: .55em .9em .55em 0 } .facts dt { font-size: .84em; color: var(--dim) } .facts dd { color: var(--cream); font-weight: 600 }
+.ing { columns: 2; column-gap: 1.6em } .ing li { break-inside: avoid; padding-block: .16em }
+.steps, .days { counter-reset: n } .steps li { counter-increment: n; position: relative; padding-left: 2.3em; margin-top: .75em } .steps li::before { content: counter(n); position: absolute; left: 0; top: -.12em; font: 1.6em/1 Display, serif; color: var(--yellow) }
+.body ol:not([class]) { list-style: decimal; padding-left: 1.3em }
+.days li { border-left: 2px solid var(--red); padding: 0 0 1em 1.1em } .days h3 { font-size: 1.25em; line-height: 1.25 } .days small { font: 800 .56em/1 Label, var(--deva), sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--yellow); display: block; margin-bottom: .3em } .days p { margin-top: .2em }
+.faq > div { border-top: 1px solid #4a3d33; padding: .75em 0 } .faq > div:first-child { border: 0; padding-top: 0 } .faq h3 { font: 700 1.05em/1.3 Text, var(--deva), serif; letter-spacing: 0; margin-bottom: .2em } .hi .faq h3 { font-weight: 800 }
+.byline { border-top: 1px solid var(--rule); margin-top: 1.6em; padding-top: .8em; font-size: .9em; color: var(--dim) } .byline p + p { margin-top: .3em } .byline a { text-decoration: underline; text-underline-offset: .18em }
+.pager { display: flex; justify-content: space-between; gap: 1em; margin-top: 1.5em } .pager { align-items: center } .pager a[rel=prev] .arrow { transform: rotate(-135deg) } .pager a[rel=next] .arrow { transform: rotate(45deg) } .pager .ticket .arrow, .nf .ticket .arrow { width: 1em; height: 1em; color: inherit }
+.toc h2 { font-family: Title, var(--deva), serif; font-weight: 400; color: var(--cream) } .hi .toc h2 { font-weight: 800 }
+.toc a { display: block; border-left: 3px solid transparent } .toc ul { border-block: 1px solid var(--rule); scroll-target-group: auto }
+.toc li:first-child a { border-color: var(--red) }
+@supports selector(:target-current) { .toc ul:has(a:target-current) li:first-child a:not(:target-current) { border-color: transparent } .toc a:target-current { border-color: var(--red) } }
+.poster { position: relative; color: #0d0806; width: calc(268 * var(--u)); min-height: calc(705 * var(--u)) }
+.poster .art { position: absolute; inset: 0 } .poster .art img { object-fit: fill }
+.poster > :not(.art) { position: absolute }
+.pt { left: 0; right: 0; top: calc(34 * var(--u)); text-align: center; font-family: DisplayI, var(--deva), serif; font-size: calc(49 * var(--u)); line-height: 1; transform: rotate(-3deg) }
+.pt em { display: block } .pt em:last-child { font-size: 1.12em } .pt .w { color: #c81f1c; font-size: calc(74 * var(--u)); margin: calc(-10 * var(--u)) 0 calc(-14 * var(--u)); transform: rotate(-3deg) } .pt .sm { font-size: calc(50 * var(--u)); margin: calc(2 * var(--u)) 0 }
+.hi .pt { font-weight: 800; font-size: calc(33 * var(--u)); line-height: 1.2 } .hi .pt .w { font-size: calc(56 * var(--u)) } .hi .pt .sm { font-size: calc(48 * var(--u)) }
+.pd { left: calc(30 * var(--u)); right: calc(30 * var(--u)); top: calc(384 * var(--u)); text-align: center; font: 600 calc(21.5 * var(--u))/calc(23.4 * var(--u)) Text, var(--deva), serif } .hi .pd { font-weight: 400; font-size: calc(18 * var(--u)) }
+.poster .tickets { left: calc(20 * var(--u)); right: calc(20 * var(--u)); top: calc(508 * var(--u)); flex-direction: column; gap: calc(15 * var(--u)) }
+.poster .ticket { font-size: calc(21.5 * var(--u)); min-height: calc(55 * var(--u)); --s: calc(3.6 * var(--u)); --n: calc(7 * var(--u)) } .poster .ticket.wa { min-height: calc(68 * var(--u)) }
+.poster .ticket:not(.wa) { background: #1a0f0a; color: #fdf0d6 }
+.band { position: relative; border-block: 1px solid var(--rule) } .band p { position: relative; white-space: nowrap } .band p em { color: var(--yellow) } .band .sw { position: absolute } .band .art { position: absolute }
+.mini { display: flex } .mini .mt { display: block; position: relative; flex: 1; min-width: 0 } .mini .arrow { color: var(--cream) }
+
+@media (min-width: 960px) {
+  .bhero { height: calc(354 * var(--u)); margin-top: calc(3 * var(--u)); padding: calc(19 * var(--u)) 0 0 calc(28 * var(--u)) }
+  .bhero .art { top: 0; width: calc(824 * var(--u)); height: calc(349 * var(--u)) }
+  .bhero .fade { width: calc(650 * var(--u)) } .bhero .fade img { object-position: 100% 0 }
+  .bhero .fade::after { content: ""; position: absolute; inset: 0; background: radial-gradient(90% 75% at 5% 100%, var(--bg) 35%, #0000), linear-gradient(#0000 45%, var(--bg) 96%) }
+  .bhero::after { content: ""; position: absolute; left: calc(28 * var(--u)); right: calc(26 * var(--u)); bottom: 0; height: max(1px, calc(1.6 * var(--u))); background: var(--rule) }
+  .crumbs { font-size: calc(14.8 * var(--u)); line-height: calc(18 * var(--u)); letter-spacing: .02em }
+  .bhero h1 { font-size: calc(71 * var(--u)); margin-top: calc(27 * var(--u)); white-space: nowrap } .bhero h1 em { font-size: calc(75.5 * var(--u)); margin: calc(-12 * var(--u)) 0 0 calc(-1 * var(--u)) }
+  .bhero h1.long { font-size: calc(45 * var(--u)); padding-top: calc(12 * var(--u)) } .bhero h1.long em { font-size: calc(38 * var(--u)); margin-top: 0 }
+  .hi .bhero h1 { font-size: calc(50 * var(--u)); margin-top: calc(14 * var(--u)) } .hi .bhero h1 em { font-size: calc(42 * var(--u)); margin: 0 } .hi .bhero h1.long { font-size: calc(36 * var(--u)) } .hi .bhero h1.long em { font-size: calc(31 * var(--u)) }
+  .bhero .sw { width: calc(180 * var(--u)); height: calc(20 * var(--u)); margin: calc(-2 * var(--u)) 0 0 calc(4 * var(--u)) }
+  .dek { font-size: calc(24.2 * var(--u)); line-height: calc(29.5 * var(--u)); width: calc(332 * var(--u)); letter-spacing: -.012em; min-height: calc(78 * var(--u)); margin: calc(3 * var(--u)) 0 0 calc(3 * var(--u)) } .hi .dek { font-size: calc(20 * var(--u)); width: calc(290 * var(--u)) }
+  .meta { font-size: calc(15.5 * var(--u)); margin: calc(9 * var(--u)) 0 0 calc(2 * var(--u)); letter-spacing: .03em }
+  .cols { display: grid; grid-template-columns: calc(139 * var(--u)) calc(500 * var(--u)) calc(268 * var(--u)); column-gap: calc(46 * var(--u)); padding: calc(22 * var(--u)) 0 calc(14 * var(--u)) calc(28 * var(--u)); align-items: start }
+  .body { grid-column: 2; margin-right: 0 } .poster { grid-column: 3; margin-left: calc(-21 * var(--u)); margin-top: calc(4 * var(--u)); position: sticky; top: calc(10 * var(--u)) }
+  .cols > .body:first-child { grid-column: 1/3 }
+  .toc { position: sticky; top: 16px; font-size: calc(15.5 * var(--u)); line-height: calc(18 * var(--u)) } .toc h2 { font-size: calc(21 * var(--u)); line-height: calc(26 * var(--u)); padding: calc(4 * var(--u)) 0 calc(12 * var(--u)) calc(6 * var(--u)); white-space: nowrap }
+  .toc ul { padding: calc(9 * var(--u)) 0 calc(11 * var(--u)) } .toc a { padding: calc(1 * var(--u)) 0 calc(1 * var(--u)) calc(17 * var(--u)); margin: calc(6 * var(--u)) 0 calc(12 * var(--u)) calc(4 * var(--u)) }
+  .body { font-size: calc(16.3 * var(--u)); line-height: 1.2; letter-spacing: .035em } .hi .body { letter-spacing: 0; line-height: 1.5; font-size: calc(15.4 * var(--u)) }
+  .answer { line-height: calc(19.2 * var(--u)) } .hi .answer { line-height: 1.5 }
+  .body h2 { font-size: calc(34 * var(--u)); line-height: 1.05; margin: calc(13 * var(--u)) 0 calc(12 * var(--u)); letter-spacing: .022em } .body h2.hi-i { font-size: calc(31 * var(--u)) } .hi .body h2.hd, .hi .body h2.hi-i { font-size: calc(26 * var(--u)); line-height: 1.3 }
+  .body h2 .sw { width: calc(103 * var(--u)); height: calc(9 * var(--u)); position: absolute; left: calc(2 * var(--u)); top: 98% }
+  .fig { height: calc(197 * var(--u)); margin-top: calc(10 * var(--u)) }
+  .body .grid { display: grid; grid-template-columns: 1fr 1fr; gap: calc(22 * var(--u)) calc(20 * var(--u)); margin-top: calc(22 * var(--u)) } .body .mini { display: block } .body .mini picture { height: calc(176 * var(--u)); margin-bottom: calc(10 * var(--u)) }
+  .mini h3 { font-size: calc(20.5 * var(--u)); line-height: calc(21 * var(--u)); margin: calc(6 * var(--u)) 0 calc(5 * var(--u)) } .hi .mini h3 { font-size: calc(17.5 * var(--u)); line-height: 1.3 } .mini .txt { font-size: calc(14 * var(--u)); line-height: calc(15.2 * var(--u)); padding-right: calc(24 * var(--u)) } .hi .mini .txt { line-height: 1.4; font-size: calc(13 * var(--u)) }
+  .mini .tag { font-size: calc(10.4 * var(--u)) } .mini .arrow { position: absolute; right: calc(4 * var(--u)); bottom: 0; width: calc(13 * var(--u)); height: calc(13 * var(--u)) }
+  .band { height: calc(126 * var(--u)); margin: 0 calc(26 * var(--u)) 0 calc(28 * var(--u)) } .band .art { left: calc(-28 * var(--u)); width: calc(1024 * var(--u)); top: calc(9 * var(--u)); height: calc(108 * var(--u)) }
+  .band p { position: absolute; left: calc(157 * var(--u)); top: calc(31 * var(--u)); font-size: calc(49.5 * var(--u)); line-height: 1.1; letter-spacing: -.012em } .hi .band p { font-size: calc(38 * var(--u)); top: calc(36 * var(--u)) } .band .sw { width: calc(138 * var(--u)); height: calc(17 * var(--u)); right: calc(8 * var(--u)); top: 94% }
+  .band .tickets { position: absolute; left: calc(600 * var(--u)); top: calc(34 * var(--u)); padding: calc(3 * var(--u)) 0 calc(3 * var(--u)) calc(20 * var(--u)); border-left: max(1px, calc(1.2 * var(--u))) solid var(--cream); flex-wrap: nowrap; gap: calc(12 * var(--u)) }
+  .band .ticket { font-size: calc(17.5 * var(--u)); min-height: calc(50 * var(--u)); white-space: nowrap; --s: calc(3 * var(--u)); --n: calc(5.5 * var(--u)); --stub: 2.5em } .band .ticket span { padding: 0 .7em 0 .6em }
+  .more { padding: calc(8 * var(--u)) calc(26 * var(--u)) calc(16 * var(--u)) calc(28 * var(--u)) } .more > h2 { font: 400 calc(30 * var(--u))/1.2 Title, var(--deva), serif; display: flex; align-items: center; gap: calc(12 * var(--u)); margin-bottom: calc(8 * var(--u)) } .hi .more > h2 { font-weight: 800; font-size: calc(24 * var(--u)) } .more > h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); margin-top: calc(12 * var(--u)) }
+  .more .grid { display: grid; grid-template-columns: 1fr 1fr; gap: calc(16 * var(--u)) calc(30 * var(--u)) } .more .mini h3 { font-size: calc(18.4 * var(--u)); line-height: calc(20 * var(--u)); letter-spacing: -.012em } .more .mini { gap: calc(17 * var(--u)); position: relative } .more .mini picture { width: calc(262 * var(--u)); height: calc(112 * var(--u)); flex: none } .more .mini:nth-child(odd)::after { content: ""; position: absolute; right: calc(-17 * var(--u)); top: 0; bottom: 0; width: 1px; background: var(--rule) }
+  .more + .foot::before, .story ~ .foot::before { left: calc(28 * var(--u)); right: calc(26 * var(--u)); top: 0 !important }
+}
+
+@media (max-width: 959px) {
+  .bhero { padding: 14px 16px 18px; border-bottom: 1px solid var(--rule) }
+  .bhero .art { top: 46px; width: 80%; height: 56vw } .bhero .art img { object-position: 0 50% } .bhero .edge img { object-position: 40% 50% } .bhero .art::after { content: ""; position: absolute; inset: 55% 0 -1px; background: linear-gradient(#0000, var(--bg)) }
+  .crumbs { font-size: 14.5px; line-height: 32px } .crumbs li { white-space: nowrap } .crumbs, .bhero h1 { text-shadow: 0 0 10px #000, 0 0 3px #000 }
+  .bhero h1 { font-size: 11.5vw; padding-top: calc(56vw - 24vw + 4px) } .bhero h1.long { font-size: 8.6vw } .bhero h1.long em { font-size: 7.6vw } .hi .bhero h1 { font-size: 9vw } .hi .bhero h1 em { font-size: 7.4vw } .hi .bhero h1.long { font-size: 7.6vw } .hi .bhero h1.long em { font-size: 6.4vw }
+  .bhero .sw { width: 130px; height: 15px; margin: 6px 0 8px } .dek { font-size: 21px; line-height: 1.22 } .hi .dek { font-size: 18px; line-height: 1.45 } .meta { font-size: 15.5px; margin-top: 8px }
+  .cols { padding: 18px 16px 26px } .body { font-size: 17.5px; line-height: 1.5 } .hi .body { font-size: 17px; line-height: 1.68 }
+  .toc { margin-bottom: 20px } .toc h2 { font-size: 21px; margin-bottom: 8px } .toc ul { display: flex; flex-wrap: wrap; gap: 0 20px; padding: 4px 0 } .toc a { padding: 9px 0; line-height: 1.3; border: 0; text-decoration: underline; text-decoration-color: #7d6c5c; text-underline-offset: .22em }
+  .body h2 { font-size: 30px; line-height: 1.1; margin: 28px 0 18px } .hi .body h2.hd, .hi .body h2.hi-i { font-size: 25px; line-height: 1.35 } .body h2 .sw { width: 104px; height: 10px; position: absolute; left: 0; top: 102% }
+  .fig { margin: 16px -16px 0 }
+  .ing { columns: 1 }
+  .poster { --u: calc(min(86vw, 340px) / 268); margin: 30px auto 0 }
+  .grid { display: grid; gap: 22px; margin-top: 20px } .mini { gap: 14px } .mini picture { width: 42%; height: 116px; flex: none } .mini h3 { font-size: 20px; line-height: 1.14; margin: 5px 0 4px } .hi .mini h3 { font-size: 17px; line-height: 1.32 } .mini .txt { font-size: 15px; line-height: 1.3 } .hi .mini .txt { font-size: 14px; line-height: 1.45 } .mini .arrow { width: 14px; height: 14px; margin-top: 6px }
+  .band { padding: 12px 16px 16px } .band .art { left: 0; right: 0; top: 10px; height: 104px } .band .art img { object-position: 0 50% } .band p { font-size: min(8.2vw, 44px); line-height: 1.05; min-height: 100px; padding: 18px 0 0 39%; white-space: normal } .band .sw { display: none } .band .tickets { position: relative; margin-top: 14px } .band .ticket { flex: 1 0 auto; font-size: 17px; --stub: 2.5em; white-space: nowrap } .band .ticket span { padding: 0 .4em }
+  .more { padding: 20px 16px 26px } .more > h2 { font-family: Title, var(--deva), serif; font-size: 27px }
+}
+@media (min-width: 560px) and (max-width: 959px) { .band p { padding-left: 170px; padding-top: 28px } .body .grid, .more .grid { grid-template-columns: 1fr 1fr } .ing { columns: 2 } .bhero h1 { font-size: 9.5vw } }
+.nf { text-align: center; padding: 30px 20px 60px } .nf img { margin: 0 auto; -webkit-mask: radial-gradient(#000 60%, #0000 71%); mask: radial-gradient(#000 60%, #0000 71%) } .nf h1 { font-size: 46px; line-height: 1; margin-bottom: 18px } .nf h1 em { color: var(--yellow) } .nf p { margin-top: 12px } .nf .tickets { justify-content: center; margin-top: 26px } .nf .ticket { min-width: 150px }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; scroll-behavior: auto !important } }
+@media print { .top, .band, .poster, .more, .foot { display: none } body { background: #fff; color: #000 } }

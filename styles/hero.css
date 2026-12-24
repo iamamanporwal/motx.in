@@ -1,0 +1,69 @@
+/* Homepage carousel and brand logo. Loaded after site.css, which places .hero .art and .brand. */
+.slides figure { position: absolute; inset: 0; margin: 0 }
+.slides picture, .slides img { display: block; width: 100%; height: 100% }
+.slides img { object-fit: cover }
+.slides figure + figure { opacity: 0; animation: slide 39s linear infinite backwards }
+.slides figure:nth-child(2) { animation-delay: 6.5s }
+.slides figure:nth-child(3) { animation-delay: 13s }
+.slides figure:nth-child(4) { animation-delay: 19.5s }
+.slides figure:nth-child(5) { animation-delay: 26s }
+.slides figure:nth-child(6) { animation-name: slide-last; animation-delay: 32.5s }
+/* 39s / 6 = 6.5s each (16.67%). A slide stays put until the next has faded in over it. */
+@keyframes slide { 0% { opacity: 0 } 3.8%, 20.6% { opacity: 1 } 20.7%, 100% { opacity: 0 } }
+@keyframes slide-last { 0% { opacity: 0 } 3.8%, 16.67% { opacity: 1 } 20.5%, 100% { opacity: 0 } }
+.slides:has(input:checked) figure { animation-play-state: paused }
+
+.slides figcaption { position: absolute; right: 64px; bottom: 14px; padding: 6px 11px; background: #020101; color: var(--cream); font-size: 14px; line-height: 1.3 }
+.pause { position: absolute; right: 12px; bottom: 8px; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer }
+.pause input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer }
+.pause i { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(var(--cream), var(--cream)) 11px 50% / 3px 12px no-repeat, linear-gradient(var(--cream), var(--cream)) 18px 50% / 3px 12px no-repeat, #020101 }
+.pause input:checked + i { background: #020101; display: grid; place-items: center }
+.pause input:checked + i::after { content: ''; margin-left: 3px; border-left: 11px solid var(--cream); border-block: 7px solid transparent }
+.pause input:focus-visible + i { outline: 2px solid var(--yellow); outline-offset: 2px }
+@media (max-width: 559px) { .slides figcaption { right: 44px; bottom: 6px; padding: 3px 7px; font-size: 12px } .pause { right: 0; bottom: -5px } .pause i { transform: scale(.85) } }
+@media (prefers-reduced-motion: reduce) { .slides figure + figure { animation: none } .pause { display: none } .slides figcaption { right: 14px } }
+
+/* Keeps the intro readable where it meets a pale picture */
+.hero .lead, .hero .tagline { text-shadow: 0 0 8px #020101, 0 0 3px #020101 }
+
+/* Logo: badge in the top bar, full lockup in the footer */
+.brand img { display: block; height: auto }
+.top .brand img { width: 100% }
+.foot .brand .full { width: 100% }
+@media (min-width: 960px) {
+  .top .brand { left: calc(29 * var(--u)); top: calc(2 * var(--u)); width: calc(97 * var(--u)) }
+  .top::after { left: calc(136 * var(--u)) }
+  .foot .brand { top: calc(17 * var(--u)); width: calc(122 * var(--u)) }
+}
+@media (min-width: 560px) and (max-width: 959px) {
+  .top .brand { left: calc(32 * var(--u)); top: calc(5 * var(--u)); width: calc(142 * var(--u)) }
+  .top::after { left: calc(190 * var(--u)); width: calc(401 * var(--u)) }
+  .foot .brand { width: calc(118 * var(--u)) }
+}
+@media (max-width: 559px) { .top .brand { width: 104px } .foot .brand { width: 130px } }
+
+/* Every CTA is a postcard ticket (same shape as the WhatsApp / Call tickets) */
+.cta.ticket { gap: 0; background: var(--cream); color: #1a0f0a; --s: 3px; --n: 5.5px; --stub: 2.4em; line-height: 1 }
+.cta.ticket::after { content: none }
+.cta.ticket .arrow { width: 1em; height: 1em; color: inherit }
+.cta.ticket span { padding: 0 .95em 0 .75em; white-space: nowrap }
+.home .cta.ticket { width: max-content; min-height: 0; height: calc(var(--h) * var(--u)); z-index: 2 }
+@media (min-width: 960px) {
+  .hero .cta.ticket { --h: 46; --y: 414; --f: 20 }
+  .taste .cta.ticket { --h: 38; --y: 967; --f: 17 }
+  .motion .cta.ticket { --h: 30; --y: 1417.5; --f: 14 }
+  .cta.ticket { --s: calc(3 * var(--u)); --n: calc(5 * var(--u)) }
+  .motion .cta.ticket { --s: calc(2.2 * var(--u)); --n: calc(3.6 * var(--u)) }
+}
+@media (min-width: 560px) and (max-width: 959px) {
+  .hero .cta.ticket { --h: 46; --y: 451; --f: 23 }
+  .taste .cta.ticket { --h: 44; --y: 1048; --f: 20 }
+  .home .motion { --h: 249 }
+  .motion .cta.ticket { --h: 40; --y: 1662; --f: 18 }
+}
+@media (max-width: 559px) { .home .cta.ticket { height: 46px } .hero .cta.ticket { margin-top: 12px } .taste .cta.ticket { margin-top: 6px } .motion .cta.ticket { margin-top: 8px; font-size: 12.5px !important; --stub: 2em; --n: 4.5px } .motion .cta.ticket span { padding: 0 .3em 0 .45em } }
+/* Smallest phones: the label wraps so the ticket stays inside its column */
+@media (max-width: 379px) {
+  .motion .cta.ticket { width: 100%; --stub: 1.8em; padding-right: 5px }
+  .motion .cta.ticket span { white-space: normal; padding: 0 .2em 0 .4em; line-height: 1.15 }
+}
