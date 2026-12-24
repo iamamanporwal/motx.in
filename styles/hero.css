@@ -26,21 +26,25 @@
 /* Keeps the intro readable where it meets a pale picture */
 .hero .lead, .hero .tagline { text-shadow: 0 0 8px #020101, 0 0 3px #020101 }
 
-/* Logo: badge in the top bar, full lockup in the footer */
+/* Logo: animated fish-boat-tent mark and badge in the top bar, full lockup in the footer */
 .brand img { display: block; height: auto }
-.top .brand img { width: 100% }
+.top .brand { display: flex; align-items: center; flex: none; gap: var(--gap) }
+.top .mark { flex: none; width: var(--mark) }
+.top .mark img { width: 100% }
+.top .badge { flex: 1; min-width: 0 }
 .foot .brand .full { width: 100% }
 @media (min-width: 960px) {
-  .top .brand { left: calc(29 * var(--u)); top: calc(2 * var(--u)); width: calc(97 * var(--u)) }
-  .top::after { left: calc(136 * var(--u)) }
+  .top .brand { left: calc(29 * var(--u)); top: calc(2 * var(--u)); width: calc(145 * var(--u)); --mark: calc(42 * var(--u)); --gap: calc(6 * var(--u)) }
+  .top::after { left: calc(184 * var(--u)) }
   .foot .brand { top: calc(17 * var(--u)); width: calc(122 * var(--u)) }
 }
 @media (min-width: 560px) and (max-width: 959px) {
-  .top .brand { left: calc(32 * var(--u)); top: calc(5 * var(--u)); width: calc(142 * var(--u)) }
-  .top::after { left: calc(190 * var(--u)); width: calc(401 * var(--u)) }
+  .top .brand { left: calc(32 * var(--u)); top: calc(5 * var(--u)); width: calc(210 * var(--u)); --mark: calc(60 * var(--u)); --gap: calc(8 * var(--u)) }
+  .top::after { left: calc(258 * var(--u)); width: calc(333 * var(--u)) }
   .foot .brand { width: calc(118 * var(--u)) }
 }
-@media (max-width: 559px) { .top .brand { width: 104px } .foot .brand { width: 130px } }
+@media (max-width: 559px) { .top .brand { width: 152px; --mark: 42px; --gap: 6px } .foot .brand { width: 130px } }
+@media (max-width: 359px) { .top::after { background: none } }
 
 /* Every CTA is a postcard ticket (same shape as the WhatsApp / Call tickets) */
 .cta.ticket { gap: 0; background: var(--cream); color: #1a0f0a; --s: 3px; --n: 5.5px; --stub: 2.4em; line-height: 1 }

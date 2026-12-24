@@ -6,7 +6,8 @@ const isRemote = (s: string) => s.startsWith('https://')
 const MOBILE = '(max-width: 959px)'
 
 const set = (name: string, ext: string) => local[name].widths.map((w) => `/img/${name}-${w}.${ext} ${w}w`).join(', ')
-const remote = (src: string, q: string) => `${src}?auto=format&fit=max&q=70&${q}`
+/** Sanity charges for bandwidth: never ask for more than 1600px, and compress the large sizes harder (dense screens hide it). */
+const remote = (src: string, w: number) => `${src}?auto=format&fit=max&q=${w > 800 ? 60 : 70}&w=${w}`
 
 /** Absolute-able URL of the 1200x630 share card. */
 export const ogImage = (image: string) => (isRemote(image) ? `${image}?w=1200&h=630&fit=crop&fm=jpg&q=78` : `/img/${local[image] ? `${image}-og` : 'logo-og'}.jpg`)
@@ -18,9 +19,11 @@ export function Pic({ name, mobile, alt, sizes, priority, className }: {
   if (isRemote(name)) {
     // Sanity asset URLs carry their dimensions: ...-1600x900.jpg
     const [, w, h] = /-(\d+)x(\d+)\.\w+$/.exec(name) ?? [, '1600', '900']
+    const full = Math.min(Number(w), 1600)
+    const widths = [...[480, 800, 1280].filter((x) => x < full), full]
     return (
       <picture className={className}>
-        <img src={remote(name, 'w=800')} srcSet={[480, 800, 1280, 1600].map((x) => `${remote(name, `w=${x}`)} ${x}w`).join(', ')} sizes={sizes} width={Number(w)} height={Number(h)} alt={alt} {...load} />
+        <img src={remote(name, Math.min(800, full))} srcSet={widths.map((x) => `${remote(name, x)} ${x}w`).join(', ')} sizes={sizes} width={Number(w)} height={Number(h)} alt={alt} {...load} />
       </picture>
     )
   }

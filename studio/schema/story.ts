@@ -1,14 +1,26 @@
-import { defineArrayMember, defineField, defineType, type ConditionalPropertyCallback } from 'sanity'
+import { defineArrayMember, defineField, defineType, type ConditionalPropertyCallback, type ValidationContext } from 'sanity'
 
 type Parent = { kind?: unknown } | undefined
 const only = (...kinds: string[]): ConditionalPropertyCallback => ({ document }) => !kinds.includes(String((document as Parent)?.kind ?? ''))
 const PATH = /^(\/[a-z0-9-]+)+$/
 /** Artwork that ships with the website (public/img). */
-const ARTWORK = ['b-hero', 'm-hero', 'm-fort', 'm-thali', 'hero', 'fort', 'fort2', 'village', 'beach', 'thali', 'thali2', 'escapes', 'team', 'singer', 'ganesh', 'misal', 'solkadhi', 'puranpoli']
+const ARTWORK = ['b-hero', 'm-hero', 'm-fort', 'm-thali', 'hero', 'fort', 'fort2', 'village', 'beach', 'thali', 'thali2', 'escapes', 'team', 'singer', 'ganesh', 'misal', 'solkadhi', 'puranpoli', 'm-escapes', 'm-team', 'm-culture']
+
+const MAX_MB = 5
+/** Warns about pictures that waste storage and bandwidth or will look soft. Never blocks publishing. */
+const checkPicture = async (value: unknown, ctx: ValidationContext) => {
+  const ref = (value as { asset?: { _ref?: string } } | undefined)?.asset?._ref
+  if (!ref) return true
+  const [, width, ext] = /-(\d+)x\d+-(\w+)$/.exec(ref) ?? []
+  if (ext === 'gif') return 'GIFs are very heavy. Use a photo, or embed a video from YouTube.'
+  if (Number(width) < 1200) return `Only ${width} pixels wide, so it may look soft. Aim for 1600 or more.`
+  const size = await ctx.getClient({ apiVersion: '2025-02-19' }).fetch<number | null>('*[_id == $ref][0].size', { ref })
+  return size && size > MAX_MB * 1e6 ? `This file is ${(size / 1e6).toFixed(1)} MB. Save it as a JPEG about 2400 pixels wide, under ${MAX_MB} MB.` : true
+}
 
 const picture = (name: string, title: string, description: string) =>
   defineField({
-    name, title, description, type: 'image', group: 'images', options: { hotspot: true },
+    name, title, description, type: 'image', group: 'images', options: { hotspot: true }, validation: (r) => r.custom(checkPicture).warning(),
     fields: [defineField({ name: 'alt', title: 'Alt text', type: 'string', description: 'What the picture shows, in the story’s language.' })],
   })
 
@@ -81,7 +93,7 @@ export const story = defineType({
         fields: [
           defineField({ name: 'heading', type: 'string', description: 'Best written as the question a reader would ask.', validation: (r) => r.required() }),
           defineField({ name: 'body', type: 'array', of: [text] }),
-          defineField({ name: 'image', type: 'image', options: { hotspot: true }, fields: [defineField({ name: 'alt', title: 'Alt text', type: 'string' })] }),
+          defineField({ name: 'image', type: 'image', options: { hotspot: true }, validation: (r) => r.custom(checkPicture).warning(), fields: [defineField({ name: 'alt', title: 'Alt text', type: 'string' })] }),
           defineField({ name: 'artwork', title: 'Or built-in artwork', type: 'string', options: { list: ARTWORK } }),
           defineField({ name: 'imageAlt', title: 'Alt text for built-in artwork', type: 'string' }),
         ],
