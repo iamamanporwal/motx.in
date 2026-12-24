@@ -1,0 +1,378 @@
+@ /food/samosa | hub | samosa28 | Samosa
+T Samosa: Recipes, Folding, Chutney and Easy Tips
+H Samosa, | from dough to chutney.
+D Every samosa question in one place: the halwai-style recipe, crisp dough, folding, chutney, chaat, baking, freezing, calories and history.
+S The recipe, the crisp shell, the fold and the chutney, one step at a time.
+A A samosa is a fried pastry, usually filled with spiced potato and peas in India. A good one depends on three things: a stiff dough with enough fat, a dry and cooled filling, and slow frying in moderately hot oil. Start with the main recipe, then use the other guides to fix, fold, bake, freeze or serve it.
+? Which samosa recipe should a beginner start with?
+= Start with the classic potato samosa. Make eight large pieces, keep the dough stiff and fry them slowly. Once that works, try the keema or air fryer version.
+
+@ /food/samosa/samosa-recipe | recipe | samosa21 | Samosa
+T Samosa Recipe: How to Make Halwai-Style Samosa at Home
+H How do you make | halwai-style samosa at home?
+D Make halwai-style aloo samosa at home with exact flour, ghee and water, a dry potato filling and the slow-frying method that keeps the shell crisp.
+S A stiff dough, a dry potato filling and patient frying.
+A To make halwai-style samosa, rub 4 tablespoons of ghee into 2 cups of maida, knead a stiff dough with very little water and rest it for 30 minutes. Fill rolled half-circles with dry spiced potato and peas, seal them, and fry on low heat for about 15 minutes until golden. This recipe makes 8 large samosas.
+R 8 large samosas | 60 | 35 | North Indian | Snack
++ 2 cups (250 g) maida
++ 4 tbsp ghee or oil, for the dough
++ 1/2 tsp ajwain
++ 3/4 tsp salt, for the dough
++ About 1/3 to 1/2 cup cold water
++ 4 medium potatoes (500 g), boiled and cooled
++ 1/2 cup green peas, boiled
++ 1 tbsp oil, for the filling
++ 1 tsp cumin seeds
++ 1 tbsp coriander seeds, crushed
++ 1 tsp fennel seeds, crushed
++ 1 inch ginger and 2 green chillies, chopped
++ 1/2 tsp red chilli powder
++ 1 tsp amchur
++ 1/2 tsp garam masala
++ Salt to taste
++ 2 tbsp chopped coriander
++ Oil, for deep frying
+1. Mix the maida, ajwain and salt. Rub in the ghee until a handful holds its shape when pressed.
+2. Add cold water a spoon at a time and bring together a stiff dough. Cover and rest for 30 minutes.
+3. Heat 1 tablespoon of oil. Add the cumin, coriander and fennel, then the ginger and chillies. Cook for 1 minute.
+4. Break the potatoes by hand into small pieces, not a paste. Add them with the peas, powders and salt. Cook for 4 minutes until dry. Add the coriander and cool completely.
+5. Divide the dough into 4 balls. Roll each into an oval about 18 cm long and cut it in half.
+6. Wet the straight edge, overlap it into a cone, press firmly and fill with 2 to 3 tablespoons of potato. Wet the rim, make a small pleat at the back and seal.
+7. Leave the samosas uncovered for 10 minutes so the seams dry slightly.
+8. Heat the oil until a bit of dough rises slowly with small bubbles, about 140°C. Fry 4 at a time on low heat for 12 to 15 minutes, turning, until evenly golden. Raise the heat for the last minute.
+9. Drain standing upright and serve hot.
+# Why do halwais fry samosas so slowly?
+The shell is thick, so it needs time to cook through and lose its water. Very hot oil colours the outside in two minutes and leaves the inside raw. It also traps steam, which makes bubbles. Slow frying gives the firm, short bite people call **khasta**.
+# How do you know the dough is right?
+Press a fistful of flour and ghee before adding water. If it holds together, there is enough fat. The finished dough should feel firmer than chapati dough. If yours is already soft, see [how to fix samosa dough](/food/samosa/crispy-samosa-dough).
+# What can you prepare ahead?
+Make the filling a day early and refrigerate it. You can also shape and freeze raw samosas; follow the [freezing guide](/food/samosa/freeze-samosa). Serve them with [green and sweet chutney](/food/samosa/samosa-chutney).
+? Which flour is used for samosa?
+= Maida, or plain wheat flour, is the usual choice. You can replace up to half with atta, but the shell will be darker and less flaky.
+? How many samosas does 1 kg of maida make?
+= About 32 large samosas at the size used here. Small party samosas will give roughly twice as many.
+? Can I make samosa without peas?
+= Yes. Leave them out and add the same amount of potato. A few roasted peanuts add bite.
+
+@ /food/samosa/crispy-samosa-dough | article | samosa41 | Samosa
+T Why Is My Samosa Not Crispy? 7 Dough and Frying Fixes
+H Why is my samosa | not crispy?
+D Soft, oily or bubbly samosa? Find the cause and the fix: the right ghee-to-flour ratio, how stiff the dough should be and the correct oil temperature.
+S Soft, bubbly or oily: find your problem, then fix it.
+A Samosas usually turn soft because the dough has too much water, too little fat, or was fried in oil that was too hot. Use about 4 tablespoons of ghee for 2 cups of maida, knead a stiff dough, cool the filling fully, and fry at around 140°C for 12 to 15 minutes. Drain them upright, never in a covered box.
+# What is the right ratio for khasta dough?
+- **Maida:** 2 cups, about 250 g
+- **Ghee or oil:** 4 tablespoons, about 55 g
+- **Cold water:** 1/3 to 1/2 cup, added slowly
+- **Rest:** 30 minutes under a damp cloth
+
+The fat coats the flour, so less gluten forms and the shell breaks instead of stretching. This step is called **moyan**.
+# Which mistake causes which problem?
+- **Small bubbles on the shell:** the oil was too hot, or the dough was too wet.
+- **Soft after ten minutes:** it was fried too fast, so water stayed inside.
+- **Oily samosa:** the oil was too cool or the pan was crowded.
+- **Hard, like a biscuit:** too much ghee, or dough kneaded for too long.
+- **Raw layer inside:** the dough was rolled too thick, or the heat was too high.
+- **Burst seam:** wet filling, trapped air or a dry edge that did not stick.
+- **Soggy base:** hot samosas were stacked or covered.
+# How do you check oil without a thermometer?
+Drop in a pea-sized piece of dough. It should sit at the bottom for a few seconds, then rise slowly with small bubbles. If it shoots up and browns, switch off the gas and wait three minutes.
+# Can you rescue dough that is too soft?
+Yes. Knead in dry maida, one tablespoon at a time, then rest it for 15 minutes. If the dough cracks when rolled, wet your hands and knead again instead of pouring in water.
+# How do you make cold samosas crisp again?
+Heat them in an oven or air fryer at 170°C for 6 to 8 minutes. A microwave heats the filling but softens the shell. For a full batch from the start, use our [samosa recipe](/food/samosa/samosa-recipe).
+? Should samosa dough be soft or hard?
+= It should be stiff, firmer than chapati dough. A soft dough absorbs more oil and forms bubbles.
+? Does adding rava make samosa crispy?
+= It can. One tablespoon of fine rava per cup of maida gives extra crunch, but it does not replace enough ghee and slow frying.
+? Can I use oil instead of ghee in the dough?
+= Yes, in the same quantity. Ghee gives more flavour, while oil gives a slightly crunchier shell.
+
+@ /food/samosa/how-to-fold-samosa | article | samosa34 | Samosa
+T How to Fold a Samosa: Easy Triangle Shape, Step by Step
+H How do you fold | a perfect samosa triangle?
+D Learn to fold a samosa step by step: cone, fill, pleat and seal. Includes the patti method, sizes and how to stop samosas opening in hot oil.
+S Oval, half-circle, cone, fill, pleat, seal.
+A Roll the dough into an oval and cut it across the middle. Wet the straight edge of one half, overlap the two corners to make a cone, and press the seam. Fill it three-quarters full, wet the open rim, make one small pleat on the side opposite the seam, and pinch it shut. It should stand upright on its base.
+# How do you make the standing Punjabi shape?
+1. Roll a lemon-sized ball into an oval about 18 cm long and 2 mm thick.
+2. Cut it across the middle to get two half-ovals.
+3. Hold one with the straight edge on top and wet half of that edge.
+4. Bring the corners together with a 1 cm overlap. Press the seam inside and out.
+5. Close the tip of the cone tightly. Most leaks start here.
+6. Add 2 to 3 tablespoons of cooled filling. Leave 1 cm empty at the top.
+7. Wet the rim. Pinch one small pleat opposite the seam, so both sides match.
+8. Press the rim together and stand the samosa on it.
+# How do you fold samosa with patti?
+Lay a long strip in front of you. Fold one end over to make a triangle, then fold again to form a pocket. Fill the pocket and keep folding the triangle along the strip. Seal the end with a paste of 1 tablespoon of maida and 1 tablespoon of water. Keep unused strips under a damp cloth because they dry quickly.
+# Why does a samosa open while frying?
+- The edge was dry, dusty with flour or oily.
+- The filling was warm and gave off steam.
+- The cone was too full.
+- The tip had a tiny gap.
+
+Rest shaped samosas for 10 minutes before frying. If one starts to open, lift it out; loose filling burns and spoils the oil.
+# What size should you make?
+Use a 60 g ball of dough for two tea-stall-size samosas, or a 30 g ball for two party-size ones. Smaller pieces are easier for beginners and need only 8 to 10 minutes of frying. When you are ready, start with the [aloo samosa recipe](/food/samosa/samosa-recipe) or [keema samosa](/food/samosa/keema-samosa).
+? What can I use to seal a samosa?
+= Plain water works for fresh dough. For ready-made patti, use a thick paste of maida and water.
+? Can I fold samosas in advance?
+= Yes. Keep them covered in the fridge for up to 4 hours, or freeze them raw for longer storage.
+? How thick should samosa dough be rolled?
+= About 2 mm. Thinner dough may tear, and thicker dough can stay raw inside.
+
+@ /food/samosa/air-fryer-samosa | recipe | samosa27 | Samosa
+T Air Fryer Samosa Recipe: Can You Make It Without Frying?
+H Can you make samosa | without deep frying?
+D Make samosa in an air fryer or oven with only a brushing of oil. Exact temperature, time, dough changes and how to stop the shell drying out.
+S Brushed with oil, baked until crisp, no kadhai needed.
+A Yes. Brush shaped samosas with oil and air fry them at 180°C for 15 to 18 minutes, turning once, until golden. In an oven, bake at 190°C for 28 to 32 minutes. The shell is drier and more biscuit-like than a fried one, so roll the dough thinner and keep the full amount of fat in it.
+R 8 samosas | 55 | 20 | North Indian | Snack
++ 2 cups (250 g) maida
++ 4 tbsp oil, for the dough
++ 1/2 tsp ajwain
++ 3/4 tsp salt
++ About 1/2 cup cold water
++ 4 medium potatoes, boiled and cooled
++ 1/2 cup boiled peas
++ 1 tsp cumin seeds
++ 1 tsp crushed fennel
++ 1 tsp grated ginger
++ 1 green chilli, chopped
++ 1 tsp amchur
++ 1/2 tsp garam masala
++ Salt to taste
++ 2 tbsp oil, for cooking the filling and brushing
+1. Rub the oil into the maida, ajwain and salt. Add water slowly to form a firm dough. Rest for 30 minutes.
+2. Heat 1 tablespoon of oil. Fry the cumin, fennel, ginger and chilli for 1 minute. Add the potato, peas, amchur, garam masala and salt. Cook until dry, then cool.
+3. Roll the dough slightly thinner than for frying, about 1.5 mm. Shape, fill and seal 8 samosas.
+4. Heat the air fryer to 180°C for 3 minutes.
+5. Brush every side of the samosas with oil, including the folds. Place them in one layer with gaps between them.
+6. Cook for 10 minutes, turn, brush any dry patches and cook for 5 to 8 minutes more, until golden.
+7. Rest for 3 minutes before serving. The shell becomes crisper as steam escapes.
+# Air fryer or oven: what changes?
+- **Air fryer:** 180°C, 15 to 18 minutes, one layer only.
+- **Oven:** 190°C, 28 to 32 minutes, on a hot tray, turned once.
+- **Frozen samosas:** 170°C in an air fryer for about 20 minutes. Do not thaw them.
+
+Machines differ, so check five minutes early the first time.
+# Why does baked samosa turn pale or hard?
+Pale patches are places the oil brush missed. A hard shell usually means the dough had too little fat or stayed in too long. Do not cut the oil in the dough to save calories; that is what keeps the shell tender.
+# Is it lighter than a fried samosa?
+It takes in less oil, but the maida, potato and fat in the dough are still there. See [how many calories are in a samosa](/food/samosa/samosa-calories) for a full breakdown.
+? Can I air fry shop-bought frozen samosas?
+= Yes. Follow the packet if it gives a time. Otherwise start at 170°C for about 20 minutes and check that the centre is steaming hot.
+? Do I need to put foil in the air fryer?
+= No. Air must move around the samosas, so foil can leave the base soft. Lightly oil the basket instead.
+
+@ /food/samosa/samosa-chaat | recipe | samosa5 | Samosa
+T Samosa Chaat Recipe: How to Make It Street Style at Home
+H How do you make | street-style samosa chaat?
+D Turn hot or leftover samosas into samosa chaat with chole, curd, green and sweet chutney, onion and sev. Includes the right order of toppings.
+S Crushed samosa, hot chole, cold curd and plenty of crunch.
+A For samosa chaat, break a hot samosa into pieces, pour over a ladle of hot, slightly thin chole, then add whisked curd, green chutney, sweet tamarind chutney, onion, chaat masala and sev. Serve at once. If the chole and chutneys are ready, it takes about 10 minutes, and it is a good use for yesterday's samosas.
+R 4 plates | 15 | 15 | North Indian | Snack
++ 4 large samosas
++ 2 cups cooked chole or white peas
++ 1 tbsp oil
++ 1 tsp cumin seeds
++ 1 tsp grated ginger
++ 1 tomato, finely chopped
++ 1 tsp chole masala
++ Salt to taste
++ 1 cup thick curd
++ 1 tsp sugar
++ 1/4 cup green chutney
++ 1/4 cup sweet tamarind chutney
++ 1 onion, finely chopped
++ 1/2 tsp chaat masala
++ 1/2 tsp roasted cumin powder
++ 1/2 cup fine sev
++ Coriander leaves
+1. Heat the oil and add the cumin, ginger and tomato. Cook until soft. Add the chole masala, cooked chole, salt and 1 cup of water. Simmer for 8 minutes, mashing a few chole to thicken it lightly.
+2. Whisk the curd with the sugar and a pinch of salt until smooth.
+3. Warm the samosas in an oven or air fryer at 170°C for 6 to 8 minutes.
+4. Put one samosa on each plate and break it into 4 or 5 pieces.
+5. Pour hot chole over the pieces, then add curd and both chutneys.
+6. Finish with onion, chaat masala, cumin powder, sev and coriander. Serve immediately.
+# What is the right order for the toppings?
+Hot chole goes first so the shell drinks some gravy. Curd comes next and cools it. Chutneys go over the curd, so each spoon gets both. Sev always goes last, because it softens in a minute.
+# How do you stop it becoming mushy?
+Reheat the samosa until crisp, keep the pieces large and use only one ladle of chole. For a party, set out bowls and let people build their own plate.
+# What if there is no chole?
+Use boiled chickpeas in a quick tomato gravy, or skip them and make a dry version with curd, chutney and onion. You will need both of our [samosa chutneys](/food/samosa/samosa-chutney). If you like this, try [dahi puri](/food/pani-puri/dahi-puri) too.
+? Can I make samosa chaat with leftover samosa?
+= Yes. Use samosas that were refrigerated within two hours of cooking, and reheat them until steaming hot.
+? Is samosa chaat served hot or cold?
+= Both at once. The samosa and chole are hot, while the curd and chutneys are cool.
+
+@ /food/samosa/samosa-chutney | recipe | samosa29 | Samosa
+T Samosa Chutney Recipe: Green and Sweet Imli Chutney
+H Which chutney | goes best with samosa?
+D Two chutneys for samosa: a bright green coriander-mint chutney and a sweet tamarind chutney. Exact quantities, colour tips and storage times.
+S One sharp and green, one dark and sweet. You want both.
+A Samosa is best with two chutneys: a sharp green one made from coriander, mint, green chilli and lemon, and a sweet one made from tamarind and jaggery. The green chutney takes 5 minutes in a mixer. The sweet one simmers for about 12 minutes and keeps in the fridge for around two weeks in a clean jar.
+R About 8 servings | 15 | 12 | North Indian | Condiment
++ Green chutney: 2 cups coriander leaves with tender stems
++ 1 cup mint leaves
++ 2 to 3 green chillies
++ 1 inch ginger
++ 2 tbsp roasted chana dal or plain sev
++ 1 tbsp lemon juice
++ 1/2 tsp cumin seeds
++ 1/2 tsp salt
++ 3 to 4 tbsp ice-cold water
++ Sweet chutney: 1/4 cup seedless tamarind (60 g)
++ 3/4 cup grated jaggery (150 g)
++ 1 1/2 cups hot water
++ 1/2 tsp roasted cumin powder
++ 1/2 tsp dry ginger powder
++ 1/2 tsp Kashmiri chilli powder
++ 1/2 tsp black salt
+1. For the green chutney, put everything in a small mixer jar with ice-cold water. Blend in short bursts until smooth. Taste for salt and lemon.
+2. For the sweet chutney, soak the tamarind in the hot water for 15 minutes. Mash and strain it.
+3. Put the tamarind pulp and jaggery in a pan. Simmer for 10 to 12 minutes, stirring, until it lightly coats a spoon.
+4. Stir in the cumin, dry ginger, chilli and black salt. Cook for 1 minute more.
+5. Cool before bottling. It thickens as it cools, so stop while it is still pourable.
+# How do you keep green chutney green?
+Use ice-cold water, blend in short bursts and add the lemon. Heat from a long blend dulls the leaves. Too much mint also darkens the colour and adds bitterness, so keep twice as much coriander as mint.
+# Why add roasted chana dal or sev?
+It thickens the chutney, so water does not separate on the plate. Halwai chutney often clings to the samosa for this reason.
+# How long do they keep?
+- **Green chutney:** 3 days in the fridge, or 1 month frozen in an ice tray.
+- **Sweet chutney:** about 2 weeks in the fridge. Always use a dry spoon.
+
+The sweet chutney is also the base for [meetha pani](/food/pani-puri/meetha-pani). Both go on [samosa chaat](/food/samosa/samosa-chaat).
+? Can I make green chutney without mint?
+= Yes. Use 3 cups of coriander and a little extra lemon. The taste is milder and the colour stays bright.
+? Can I use dates instead of jaggery?
+= Yes. Simmer 10 soft, seedless dates with the tamarind, blend and strain. Add jaggery only if it still tastes sour.
+
+@ /food/samosa/samosa-calories | article | samosa39 | Samosa
+T How Many Calories Are in One Samosa? A Simple Breakdown
+H How many calories | are in one samosa?
+D One 100 g aloo samosa has roughly 250 to 300 calories. See where they come from, how size changes the number and how to make a lighter plate.
+S One large samosa, broken down into flour, fat and potato.
+A One large aloo samosa of about 100 g has roughly 250 to 300 calories. Most of them come from the maida shell and the fat in it, not the potato. A small party samosa of 40 to 50 g has about 110 to 150. The exact number depends on size, thickness of the shell and how much oil it absorbs.
+# Where do the calories come from?
+This is our estimate for one large samosa from the [home recipe](/food/samosa/samosa-recipe), using standard values for each ingredient:
+- **Maida, about 30 g:** 110 calories
+- **Ghee in the dough, about 6 g:** 55 calories
+- **Potato and peas, about 65 g:** 55 calories
+- **Oil absorbed in frying, about 6 to 8 g:** 55 to 70 calories
+
+That adds up to roughly 275 to 290. Oil absorption is the least certain part.
+# Do chutney and chaat change the number?
+Green chutney adds very little. A tablespoon of sweet tamarind chutney adds about 30 to 40 calories, mostly from jaggery. A plate of samosa chaat with chole, curd and sev can reach 450 or more, so treat it as a meal.
+# Is an air-fried samosa much lighter?
+It saves most of the oil absorbed in frying, about 40 to 60 calories a piece. The flour and the fat in the dough stay the same. Our [air fryer samosa](/food/samosa/air-fryer-samosa) uses a brushing of oil.
+# How can you enjoy one without overdoing it?
+- Have one, with curd or a bowl of salad.
+- Make the small size at home.
+- Choose green chutney over sweet.
+- Eat it fresh and hot, when one piece satisfies more.
+
+These numbers are general information. If you follow a diet for a medical condition, ask your doctor or dietitian.
+? Is samosa good for weight loss?
+= It is high in calories for its size, so it is better as an occasional snack. One piece can still fit into a day's food if the rest is balanced.
+? How many samosas can I eat in a day?
+= There is no fixed safe number. For most people, one large samosa is already a full snack.
+? How much protein is in a samosa?
+= A large potato samosa has only about 4 to 5 g. Keema or paneer fillings have more.
+
+@ /food/samosa/samosa-history | article | samosa22 | Samosa
+T Which Country Invented the Samosa? Its Real History
+H Which country | did the samosa come from?
+D The samosa did not begin with potatoes, and probably not in India. Follow its journey from sanbosag to the aloo samosa, with what is known and unknown.
+S A Persian name, a royal menu and a very late potato.
+A The samosa most likely came from the Middle East or Central Asia, not India. Its name is linked to the Persian word sanbosag. It reached South Asia around the 13th or 14th century, when versions were filled with meat and nuts. The potato samosa came much later, because potatoes are from South America and reached India through European trade.
+# What do the early records say?
+The Iranian historian Abolfazl Beyhaqi, who lived from 995 to 1077, mentioned the pastry in his history. In the 14th century, the traveller Ibn Battuta described **sambusak** at the court of Muhammad bin Tughluq in Delhi. It was a small pastry stuffed with minced meat and nuts.
+# When did potato enter the samosa?
+Potatoes and chillies are native to the Americas. They came to India with Portuguese and other European trade from the 16th century onwards, and potato farming spread later still. So the aloo samosa is an Indian creation built on an older imported pastry.
+# What is samosa called in other places?
+- **Shingara or singara:** Bengal, Odisha and Bangladesh
+- **Sambusa or sambusak:** the Arab world and East Africa
+- **Samsa:** Central Asia, where it is usually baked
+- **Chamuça:** Portugal, Goa and Mozambique
+- **Lukhmi:** a flat, square meat version in Hyderabad
+# What is still not certain?
+No one can name an inventor, a town or a year. Stories that do so rarely give a source. The safe answer is an origin in the Middle East or Central Asia, followed by a complete change of character in India. To taste an older idea, make a [keema samosa](/food/samosa/keema-samosa). For the modern one, use the [aloo recipe](/food/samosa/samosa-recipe).
+> Wikipedia: Samosa | https://en.wikipedia.org/wiki/Samosa
+> Dawn: Food Stories, Samosa | https://www.dawn.com/news/1192717
+> Quartz: A short history of the samosa | https://qz.com/india/335836/a-short-history-of-the-samosa
+? Is samosa an Indian dish?
+= The potato samosa is Indian. The filled pastry it developed from came from the Middle East or Central Asia.
+? Which state is famous for samosa?
+= No single state owns it. Punjab and Uttar Pradesh are known for large potato samosas, while Bengal has the smaller shingara.
+
+@ /food/samosa/freeze-samosa | article | samosa32 | Samosa
+T How to Freeze Samosas and Fry Them Later Without Cracks
+H Can you freeze samosas | and fry them later?
+D Freeze raw or half-fried samosas for parties and Ramadan. Learn which method stays crisp, how long they keep and why you should not thaw them first.
+S Make fifty on Sunday, fry six on Friday.
+A Yes. Freeze shaped raw samosas on a tray for 2 to 3 hours, then move them to an airtight bag for up to 2 months. Fry them straight from the freezer on low heat; do not thaw them. For the crispest result, half-fry them for 5 to 6 minutes before freezing and finish them later.
+# Which is better: raw or half-fried?
+- **Raw:** less work now. The shell can crack if the filling is wet. It needs 18 to 20 minutes of slow frying.
+- **Half-fried:** more work now, but it holds its shape and needs only 6 to 8 minutes later.
+- **Fully fried:** useful for leftovers. Reheat in an oven. It will not be as crisp as fresh.
+# How do you freeze them step by step?
+1. Cook the filling until dry, then cool it fully.
+2. Shape and seal. Leave uncovered for 10 minutes.
+3. For the half-fried method, fry on low heat for 5 to 6 minutes, before they colour. Cool completely.
+4. Set them on a lined tray without touching each other.
+5. Freeze for 2 to 3 hours until hard.
+6. Pack in a zip bag, press out the air and write the date on it.
+# How do you fry frozen samosas?
+Heat the oil to about 140°C. Add only 3 or 4, because cold samosas drop the oil temperature quickly. Keep the heat low until the centre is hot, then raise it for the last minute. Water crystals make hot oil spit, so brush off loose ice and lower them in gently.
+# Which fillings freeze badly?
+Boiled potato can turn slightly grainy, so mash it a little more than usual. Avoid raw onion, watery vegetables and fresh paneer in large pieces. [Keema filling](/food/samosa/keema-samosa) freezes very well.
+? How long do samosas last in the fridge?
+= Cooked samosas keep for 3 to 4 days if refrigerated within two hours. Reheat them until steaming hot.
+? Can I freeze samosa dough?
+= Yes, for about a month. Thaw it overnight in the fridge and knead it briefly before rolling.
+? Why do frozen samosas crack?
+= Usually because the dough dried in the freezer or the filling was wet. Wrap them airtight and cook the filling until dry.
+> USDA: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+
+@ /food/samosa/keema-samosa | recipe | ai-keema | Samosa
+T Keema Samosa Recipe: How to Make Crispy Mutton Samosa
+H How do you make | crispy keema samosa?
+D Make keema samosa with mutton or chicken mince, thin patti and a dry onion filling. Clear steps to prevent soggy corners, plus freezing tips.
+S Thin patti, dry spiced mince and a squeeze of lemon.
+A To make keema samosa, cook 400 g of mince with ginger, garlic and spices until completely dry, then stir in raw chopped onion, coriander and mint. Fold it in thin samosa patti, seal with flour paste, and fry on medium heat for 5 to 6 minutes. This makes about 20 small samosas.
+R 20 small samosas | 40 | 40 | Indian | Snack
++ 400 g mutton or chicken mince
++ 1 tbsp oil
++ 1 tbsp ginger-garlic paste
++ 2 green chillies, chopped
++ 1/4 tsp turmeric
++ 1 tsp red chilli powder
++ 1 tsp coriander powder
++ 1 tsp garam masala
++ 1 tsp salt
++ 2 onions, finely chopped
++ 1/2 cup chopped coriander and mint
++ 1 tbsp lemon juice
++ 20 samosa patti
++ 2 tbsp maida mixed with 2 tbsp water, to seal
++ Oil, for frying
+1. Heat the oil and cook the ginger-garlic paste and chillies for 1 minute.
+2. Add the mince, turmeric, chilli, coriander powder and salt. Break up every lump as it cooks.
+3. Cover and cook on low heat until done, about 15 minutes for mutton and 8 for chicken. Uncover and cook until no liquid is left.
+4. Add the garam masala. Cool fully, then mix in the onion, herbs and lemon juice.
+5. Fold one end of a patti into a triangular pocket. Add 1 heaped tablespoon of keema and fold to the end. Seal with the flour paste.
+6. Heat the oil to about 160°C. Fry in batches for 5 to 6 minutes, turning, until deep golden.
+7. Drain on a rack and serve with lemon and green chutney.
+# Why is the onion added raw?
+Onion releases water when cooked. Added to cold keema, it softens during frying but keeps a little bite and sweetness. Squeeze it in a cloth first if it is very juicy.
+# How do you stop the keema samosa getting oily?
+Close the corners fully. Oil enters through a gap at the tip and collects in the mince. Medium heat matters too: thin patti burns at a high temperature and drinks oil at a low one.
+# Can you use homemade dough?
+Yes. Use the thick shell from the [classic samosa recipe](/food/samosa/samosa-recipe) and fry slowly at 140°C. If patti folding is new to you, see the [folding guide](/food/samosa/how-to-fold-samosa).
+? Should keema be cooked before filling samosa?
+= Yes. Always cook the mince fully first. Thin patti browns too quickly to cook raw meat safely.
+? Can I make keema samosa ahead for iftar?
+= Yes. Shape and freeze them for up to 2 months, then fry straight from the freezer on medium-low heat.
+? What is a vegetarian swap for keema?
+= Use soaked and squeezed soya granules, cooked with the same spices until dry.

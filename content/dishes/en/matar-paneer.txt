@@ -1,0 +1,387 @@
+@ /food/matar-paneer | hub | matar9 | Paneer
+T Matar Paneer: Recipes, Gravy Tips and Paneer Guide
+H Matar paneer, | done properly.
+D Matar paneer made easy: classic, dhaba, cooker and no onion-garlic recipes, soft paneer, thick gravy, homemade paneer, calories and party quantities.
+S Soft paneer, sweet peas and a gravy worth mopping up.
+A Matar paneer is a North Indian curry of green peas and paneer in an onion-tomato gravy. A good one needs a well-cooked masala, peas that are tender but whole, and paneer added at the end so it stays soft. Start with the classic recipe, then choose the dhaba, cooker or no onion-garlic version.
+? What should I eat with matar paneer?
+= Roti, tandoori roti, naan, paratha or jeera rice all work. Add onion salad and a bowl of curd.
+
+@ /food/matar-paneer/matar-paneer-recipe | recipe | matar21 | Paneer
+T Matar Paneer Recipe: How to Make It at Home Step by Step
+H How do you make | matar paneer at home?
+D Easy matar paneer recipe for four with 250 g paneer, green peas and a smooth onion-tomato gravy. Clear steps, common mistakes and serving ideas.
+S 250 g paneer, one cup of peas and forty minutes.
+A To make matar paneer, fry onion, ginger and garlic until golden, add tomatoes and spices, and cook until the oil separates. Blend the masala if you want a smooth gravy. Simmer the peas in it with 1.5 cups of water until tender, then add 250 g of paneer and cook for just 3 to 4 minutes.
+R 4 people | 15 | 30 | North Indian | Main course
++ 250 g paneer, cubed
++ 1 1/4 cups green peas, fresh or frozen
++ 3 tbsp oil or ghee
++ 1 tsp cumin seeds
++ 1 bay leaf
++ 2 medium onions, finely chopped
++ 1 tbsp ginger-garlic paste
++ 3 medium tomatoes, pureed
++ 1/2 tsp turmeric
++ 1 tsp Kashmiri chilli powder
++ 2 tsp coriander powder
++ 1/2 tsp garam masala
++ 1 tsp salt, or to taste
++ 1 1/2 cups hot water
++ 1 tsp kasuri methi
++ 2 tbsp cream or milk, optional
++ Coriander leaves
+1. Soak the paneer in warm, lightly salted water while you cook the gravy.
+2. Heat the oil. Add the cumin and bay leaf, then the onions. Cook on medium heat for 8 to 10 minutes until golden brown.
+3. Add the ginger-garlic paste and cook for 1 minute.
+4. Lower the heat. Add the turmeric, chilli and coriander powders with 2 tablespoons of water. Stir for 30 seconds.
+5. Add the tomato puree and salt. Cook for 7 to 8 minutes until thick and oil shows at the edges.
+6. Add the peas and hot water. Cover and simmer until tender: about 6 minutes for frozen peas, 12 to 15 for fresh.
+7. Mash a few peas against the pan to thicken the gravy.
+8. Drain the paneer and add it with the garam masala and crushed kasuri methi. Simmer for 3 to 4 minutes.
+9. Stir in the cream, top with coriander and rest for 5 minutes before serving.
+# What is the most important step?
+Cooking the onion and tomato long enough. If the masala still smells sharp or looks watery, wait. No amount of garam masala will cover raw tomato.
+# Should you fry the paneer?
+It is optional. Unfried paneer is softer and takes in gravy. Lightly fried paneer holds its shape for buffets. Either way, read [how to keep paneer soft](/food/matar-paneer/soft-paneer).
+# How do you change the style?
+- Richer and spicier: [dhaba-style matar paneer](/food/matar-paneer/dhaba-style-matar-paneer)
+- For fasting days or a satvik meal: [no onion-garlic version](/food/matar-paneer/without-onion-garlic)
+- Faster: [pressure cooker method](/food/matar-paneer/pressure-cooker-matar-paneer)
+? Can I make matar paneer without cream?
+= Yes. Most home versions have none. Use 2 tablespoons of milk or a spoon of cashew paste if you want it richer.
+? How much paneer is needed for 4 people?
+= About 250 g with one cup of peas. Use 300 to 350 g if it is the only curry.
+? How long does matar paneer keep?
+= Up to 3 days in the fridge if chilled within two hours. Reheat gently and add a splash of water.
+
+@ /food/matar-paneer/without-onion-garlic | recipe | matar12 | Satvik
+T Matar Paneer Without Onion and Garlic: Easy Satvik Recipe
+H How do you make matar paneer | without onion and garlic?
+D Make thick, tasty matar paneer without onion or garlic using tomato, cashew, ginger and hing. Suitable for satvik meals, puja days and temple food.
+S Tomato, cashew, ginger and hing do the work.
+A To make matar paneer without onion and garlic, cook tomato puree with ginger, green chilli, hing and cumin, then add a paste of cashews and curd for body. Simmer the peas until tender and add paneer at the end. Cashew replaces the thickness onion gives, while hing and kasuri methi add depth.
+R 4 people | 20 | 25 | North Indian | Main course
++ 250 g paneer, cubed
++ 1 1/4 cups green peas
++ 4 medium tomatoes
++ 1 inch ginger
++ 1 to 2 green chillies
++ 12 cashews, soaked in hot water for 15 minutes
++ 2 tbsp fresh curd
++ 3 tbsp ghee
++ 1 tsp cumin seeds
++ 1/4 tsp hing
++ 1/2 tsp turmeric
++ 1 tsp Kashmiri chilli powder
++ 2 tsp coriander powder
++ 1/2 tsp fennel powder
++ 1/2 tsp garam masala
++ 1/2 tsp sugar
++ 1 tsp salt
++ 1 1/2 cups hot water
++ 1 tsp kasuri methi
+1. Blend the tomatoes, ginger and chillies until smooth. Separately, blend the cashews and curd to a fine paste.
+2. Heat the ghee. Add the cumin, then the hing.
+3. Lower the heat and add the turmeric, chilli, coriander and fennel powders. Stir for 10 seconds.
+4. Pour in the tomato mixture at once. Add the salt and cook for 9 to 10 minutes until thick and shiny.
+5. Turn the heat to low. Add the cashew-curd paste, stirring all the time, for 2 minutes.
+6. Add the peas and hot water. Cover and simmer until the peas are tender, 6 to 12 minutes.
+7. Add the paneer, sugar, garam masala and crushed kasuri methi. Cook for 3 minutes. Rest and serve.
+# How do you thicken it without onion?
+- **Cashew paste:** mild and creamy.
+- **Melon seeds (magaz):** a cheaper option, used the same way.
+- **Mashed peas or a boiled potato:** good for a nut-free meal.
+- **Roasted besan, 1 teaspoon:** add it with the dry spices and stir well.
+# Is this suitable for a vrat?
+It is satvik, but not automatically suitable for a Navratri fast. Many families do not eat peas, turmeric, hing or ordinary salt during a vrat. Follow your own family's rules, and use sendha namak if needed. Some hing is mixed with wheat flour, so check the packet if you avoid gluten.
+# Why did the curd split?
+The heat was too high or the curd was sour and cold. Use fresh curd at room temperature, mix it with the cashew paste and add it on low heat. For more body, see [how to thicken the gravy](/food/matar-paneer/thick-gravy).
+? What can replace garlic in matar paneer?
+= Hing gives a similar savoury depth. Use only a quarter of a teaspoon and fry it in hot ghee.
+? Is matar paneer without onion and garlic Jain food?
+= Not with this recipe, because it contains ginger, a root. Leave the ginger out and use dry spices and green chilli to suit most Jain kitchens.
+
+@ /food/matar-paneer/dhaba-style-matar-paneer | recipe | matar24 | Dhaba
+T Dhaba Style Matar Paneer Recipe: Punjabi Masala Gravy
+H How do you make | dhaba-style matar paneer?
+D Make Punjabi dhaba-style matar paneer with coarse masala, whole spices, slow-cooked onion and a smoky finish. Bold, rustic and made without cream.
+S Coarse masala, slow onions and a little smoke.
+A Dhaba-style matar paneer has a coarse, dark gravy instead of a smooth, creamy one. Cook chopped onions slowly until brown, use crushed coriander and whole spices, and fry the tomato masala until oil separates. Finish with kasuri methi, ginger and an optional charcoal smoke for two minutes. It uses no cream.
+R 4 people | 20 | 45 | Punjabi | Main course
++ 250 g paneer, in large cubes
++ 1 1/4 cups green peas
++ 4 tbsp mustard oil or ghee
++ 1 tsp cumin seeds
++ 1 black cardamom, 1 bay leaf, 2 cloves, 1 inch cinnamon
++ 3 onions, finely chopped
++ 1 1/2 tbsp crushed ginger and garlic
++ 2 green chillies, slit
++ 4 tomatoes, finely chopped
++ 1 tbsp coarsely crushed coriander seeds
++ 1/2 tsp turmeric
++ 1 1/2 tsp red chilli powder
++ 2 tbsp curd
++ 1 tsp salt
++ 1/2 tsp garam masala
++ 1 tsp kasuri methi
++ 1 inch ginger, cut in thin strips
++ 1 small piece natural charcoal and 1 tsp ghee, optional
+1. If using mustard oil, heat it until it just smokes, then let it cool slightly. Add the cumin and whole spices.
+2. Add the onions and a pinch of salt. Cook on medium-low heat for 15 minutes until evenly brown.
+3. Add the crushed ginger-garlic, green chillies and crushed coriander. Cook for 2 minutes.
+4. Add the turmeric and chilli with a splash of water, then the tomatoes and salt. Cook for 10 to 12 minutes, mashing, until the masala leaves the pan.
+5. Lower the heat and stir in the curd for 1 minute.
+6. Add the peas and 1 1/4 cups of hot water. Cover and cook until tender.
+7. Add the paneer, garam masala and kasuri methi. Simmer for 4 minutes. Top with the ginger strips.
+8. For smoke, set a small steel bowl on the curry. Put in a red-hot coal, add the ghee and cover for 2 minutes. Remove the bowl.
+# What gives food its dhaba taste?
+Not a secret powder. It is brown onion, enough fat, freshly crushed coriander and a masala fried until it darkens. Rushing the onions is the usual reason home curry tastes flat.
+# How is it different from the restaurant version?
+Restaurant gravies are often blended with cashew and finished with cream. A dhaba gravy is chopped by hand, so you can see onion and tomato. For the smoother home version, use our [classic recipe](/food/matar-paneer/matar-paneer-recipe).
+# How do you use charcoal safely?
+Use only natural lump charcoal, never quick-light briquettes. Heat it over a flame with tongs, open a window and never leave coal burning in a closed room.
+? Which masala is best for matar paneer?
+= Coriander, cumin, turmeric, Kashmiri chilli, garam masala and kasuri methi are enough. Fresh spices matter more than the brand.
+? Can I use ordinary oil instead of mustard oil?
+= Yes. Use any neutral oil, or half oil and half ghee.
+
+@ /food/matar-paneer/pressure-cooker-matar-paneer | recipe | matar23 | Paneer
+T Matar Paneer in Pressure Cooker Recipe: How Many Whistles?
+H How many whistles | for matar paneer in a cooker?
+D Make matar paneer in a pressure cooker in 30 minutes. One whistle for frozen peas, two for fresh, plus when to add paneer so it does not turn rubbery.
+S One pot, one or two whistles, paneer last.
+A Cook matar paneer for 2 whistles on medium heat with fresh peas, or 1 whistle with frozen peas. Make the onion-tomato masala in the cooker first, add the peas and 1 cup of water, and close the lid. Add paneer only after the pressure has dropped, then simmer for 3 minutes with the lid off.
+R 4 people | 10 | 20 | North Indian | Main course
++ 250 g paneer, cubed
++ 1 1/4 cups green peas
++ 2 tbsp oil
++ 1 tsp cumin seeds
++ 2 onions, roughly chopped
++ 3 tomatoes, roughly chopped
++ 1 inch ginger and 5 garlic cloves
++ 1/2 tsp turmeric
++ 1 tsp red chilli powder
++ 2 tsp coriander powder
++ 1 tsp salt
++ 1 cup water
++ 1/2 tsp garam masala
++ 1 tsp kasuri methi
+1. Blend the onions, ginger and garlic coarsely. Blend the tomatoes separately.
+2. Heat the oil in the cooker. Add the cumin and the onion paste. Cook for 6 to 7 minutes until light brown.
+3. Add the turmeric, chilli and coriander powders, then the tomato and salt. Cook for 5 minutes until thick.
+4. Add the peas and 1 cup of water. Scrape the bottom well, so nothing sticks.
+5. Close and cook on medium heat: 1 whistle for frozen peas, 2 for fresh.
+6. Leave it for 5 minutes, then release the remaining pressure carefully.
+7. Add the paneer, garam masala and kasuri methi. Simmer uncovered for 3 minutes.
+# Can everything go in at once?
+You can put onion, tomato, spices, peas and water in together for 3 whistles, then blend and add paneer. It is quick, but the taste is flatter, because the masala never fries. If you do this, finish with a tadka of ghee, cumin and chilli.
+# Why should paneer not be pressure cooked?
+High heat squeezes water out of it, so it becomes tight and chewy. It is ready to eat already and only needs warming.
+# What if the peas are mushy or hard?
+- **Mushy:** use one whistle fewer next time. Mash them all and call it thick gravy.
+- **Hard:** simmer with the lid off for 5 to 8 minutes. Old, dry peas take longer.
+
+Our [fresh, frozen and dried peas guide](/food/matar-paneer/fresh-frozen-dried-peas) explains the difference.
+? How much water should I add in the cooker?
+= One cup is enough for 4 servings. Little water escapes in a cooker, so add more only at the end.
+? Can I make it in an Instant Pot?
+= Yes. Use the sauté setting for the masala, then cook on high pressure for 1 minute for frozen peas or 3 minutes for fresh. Release the pressure and add the paneer.
+
+@ /food/matar-paneer/thick-gravy | article | matar14 | Gravy
+T How to Make Matar Paneer Gravy Thick: 8 Easy Methods
+H How do you make | matar paneer gravy thick?
+D Watery matar paneer? Thicken the gravy with mashed peas, cashew, besan, curd or simple reduction. Exact amounts, plus how to fix a split sauce.
+S Fix it now, then stop it happening next time.
+A The quickest way to thicken matar paneer is to mash a quarter of the peas into the gravy and simmer it uncovered for 5 minutes. For a richer result, add a paste of 10 to 12 cashews. To avoid thin gravy next time, cook the onion and tomato until the oil separates before adding any water.
+# What can you use to thicken it now?
+Amounts are for 4 servings:
+1. **Mashed peas:** 3 to 4 tablespoons. No extra ingredient needed.
+2. **Open simmering:** 5 to 8 minutes, before the paneer goes in.
+3. **Cashew paste:** 10 to 12 soaked nuts. Creamy and mild.
+4. **Melon seed paste:** 2 tablespoons. Cheaper than cashew.
+5. **Roasted besan:** 2 teaspoons mixed in water. Cook for 5 minutes.
+6. **Crumbled paneer:** 2 tablespoons, whisked in.
+7. **Boiled potato:** half a small one, mashed very smooth.
+8. **Thick curd:** 2 tablespoons with 1/2 teaspoon of besan, on low heat.
+# Why did it turn out watery?
+- The tomatoes were not cooked down.
+- Frozen peas went in with their ice.
+- Cold water was added in one go.
+- The onions were chopped in large pieces and never softened.
+- It was served immediately. Gravy thickens as it rests for 5 to 10 minutes.
+# Should you use cornflour?
+It works, but the gravy looks glossy and can taste like a sauce. If you must, mix 1 teaspoon with cold water. Besan or cashew suits this dish better.
+# How do you fix a split or oily gravy?
+If curd or cream has split, take the pan off the heat and whisk in 2 tablespoons of cashew paste or warm milk. If there is too much oil, tilt the pan and spoon it off. Then return to the [main recipe](/food/matar-paneer/matar-paneer-recipe) and add the paneer last.
+? How do I thicken matar paneer without cashew?
+= Mash some peas, or add 2 teaspoons of roasted besan. Both are cheap, and besan has no nuts.
+? Why does my gravy taste raw?
+= The onion or tomato needs more cooking. Simmer it uncovered, and wait until oil appears around the edge.
+? How do I make thick gravy thin again?
+= Stir in hot water, a few tablespoons at a time, and check the salt.
+
+@ /food/matar-paneer/soft-paneer | article | matar29 | Paneer
+T How to Keep Paneer Soft in Gravy: Stop It Going Rubbery
+H Why does paneer | become hard and rubbery?
+D Paneer turns rubbery when it is overheated. Learn how to soak, fry, simmer and store paneer so it stays soft in matar paneer and other curries.
+S Warm water, gentle heat and good timing.
+A Paneer becomes rubbery when high heat or long cooking squeezes out its water. To keep it soft, soak the cubes in warm, salted water for 10 to 15 minutes, add them at the very end and simmer for only 3 to 4 minutes. If you fry them, stop at pale gold and put them straight into warm water.
+# What is the right way, step by step?
+1. Bring paneer to room temperature.
+2. Cut 2 cm cubes. Very small pieces dry faster.
+3. Soak in hot, not boiling, water with 1/2 teaspoon of salt.
+4. Finish the gravy fully before you drain the paneer.
+5. Add the paneer, cover and simmer on low heat for 3 to 4 minutes.
+6. Turn off the heat and rest for 5 minutes.
+# Should you fry it?
+Frying adds flavour and helps the cubes hold together in large batches. Use medium heat and 1 tablespoon of oil, for about 30 to 40 seconds a side. Move the pieces into warm salted water at once. Deep brown cubes will be chewy.
+# Does the type of paneer matter?
+Yes. Paneer made from full-fat milk is softer. Low-fat paneer firms up quickly and suits bhurji more than curry. Fresh paneer should smell of milk, not sour, and should not feel slimy. You can also [make paneer at home](/food/matar-paneer/paneer-at-home).
+# How do you store it?
+- **Opened packet or fresh block:** cover with water, change it daily and use within 2 to 3 days.
+- **Freezer:** cube it and freeze for up to 2 months. The texture becomes a little crumbly.
+- **From the freezer:** put it in hot water for 15 minutes before cooking.
+# Can hard paneer be saved?
+Often. Soak the cubes in hot salted water for 15 to 20 minutes. If they remain tough, grate them into the gravy, where they add body.
+? How long should paneer be cooked in gravy?
+= Three to four minutes on low heat. It only needs to become hot and take in some flavour.
+? Should paneer be soaked in hot or cold water?
+= Use hot water before cooking to soften it. Use cold water for storage in the fridge.
+? Can paneer be eaten raw?
+= Fresh, properly stored paneer made from pasteurised milk can be eaten without cooking. If it smells sour or feels slimy, throw it away.
+
+@ /food/matar-paneer/fresh-frozen-dried-peas | article | matar7 | Green peas
+L Best Peas for Matar Paneer
+T Fresh, Frozen or Dried Peas for Matar Paneer: Which Is Best?
+H Which peas are best | for matar paneer?
+D Fresh, frozen or dried peas? Compare cooking time, quantity and taste for matar paneer, keep peas green, and learn to freeze winter matar at home.
+S Winter pods, freezer bags and dried peas compared.
+A Fresh winter peas have the best flavour for matar paneer, but good frozen peas are almost as sweet and cook in about 6 minutes. Dried green peas also work if soaked for 8 hours and pressure cooked, though they taste earthier. For 250 g of paneer, use about 1.25 cups of shelled peas of any kind.
+# How do they compare?
+- **Fresh:** 12 to 15 minutes in gravy. Sweetest from December to February in much of north India.
+- **Frozen:** 5 to 7 minutes. Already blanched, and available all year.
+- **Dried:** soak for 8 hours, then 3 to 4 whistles. Use 1/2 cup dry for this recipe.
+- **Tinned:** 2 minutes. Soft and salty, so drain, rinse and reduce the salt.
+# How many pods should you buy?
+About 1 kg of pods gives 400 to 500 g of peas. For four servings, buy around 450 g of pods. Choose bright, full pods that snap. Very large, pale peas are older and starchy.
+# How do you keep peas green?
+Cook them without a tight lid once they are nearly done. Do not overcook, and add tomatoes only after they have been cooked down, since acid dulls the colour. A pinch of sugar helps the flavour of older peas. Avoid baking soda; it makes them mushy.
+# How do you freeze winter matar?
+1. Shell the peas and remove damaged ones.
+2. Boil for 2 minutes with a teaspoon of sugar.
+3. Move them into ice water for 2 minutes.
+4. Drain and dry well on a cloth.
+5. Freeze flat on a tray, then pack in airtight bags for 8 to 10 months.
+
+Use them straight from the freezer in our [matar paneer recipe](/food/matar-paneer/matar-paneer-recipe).
+? Should frozen peas be thawed before cooking?
+= No. Rinse off any ice and add them to the hot gravy.
+? Why are my peas still hard?
+= Older peas are starchy and need more time. Cook them until tender before adding the paneer.
+? Can I use chickpeas instead of peas?
+= Yes. Boiled chickpeas make a good chana paneer. Simmer them in the gravy for 10 minutes.
+
+@ /food/matar-paneer/calories-and-protein | article | matar0 | Paneer
+T Is Matar Paneer Healthy? Calories and Protein per Bowl
+H Is matar paneer | good for weight loss?
+D One bowl of home-style matar paneer has roughly 330 to 380 calories and 15 g of protein. See the breakdown and six ways to make it lighter.
+S A bowl of protein, with some fat to watch.
+A A home-style bowl of matar paneer has roughly 330 to 380 calories and about 15 g of protein. It can fit into a weight-loss diet if you control the oil, skip cream and watch the portion. Paneer and peas are filling, but full-fat paneer is also high in fat. A restaurant bowl with cream and butter may cross 450.
+# Where do the calories come from?
+Our estimate for one of four servings of the [home recipe](/food/matar-paneer/matar-paneer-recipe):
+- **Paneer, 62 g:** about 180 to 200 calories and 11 g of protein
+- **Oil, 2 teaspoons:** about 90 calories
+- **Peas, 45 g:** about 35 calories and 2 to 3 g of protein
+- **Onion, tomato and spices:** about 35 to 40 calories
+
+Brands of paneer differ, so check the label on yours.
+# How do you make it lighter?
+1. Measure the oil. Two tablespoons are enough for four people.
+2. Do not fry the paneer.
+3. Double the peas and use 200 g of paneer.
+4. Thicken with mashed peas, not cream or cashew.
+5. Use low-fat paneer, but add it at the very end.
+6. Eat it with one or two rotis and a large salad.
+# How does it compare with other curries?
+Paneer butter masala is usually richer because of butter, cream and cashew. Palak paneer can be similar or lighter, depending on the oil. Matar paneer has more fibre than a plain paneer curry, because of the peas.
+# Who should be careful?
+People with a milk allergy should avoid it. If you have kidney disease, diabetes or high cholesterol, ask your doctor or dietitian about portions. This page is general information, not medical advice.
+? Can I eat matar paneer at night?
+= Yes. Keep the portion moderate and the oil low, and eat it a couple of hours before bed if heavy food troubles you.
+? How much protein is in 100 g of paneer?
+= Usually about 18 to 20 g, depending on the milk and brand.
+? Is matar paneer good for muscle gain?
+= It helps, since it has a fair amount of protein. Pair it with dal, curd or another protein food to reach your daily need.
+
+@ /food/matar-paneer/matar-paneer-for-party | article | matar8 | Party
+T Matar Paneer for 15, 25 or 50 People: Exact Quantity
+H How much paneer | for 15 people?
+D Matar paneer quantities for 15, 25 and 50 people: paneer, peas, onion, tomato, oil and spices, with a cooking plan and tips for soft paneer.
+S A shopping list for the whole family function.
+A For 15 people, use 1 kg of paneer, 750 g of shelled peas, 1 kg of onions and 1.5 kg of tomatoes. This allows about 65 g of paneer each. If there are other main dishes, 700 to 750 g of paneer is enough. Make the gravy a day ahead and add the paneer shortly before serving.
+# What is the full shopping list?
+**For 15 people**
+- Paneer 1 kg, peas 750 g, onions 1 kg, tomatoes 1.5 kg
+- Oil 200 ml, ginger 75 g, garlic 75 g, cashews 75 g
+- Coriander powder 5 tablespoons, Kashmiri chilli 2 tablespoons, turmeric 2 teaspoons, garam masala 1 tablespoon
+
+**For 25 people**
+- Paneer 1.6 kg, peas 1.25 kg, onions 1.6 kg, tomatoes 2.5 kg
+- Oil 325 ml, ginger 125 g, garlic 125 g, cashews 125 g
+
+**For 50 people**
+- Paneer 3.2 kg, peas 2.5 kg, onions 3 kg, tomatoes 4.5 kg
+- Oil 600 ml, ginger 225 g, garlic 225 g, cashews 250 g
+
+Start with less salt and chilli than simple multiplication suggests. Add more after tasting.
+# What is the cooking plan?
+1. **The day before:** fry the onions, cook the tomatoes, blend and refrigerate the masala within two hours.
+2. **Three hours before:** cut the paneer and keep it covered in the fridge.
+3. **One hour before:** bring the masala to a full boil, add water and simmer the peas.
+4. **Twenty minutes before:** soak the paneer in warm salted water.
+5. **Ten minutes before:** add the paneer, garam masala and kasuri methi.
+# How do you stop paneer breaking in a big pot?
+Fry the cubes lightly, use a wide pot, and stir with a flat spoon from the bottom. Do not cook more than 4 kg of paneer in one deep pot. For serving, keep the heat very low and add hot water when the gravy thickens.
+# What else should be on the menu?
+For 15 people, plan 45 to 50 rotis, 1 kg of raw rice for jeera rice, a dal, a dry vegetable, raita and salad. Families that avoid onion can use the [satvik gravy](/food/matar-paneer/without-onion-garlic).
+? How much paneer is needed per person?
+= Allow 60 to 70 g if it is the main curry, and 40 to 50 g if there are two or more other mains.
+? Can I make matar paneer one day before a party?
+= Make the gravy one day before, but add peas and paneer on the day for better colour and texture.
+
+@ /food/matar-paneer/paneer-at-home | recipe | ai-paneer | Paneer
+T Homemade Paneer Recipe: How to Make Paneer From Milk
+H How do you make | soft paneer at home?
+D Make soft homemade paneer from 1 litre of milk with lemon, vinegar or curd. How much paneer you get, how long to press it and why milk may not split.
+S Milk, lemon, a cloth and half an hour of patience.
+A To make paneer at home, boil 1 litre of full-fat milk, turn off the heat and add 2 tablespoons of lemon juice mixed with water, a little at a time, until the whey turns clear. Strain through a cloth, rinse, squeeze lightly and press for 30 to 40 minutes. One litre gives about 150 to 200 g.
+R 150 to 200 g | 45 | 15 | Indian | Basic ingredient
++ 1 litre full-fat milk
++ 2 tbsp lemon juice or white vinegar
++ 2 tbsp water, to dilute the lemon juice
++ 1 bowl cold water, to rinse
+1. Rinse a heavy pan with water. Pour in the milk and bring it to a boil, stirring so it does not stick.
+2. Turn off the heat and wait 1 minute. Mix the lemon juice with the 2 tablespoons of water.
+3. Add the lemon water a spoon at a time, stirring slowly. Stop as soon as the curds separate and the whey is clear and greenish.
+4. Leave for 5 minutes. Do not keep boiling.
+5. Pour into a colander lined with clean muslin. Rinse with cold water to remove the sour taste.
+6. Gather the cloth, squeeze gently and fold it into a flat square.
+7. Press under a weight of 2 to 3 kg for 30 to 40 minutes.
+8. Chill the block in cold water for 20 minutes before cutting neat cubes.
+# Why did the milk not split?
+- There was not enough acid. Add another teaspoon at a time.
+- The milk had cooled too much. Warm it again gently.
+- It was UHT or toned milk, which gives weak curds and less paneer.
+# Why is the paneer hard or crumbly?
+Hard paneer was boiled after it split, or pressed for too long. Crumbly paneer had too much acid or was not pressed enough. Stop adding lemon the moment the whey clears.
+# Lemon, vinegar or curd?
+Lemon is easy and gives a light tang. Vinegar gives a cleaner taste and a reliable split. Four tablespoons of sour curd make the softest paneer, but may take longer.
+# What can you do with the whey?
+Use it to knead roti dough, cook dal or thin a gravy. Keep it in the fridge for up to 2 days. Then put your paneer into [matar paneer](/food/matar-paneer/matar-paneer-recipe) and read how to [keep it soft](/food/matar-paneer/soft-paneer).
+? How much paneer comes from 1 litre of milk?
+= About 150 to 200 g from full-fat milk. Buffalo milk usually gives more than cow's milk.
+? How much milk is needed for 1 kg of paneer?
+= Roughly 5 to 6 litres of full-fat milk.
+? How long does homemade paneer last?
+= Keep it covered in cold water in the fridge, change the water daily and use it within 2 to 3 days.

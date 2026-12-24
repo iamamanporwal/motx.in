@@ -1,0 +1,392 @@
+@ /food/pav-bhaji | hub | pavbhaji17 | Pav bhaji
+T Pav Bhaji: Recipes, Masala, Pav and Mumbai Style Tips
+H Pav bhaji, | the Mumbai way.
+D Pav bhaji at home: Mumbai street-style and cooker recipes, homemade masala and pav, Jain version, natural red colour, calories and party quantities.
+S Butter, a hot tawa and vegetables you can no longer name.
+A Pav bhaji is a spiced mash of vegetables cooked in butter and served with toasted, soft bread rolls. Mumbai made it famous. Good bhaji needs well-boiled vegetables, a fried onion-capsicum-tomato base, fresh pav bhaji masala and ten minutes of patient mashing. Start with the street-style recipe, then try the cooker or Jain version.
+? What do I need to make pav bhaji at home?
+= Potato, cauliflower, peas, capsicum, tomato, onion, butter, pav bhaji masala and soft pav. A flat masher helps, but any heavy spoon works.
+
+@ /food/pav-bhaji/pav-bhaji-recipe | recipe | pavbhaji30 | Pav bhaji
+T Pav Bhaji Recipe: How to Make Mumbai Street Style Bhaji
+H How do you make | Mumbai pav bhaji at home?
+D Make Mumbai street-style pav bhaji at home with exact vegetables, butter and masala for four people, plus how to toast the pav like a stall.
+S Mash, butter, masala, and mash again.
+A To make Mumbai pav bhaji, boil potato, cauliflower and peas until very soft. Fry onion, capsicum, ginger-garlic and tomato in butter, add pav bhaji masala and Kashmiri chilli, then mash in the vegetables with hot water. Simmer for 10 minutes. Serve with butter, raw onion, lemon and pav toasted in masala butter.
+R 4 people | 25 | 40 | Maharashtrian | Main course
++ 3 medium potatoes (400 g)
++ 2 cups cauliflower florets
++ 3/4 cup green peas
++ 1 small carrot, optional
++ 5 tbsp butter, plus more for the pav
++ 1 tbsp oil
++ 1 large onion, finely chopped
++ 1 large capsicum, very finely chopped
++ 1 1/2 tbsp ginger-garlic paste
++ 4 ripe tomatoes, finely chopped
++ 2 tbsp pav bhaji masala
++ 2 tsp Kashmiri chilli powder
++ 1/4 tsp turmeric
++ 1 1/4 tsp salt, or to taste
++ 1 tsp crushed kasuri methi
++ 1 tbsp lemon juice
++ 1/4 cup chopped coriander
++ 8 to 12 pav
++ Chopped onion and lemon wedges, to serve
+1. Boil the potatoes, cauliflower, peas and carrot in 2 cups of salted water until very soft, about 15 minutes, or 3 whistles in a cooker. Keep the water.
+2. Heat 3 tablespoons of butter with the oil on a wide pan. Cook the onion until soft. Add the capsicum and cook for 4 minutes.
+3. Add the ginger-garlic paste for 1 minute, then the tomatoes and salt. Cook and mash for 8 minutes until the butter separates.
+4. Add the pav bhaji masala, chilli powder and turmeric. Stir for 1 minute with a splash of water.
+5. Add the boiled vegetables. Mash well, adding the saved hot water until the bhaji falls slowly off a spoon.
+6. Simmer for 10 minutes on low heat, mashing now and then. Add the kasuri methi, lemon, coriander and 2 tablespoons of butter.
+7. Slit the pav. Melt butter on a tawa with a pinch of masala and coriander, and toast both sides.
+8. Serve the bhaji hot with butter, onion, lemon and pav.
+# What makes stall bhaji taste different?
+The vegetables are mashed against a hot, wide tawa, so some of the masala browns again and again. At home, use your widest pan. Push the bhaji out in a thin layer, let it catch slightly, scrape and fold. Do this four or five times.
+# How do you correct the taste?
+- **Too sour:** add butter or a little more potato.
+- **Too thin:** cook it uncovered and mash again.
+- **Dull:** add lemon and salt before more masala.
+- **Too spicy:** add potato and butter, not water.
+- **Brown, not red:** read our [natural colour guide](/food/pav-bhaji/red-colour).
+# What can you do ahead?
+Boil and mash the vegetables a day before. The finished bhaji keeps for 3 days in the fridge and tastes better the next day. Toast the pav only when everyone is ready.
+? How many pav should I plan per person?
+= Two to three. Growing teenagers will ask for four.
+? Can I make pav bhaji without cauliflower?
+= Yes. Use lauki, cabbage or more potato and peas. Lauki almost disappears into the bhaji.
+? Which butter is used for pav bhaji?
+= Salted table butter gives the familiar street taste. If you use it, reduce the added salt.
+
+@ /food/pav-bhaji/pressure-cooker-pav-bhaji | recipe | pavbhaji19 | Pav bhaji
+T Pressure Cooker Pav Bhaji Recipe: Ready in 30 Minutes
+H How many whistles | for pav bhaji in a cooker?
+D One-pot pav bhaji in a pressure cooker: 3 whistles, very little chopping and full flavour. Ideal for beginners, hostels and weekday dinners.
+S Chop roughly, three whistles, mash and eat.
+A Pav bhaji takes 3 whistles on medium heat in a pressure cooker, or 4 if the vegetables are in large pieces. Fry the onion, tomato and masala in butter first, add the chopped vegetables with 1 cup of water, and cook. Mash everything in the same pot and simmer for 5 minutes. It is ready in about 30 minutes.
+R 4 people | 10 | 20 | Maharashtrian | Main course
++ 3 tbsp butter
++ 1 tsp cumin seeds
++ 1 onion, chopped
++ 1 tbsp ginger-garlic paste
++ 3 tomatoes, chopped
++ 2 tbsp pav bhaji masala
++ 1 1/2 tsp Kashmiri chilli powder
++ 1 1/4 tsp salt
++ 3 potatoes, peeled and cubed
++ 1 1/2 cups cauliflower
++ 1/2 cup peas
++ 1 capsicum, chopped
++ 1 cup water
++ 1 tbsp lemon juice
++ Coriander, extra butter and 8 pav, to serve
+1. Melt the butter in the cooker. Add the cumin and onion. Cook for 4 minutes.
+2. Add the ginger-garlic paste, then the tomatoes and salt. Cook for 5 minutes until soft.
+3. Stir in the pav bhaji masala and chilli powder for 30 seconds.
+4. Add all the vegetables and 1 cup of water. Scrape the bottom clean.
+5. Close and cook on medium heat for 3 whistles. Let the pressure fall for 5 to 7 minutes.
+6. Open and mash until almost smooth.
+7. Simmer without the lid for 5 minutes. Add the lemon, coriander and a spoon of butter. Serve with toasted pav.
+# Can you really make pav bhaji in 5 minutes?
+Only if the vegetables are already boiled and mashed. Keep a box of mash in the freezer. Then fry onion, tomato and masala, add the mash and finish. From raw vegetables, 30 minutes is realistic.
+# Why does the cooker burn at the bottom?
+Tomato and masala stick to the base. After adding water, scrape the pot with a flat spoon until it feels smooth. Use medium heat, not high.
+# How do you add the street flavour?
+Heat 1 tablespoon of butter in a small pan with 1/2 teaspoon each of chilli powder and pav bhaji masala, and a little chopped garlic. Pour it over the finished bhaji. For the full tawa method, use the [Mumbai recipe](/food/pav-bhaji/pav-bhaji-recipe).
+? How much water should I add for pav bhaji in a cooker?
+= One cup for 4 servings. The vegetables release their own water, and you can thin the bhaji later.
+? Can I make this without a masher?
+= Yes. Use the back of a steel glass, a whisk or a few short pulses of a hand blender. Do not blend it to a smooth paste.
+
+@ /food/pav-bhaji/pav-bhaji-masala | recipe | ai-masala | Masala
+T Pav Bhaji Masala Recipe: How to Make the Powder at Home
+H How do you make | pav bhaji masala at home?
+D Make fresh pav bhaji masala powder with coriander, cumin, chilli, fennel and amchur. Exact spoon measures, roasting order, storage and quick swaps.
+S Ten spices, one pan and a jar for two months.
+A To make pav bhaji masala, dry-roast coriander, cumin, fennel, Kashmiri chillies, pepper, cloves, cinnamon, black cardamom and bay leaf on low heat for 4 to 5 minutes. Cool, grind and mix with amchur, turmeric and black salt. This makes about 8 tablespoons, enough for four batches of bhaji for four people.
+R About 8 tablespoons | 10 | 6 | Maharashtrian | Spice blend
++ 4 tbsp coriander seeds
++ 1 1/2 tbsp cumin seeds
++ 2 tsp fennel seeds
++ 8 dried Kashmiri chillies
++ 1 tsp black peppercorns
++ 6 cloves
++ 2 inch cinnamon
++ 2 black cardamoms, seeds only
++ 1 bay leaf
++ 1 tbsp amchur
++ 1 tsp turmeric
++ 1/2 tsp dry ginger powder
++ 1 tsp black salt
+1. Wipe the chillies and remove the stems. Break them into pieces.
+2. Heat a dry pan on low. Roast the coriander seeds for 1 minute.
+3. Add the pepper, cloves, cinnamon, black cardamom seeds and bay leaf. Roast for 1 minute.
+4. Add the cumin, fennel and chillies. Roast for 1 to 2 minutes until fragrant. Do not let them darken.
+5. Tip onto a plate and cool completely, about 15 minutes.
+6. Grind to a fine powder. Sieve, and grind any large bits again.
+7. Mix in the amchur, turmeric, dry ginger and black salt. Store in a dry, airtight jar.
+# How much should you use?
+Use 2 tablespoons for bhaji serving four. Homemade powder is fresher and may be stronger than a packet, so start with 1 1/2 tablespoons and taste. Add a pinch to the butter when you toast the pav.
+# What if you have run out?
+Mix 1 tablespoon of coriander powder, 1 teaspoon of cumin powder, 1 teaspoon of garam masala, 1/2 teaspoon of fennel powder, 1 teaspoon of Kashmiri chilli and 1/2 teaspoon of amchur. This is close enough for one pot.
+# How is it different from garam masala?
+Garam masala is warm and used in pinches at the end. Pav bhaji masala has more coriander, chilli and souring amchur, and is cooked into the dish by the spoonful.
+# How long does it stay fresh?
+It is best within 2 months. Keep it away from the stove and light. If it no longer smells strong when rubbed between your fingers, it is time for a new batch. Use it in our [Mumbai pav bhaji](/food/pav-bhaji/pav-bhaji-recipe).
+? What else can I use pav bhaji masala for?
+= Try it in tawa pulao, masala pav, mixed vegetables, roast potatoes and egg bhurji.
+? Can I make it without a grinder?
+= Yes. Use ready coriander, cumin and fennel powders and warm them together for one minute on very low heat.
+
+@ /food/pav-bhaji/jain-pav-bhaji | recipe | pavbhaji23 | Jain
+T Jain Pav Bhaji Recipe: No Onion, Garlic or Potato
+H How do you make pav bhaji | without onion and garlic?
+D Make Jain pav bhaji without onion, garlic, potato, carrot or ginger. Raw banana gives body, and tomato, capsicum and masala keep the street flavour.
+S Raw banana steps in, and nobody misses the potato.
+A Jain pav bhaji leaves out onion, garlic, potato, carrot and ginger. Raw banana replaces the potato and gives the same thick body, while lauki, peas, capsicum and tomato add flavour. Use hing and a good pav bhaji masala that contains no garlic. The method is otherwise the same, and it takes about 50 minutes.
+R 4 people | 20 | 30 | Maharashtrian | Main course
++ 3 raw bananas
++ 2 cups chopped lauki
++ 3/4 cup green peas
++ 1 cup chopped cabbage or cauliflower, if your family eats it
++ 5 tbsp butter
++ 1 tsp cumin seeds
++ 1/4 tsp hing
++ 1 large capsicum, finely chopped
++ 5 tomatoes, finely chopped
++ 2 green chillies, chopped
++ 2 tbsp pav bhaji masala without onion or garlic
++ 2 tsp Kashmiri chilli powder
++ 1 1/4 tsp salt
++ 1 tbsp lemon juice
++ Coriander leaves
++ 8 pav
+1. Pressure cook the unpeeled bananas in water for 2 whistles. Cool, peel and mash.
+2. Boil the lauki, peas and cabbage in 1 1/2 cups of water until soft. Mash them in their water.
+3. Melt 3 tablespoons of butter. Add the cumin and hing, then the capsicum and chillies. Cook for 4 minutes.
+4. Add the tomatoes and salt. Cook for 9 to 10 minutes until thick.
+5. Stir in the masala and chilli powder for 1 minute.
+6. Add the banana and vegetables. Mash and simmer for 8 to 10 minutes, thinning with hot water.
+7. Finish with lemon, coriander and the rest of the butter. Serve with toasted pav and chopped cabbage or tomato in place of onion.
+# Does it taste of banana?
+No. Raw banana is starchy and neutral, much like potato. Choose hard, fully green ones. A yellowing banana will make the bhaji sweet.
+# Which ingredients should you check?
+- **Masala:** many packets include garlic or onion powder.
+- **Hing:** some brands add wheat flour or garlic flavour.
+- **Pav:** some families avoid yeast or bakery bread; serve paratha instead.
+
+Jain food rules differ between families and seasons, for example during Chaturmas or Paryushan. Ask your guests what they avoid.
+# Want potato but no onion or garlic?
+Use the [classic recipe](/food/pav-bhaji/pav-bhaji-recipe), leave out both, and add 1/4 teaspoon of hing and one extra tomato. You can also grind a [garlic-free masala](/food/pav-bhaji/pav-bhaji-masala).
+? What can I use instead of potato in Jain pav bhaji?
+= Raw banana is the closest. Lauki or red pumpkin also works, but the bhaji will be softer and slightly sweeter.
+? What is served with Jain pav bhaji instead of onion?
+= Finely chopped cabbage, tomato, cucumber and lemon give the same fresh crunch.
+
+@ /food/pav-bhaji/red-colour | article | pavbhaji10 | Pav bhaji
+L Red Pav Bhaji Without Food Colour
+T How to Make Pav Bhaji Red Without Food Colour: 5 Ways
+H How do you get | red pav bhaji without colour?
+D Get bright red pav bhaji without artificial colour. Use Kashmiri chilli paste, ripe tomatoes, a little beetroot and butter, in the right order.
+S Chilli paste, ripe tomato and one thin slice of beetroot.
+A For naturally red pav bhaji, soak 6 Kashmiri chillies in hot water, grind them to a paste and fry it in butter before adding tomatoes. Use very ripe tomatoes and boil one thin slice of beetroot with the vegetables. Go easy on turmeric, peas and coriander, because yellow and green turn red bhaji brown.
+# What are the best natural ways?
+1. **Kashmiri chilli paste:** 6 chillies for 4 people. Colour with little heat.
+2. **Ripe tomatoes:** 4 or 5, cooked down until thick.
+3. **Beetroot:** 1 thin slice, about 15 g. More makes it pink and sweet.
+4. **Red capsicum:** use half red and half green.
+5. **Butter:** fry the chilli in fat, which carries the colour through the bhaji.
+# Why does bhaji look brown?
+- Too much garam masala or an old, dark spice mix
+- More than 1/4 teaspoon of turmeric
+- Too many peas or too much coriander mashed in
+- Onion browned instead of softened
+- Chilli powder burnt in hot butter
+# When should the colour go in?
+Fry chilli paste after the ginger-garlic and before the tomatoes, for one minute on low heat. If you use powder, mix it with 2 tablespoons of water first so that it does not burn. For a bright finish, melt 1 tablespoon of butter with 1/2 teaspoon of Kashmiri chilli and pour it on top.
+# Do street stalls use food colour?
+Some may, and others use chilli paste. You cannot tell by looking. At home there is no need for it. Start with our [Mumbai pav bhaji recipe](/food/pav-bhaji/pav-bhaji-recipe) and change only the chilli step.
+? Can I add beetroot to pav bhaji?
+= Yes, but only a thin slice for four people. Boil it with the other vegetables and mash it well.
+? Which chilli powder gives a red colour without heat?
+= Kashmiri chilli powder. Byadgi chilli is another good choice for colour.
+? How do I fix brown bhaji now?
+= Stir in 2 tablespoons of thick tomato puree cooked in butter with 1 teaspoon of Kashmiri chilli.
+
+@ /food/pav-bhaji/ingredients-and-vegetables | article | pavbhaji25 | Pav bhaji
+T Pav Bhaji Ingredients List: Which Vegetables Go In It?
+H Which vegetables | go into pav bhaji?
+D The full pav bhaji ingredients list with quantities for four, what each vegetable does, smart swaps, and vegetables that spoil the taste or colour.
+S What each vegetable does, and what to leave out.
+A Pav bhaji normally contains potato, cauliflower, green peas, capsicum, tomato and onion. Potato gives body, cauliflower gives bulk, peas add sweetness, and tomato and capsicum bring the street flavour. You also need butter, ginger, garlic, pav bhaji masala, Kashmiri chilli, lemon and coriander. Carrot, beans and beetroot are optional.
+# What is the shopping list for 4 people?
+- Potatoes 400 g
+- Cauliflower 250 g
+- Green peas 100 g
+- Capsicum 1 large
+- Tomatoes 4 large, about 450 g
+- Onions 2: one to cook, one to serve
+- Ginger 1 inch and garlic 8 cloves
+- Butter 100 g
+- Pav bhaji masala 2 tablespoons
+- Kashmiri chilli powder 2 teaspoons
+- Lemons 2, and a small bunch of coriander
+- Pav 8 to 12
+# What does each vegetable do?
+- **Potato:** makes it thick and smooth. Keep it to about 40 percent of the vegetables.
+- **Cauliflower:** adds volume without heaviness.
+- **Peas:** sweetness and a little texture.
+- **Capsicum:** the smell you recognise from a stall. Chop it very fine.
+- **Tomato:** sourness and colour.
+# What can you swap?
+- **No cauliflower:** lauki, cabbage or pumpkin.
+- **No potato:** raw banana, as in [Jain pav bhaji](/food/pav-bhaji/jain-pav-bhaji).
+- **No pav bhaji masala:** [make it at home](/food/pav-bhaji/pav-bhaji-masala).
+- **More protein:** paneer, soya granules or boiled moong.
+- **For children:** hide carrot, lauki and a few spinach leaves. Spinach will darken the colour.
+# What should you leave out?
+Brinjal turns it dark, radish smells strong, and bitter gourd takes over. Too much cabbage tastes sulphurous. Too much carrot makes it sweet. If you add beetroot, one thin slice is enough.
+? Is capsicum necessary in pav bhaji?
+= It is not essential, but it gives much of the typical street aroma. Without it, the dish tastes more like mashed vegetable curry.
+? Can I use frozen vegetables?
+= Yes. Frozen peas, cauliflower and carrot work well. Cook off the extra water before you add the masala.
+? How much potato is needed for pav bhaji?
+= About 100 g for each person, with the same weight or more of other vegetables.
+
+@ /food/pav-bhaji/pav-bhaji-calories | article | pavbhaji29 | Pav bhaji
+T How Many Calories Are in Pav Bhaji? One Plate With 2 Pav
+H How many calories | are in one plate of pav bhaji?
+D One plate of pav bhaji with 2 pav has about 400 calories with little butter, and 600 or more street style. See the breakdown and lighter swaps.
+S The vegetables are light. The butter is not.
+A A plate of pav bhaji with two pav has about 400 calories when made with little butter, and 600 or more in street style. The mashed vegetables are fairly light. Two pav add around 270 to 290 calories, and each tablespoon of butter adds about 100. So butter and extra pav decide the total.
+# How does one plate add up?
+Our estimate for a street-style plate:
+- **Vegetable mash, about 250 g:** 140 to 160 calories
+- **Butter in the bhaji, 1 1/2 tablespoons:** about 150 calories
+- **2 pav, about 100 g:** 270 to 290 calories
+- **Butter for toasting, 2 teaspoons:** about 70 calories
+
+Total: roughly 630 to 670. One nutrition site lists 400 for 200 g of bhaji with 2 pav, which fits a home plate with very little butter.
+# How do you make it lighter?
+1. Use 1 tablespoon of butter for the whole pan and 1 tablespoon of oil for cooking.
+2. Use more cauliflower, lauki and peas, and less potato.
+3. Toast the pav dry, then brush on a little butter.
+4. Choose whole-wheat pav, or have one pav and a second bowl of bhaji.
+5. Add boiled moong or paneer to feel full for longer.
+# Is pav bhaji healthy?
+It gives you several vegetables and some fibre. The weak points are butter, salt and refined flour. Made at home with measured butter, it is a reasonable dinner. A restaurant plate with cheese is an occasional treat. For the base recipe, see [pressure cooker pav bhaji](/food/pav-bhaji/pressure-cooker-pav-bhaji).
+
+This is general information. If you have diabetes, high blood pressure or heart disease, ask your doctor or dietitian what suits you.
+> NutriScan: Indian street food calories | https://nutriscan.app/calories-nutrition/indian-street-food-calories
+? How many calories are in one pav?
+= A 45 to 50 g pav has about 130 to 145 calories before butter.
+? Is pav bhaji good for weight loss?
+= The bhaji can be, with little butter and less potato. Limit the pav to one or two and add a salad.
+? How much protein is in pav bhaji?
+= A plate with two pav has roughly 12 to 14 g, about two-thirds of it from the bread.
+
+@ /food/pav-bhaji/history-of-pav-bhaji | article | pavbhaji9 | Mumbai
+T Which State Is Pav Bhaji From? Its Mumbai Mill History
+H Which state | does pav bhaji come from?
+D Pav bhaji is from Maharashtra, and its story begins with Mumbai's textile mill workers. Read what is known, what is legend and how pav got its name.
+S A mill worker's quick meal that took over a city.
+A Pav bhaji comes from Mumbai, in Maharashtra. It is usually traced to the city's textile mills in the mid-19th century, when workers needed a fast, cheap and filling meal. Vendors mashed leftover vegetables with spices and served them with bread. The exact year and inventor are not recorded.
+# Why did mill workers need it?
+Shifts were long and breaks were short. A full meal of rice, dal and roti took time and could make a worker sleepy. Bhaji with bread could be served hot off a tawa and eaten in minutes.
+# Is the American Civil War part of the story?
+Many articles link it. Between 1861 and 1865, war disrupted American cotton exports, and demand for Indian cotton rose sharply in Bombay. The cotton boom itself is well known. The claim that pav bhaji was invented because of it is popular, but we found no first-hand record that proves it.
+# Where does the word pav come from?
+It is generally traced to the Portuguese word **pão**, meaning bread. Portuguese-influenced bakers in Goa and Bombay made soft wheat rolls, which became the city's everyday bread. The same pav is used for vada pav and [misal pav](/food/maharashtrian/misal-pav).
+# How did it spread?
+From stalls near the mills, it moved to restaurants, beaches and railway stations, then across India. New versions followed: cheese, paneer, mushroom, black pav bhaji and the onion-free Jain style. The core has not changed: vegetables, butter, masala and bread.
+# Want to taste the original idea?
+Make the [Mumbai street-style recipe](/food/pav-bhaji/pav-bhaji-recipe) with simple vegetables and serve it straight from the pan.
+> Wikipedia: Pav bhaji | https://en.wikipedia.org/wiki/Pav_bhaji
+> Gulf News: Pav bhaji, a legacy of the city's mill workers | https://gulfnews.com/food/the-mumbais-street-food-staple-pav-bhaji--a-legacy-of-the-citys-mill-workers-1.1638193295321
+> SBS: How fluffy white rolls became an emblem of Mumbai | https://www.sbs.com.au/food/article/2020/08/31/how-fluffy-white-rolls-became-emblem-mumbai-street-food
+? Is pav bhaji from Gujarat or Maharashtra?
+= It is from Mumbai, Maharashtra. It is also very popular in Gujarat, which has its own spicier and sweeter versions.
+? Who invented pav bhaji?
+= No individual is reliably known. It is credited to street vendors who fed Mumbai's mill workers.
+? Is pav bhaji a Portuguese dish?
+= No. The bread has Portuguese roots, but the spiced vegetable mash is from Mumbai.
+
+@ /food/pav-bhaji/pav-bhaji-for-party | article | pavbhaji24 | Party
+T Pav Bhaji for 20, 50 or 100 People: Quantity Calculator
+H How much pav bhaji | for 50 people?
+D Pav bhaji quantities for 10, 20, 50 and 100 people: vegetables, butter, masala and pav, with a party timeline and tips for keeping the bhaji hot.
+S Kilos of vegetables, packets of pav and a calm host.
+A For 50 people, plan 10 kg of vegetables, including 4.5 kg of potatoes, along with 5 kg of tomatoes, 1.5 kg of butter, 300 g of pav bhaji masala and 150 pav. That gives each guest about 250 g of bhaji and 3 pav. If there are several other dishes, reduce everything by a quarter.
+# What is the quantity for 10, 20, 50 and 100 people?
+**10 people**
+- Potatoes 1 kg, cauliflower 750 g, peas 300 g, capsicum 250 g
+- Tomatoes 1.1 kg, onions 600 g, butter 350 g, masala 65 g, pav 30
+
+**20 people**
+- Potatoes 2 kg, cauliflower 1.4 kg, peas 600 g, capsicum 450 g
+- Tomatoes 2.2 kg, onions 1.2 kg, butter 650 g, masala 125 g, pav 60
+
+**50 people**
+- Potatoes 4.5 kg, cauliflower 3.2 kg, peas 1.3 kg, capsicum 1 kg
+- Tomatoes 5 kg, onions 2.8 kg, butter 1.5 kg, masala 300 g, pav 150
+
+**100 people**
+- Potatoes 9 kg, cauliflower 6.5 kg, peas 2.5 kg, capsicum 2 kg
+- Tomatoes 10 kg, onions 5.5 kg, butter 3 kg, masala 550 g, pav 300
+
+Butter includes toasting. Add the last quarter of the masala and salt only after tasting.
+# What is the timeline?
+1. **The day before:** chop the onions, capsicum and tomatoes. Order the pav.
+2. **The same day, 4 hours before:** boil and mash the vegetables.
+3. **Two hours before:** cook the masala base and combine.
+4. **Thirty minutes before:** adjust the lemon, salt and thickness.
+5. **As guests eat:** toast pav in small batches.
+# How do you keep it hot without burning?
+Use a wide, heavy pot on the lowest heat, or put it inside a larger pot of hot water. Stir from the bottom every 10 minutes and add hot water when it thickens. Do not leave bhaji warm on the counter for more than two hours.
+# How do you save time and gas?
+Boil vegetables in batches in a pressure cooker and use a hand blender for a few short pulses. Set out onion, lemon, coriander and extra butter so guests finish their own plates. For a smaller test batch, make the [recipe for four](/food/pav-bhaji/pav-bhaji-recipe) first.
+? How many pav are needed for 50 people?
+= Plan 150, or 3 for each person. Order 10 percent more if there are many young adults.
+? How much bhaji does one person eat?
+= About 250 g as a main meal and 150 g if there are other dishes.
+? Can I make pav bhaji one day before a party?
+= Yes. Chill it in shallow boxes within two hours, then boil it thoroughly the next day with extra water and fresh butter.
+
+@ /food/pav-bhaji/ladi-pav-at-home | recipe | pavbhaji27 | Ladi pav
+T Ladi Pav Recipe: How to Make Soft Pav at Home in an Oven
+H How do you make | soft ladi pav at home?
+D Bake soft Mumbai ladi pav at home with maida, yeast, milk and butter. Exact dough, proving times, oven and kadhai methods, and fixes for dense pav.
+S Soft, square and joined at the sides, like the bakery's.
+A To make ladi pav, knead 3 cups of maida with yeast, warm milk, a little sugar, salt and butter into a soft, sticky dough. Let it double for about 1 hour, shape 12 balls, place them close together, and prove for 35 minutes. Bake at 190°C for 18 to 20 minutes, then brush with butter and cover with a cloth.
+R 12 pav | 130 | 20 | Maharashtrian | Bread
++ 3 cups (375 g) maida
++ 2 tsp instant or active dry yeast
++ 1 1/2 tbsp sugar
++ 1 tsp salt
++ 3/4 cup lukewarm milk
++ 1/3 to 1/2 cup lukewarm water
++ 3 tbsp soft butter, for the dough
++ 1 tbsp milk, for brushing
++ 1 tbsp butter, to finish
+1. Mix the lukewarm milk, sugar and yeast. Leave for 10 minutes until frothy. If nothing happens, the yeast is old; start again.
+2. Add the maida and salt. Add water slowly to make a soft, slightly sticky dough.
+3. Knead for 8 to 10 minutes. Add the butter and knead for 4 minutes more, until smooth and stretchy.
+4. Cover in an oiled bowl and leave until doubled, about 1 hour. It may take 90 minutes in winter.
+5. Press out the air. Divide into 12 pieces and roll tight, smooth balls.
+6. Set them in a greased 23 cm square tin with small gaps. Cover for 35 minutes until puffy and touching.
+7. Heat the oven to 190°C. Brush the tops with milk.
+8. Bake for 18 to 20 minutes until golden. Brush with butter at once, cover with a cloth and cool for 15 minutes before separating.
+# How do you make pav without an oven?
+Put a stand in a large, heavy kadhai or cooker without its whistle and gasket. Cover and preheat for 10 minutes on medium heat. Place the tin on the stand and cook on low to medium heat for 25 to 30 minutes. The tops stay paler; brown them briefly on a buttered tawa.
+# Why is my pav hard or dense?
+- **Too much flour:** the dough should stick lightly to your fingers.
+- **Short proving:** wait for double size, not a fixed time.
+- **Milk too hot:** it kills yeast. It should feel barely warm.
+- **Overbaking:** two extra minutes dry out small rolls.
+- **Not covered after baking:** steam under the cloth softens the crust.
+# How do you store and reheat it?
+Keep the pav in an airtight box for 2 days, or freeze for a month. Warm it on a tawa with butter, and serve it with [Mumbai pav bhaji](/food/pav-bhaji/pav-bhaji-recipe) or [misal](/food/maharashtrian/misal-pav).
+? Can I make pav with atta?
+= Yes. Start with half atta and half maida, and add 2 to 3 extra tablespoons of water. All-atta pav is tasty but denser.
+? What is the difference between pav and a burger bun?
+= Pav is baked touching its neighbours, so the sides are soft. It is usually less sweet and has no sesame seeds.

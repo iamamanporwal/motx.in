@@ -1,0 +1,428 @@
+@ /food/chicken-biryani | hub | chicken25 | Biryani
+T Chicken Biryani: Recipes, Measurements, Masala and Tips
+H Chicken biryani, | from first pot to big party.
+D Learn chicken biryani at home: dum, cooker, Hyderabadi, Ambur and tikka recipes, homemade masala, 1 kg measurements, calories and juicy chicken tips.
+S Juicy chicken, separate rice and a method that suits your kitchen.
+A Chicken biryani is spiced chicken and part-cooked rice, layered and finished in steam. It is quicker than mutton biryani, because chicken on the bone cooks in about 25 minutes. Start with the home dum recipe. Use the pressure cooker version on a weekday, and try the Hyderabadi or Ambur style when you have more time.
+? Which chicken biryani is easiest for beginners?
+= The home dum recipe with cooked chicken. The chicken is fully done before the rice goes on, so you only have to watch the rice.
+
+@ /food/chicken-biryani/chicken-biryani-recipe | recipe | chicken1 | Biryani
+T Chicken Biryani Recipe: How to Make It at Home Step by Step
+H How do you make | chicken biryani at home?
+D Make chicken biryani at home step by step with 750 g chicken and 500 g basmati rice. Exact spices, water and timings, with checks for each stage.
+S 750 g chicken, 500 g rice and about an hour at the stove.
+A To make chicken biryani at home, marinate 750 g of chicken in curd and spices for 1 hour. Cook it with fried onions for about 20 minutes, until done, with a thick gravy. Boil 500 g of soaked basmati until 70 percent cooked. Layer the rice over the chicken with herbs, saffron milk and ghee, then steam on low heat for 15 minutes.
+R 5 people | 90 | 65 | Indian | Main course
++ 750 g chicken on the bone, curry cut
++ 500 g aged basmati rice
++ 3/4 cup thick curd
++ 1 1/2 tbsp ginger-garlic paste
++ 1 1/2 tsp Kashmiri chilli powder
++ 1/2 tsp turmeric
++ 1 tbsp biryani masala
++ 2 tsp salt, for the chicken
++ 3 large onions, thinly sliced
++ 1/2 cup oil
++ 2 tbsp ghee
++ 1 large tomato, chopped
++ 4 green chillies, slit
++ 1 cup chopped mint and coriander
++ Whole spices: 2 bay leaves, 5 cloves, 5 green cardamoms, 2 inch cinnamon, 1 tsp shahi jeera
++ 1 pinch saffron in 1/4 cup warm milk
++ 1 tbsp lemon juice
++ 5 tsp salt, for the rice water
+1. Mix the chicken with the curd, ginger-garlic, chilli powder, turmeric, biryani masala and 2 teaspoons of salt. Refrigerate for 1 hour.
+2. Wash the rice gently and soak it for 30 minutes.
+3. Fry the onions in the oil on medium heat for about 15 minutes until deep golden. Drain on paper.
+4. Heat 3 tablespoons of the onion oil in a heavy pot with half the whole spices. Add the tomato and cook until soft.
+5. Add the chicken with its marinade and half the fried onions. Cook on medium-high heat for 5 minutes, then cover and cook on low heat for 15 to 18 minutes. The thickest piece must be cooked to the bone. Leave about 3/4 cup of thick gravy.
+6. Boil 3 litres of water with the remaining whole spices and 5 teaspoons of salt. Cook the drained rice for 5 to 6 minutes, until a grain breaks with a small firm centre. Drain.
+7. Spread out the chicken. Add half the herbs and the green chillies, then the hot rice. Top with the remaining herbs and onions, saffron milk, lemon juice and ghee.
+8. Cover tightly. Cook on medium heat for 3 minutes, then on the lowest heat over a tawa for 12 to 15 minutes.
+9. Rest for 10 minutes. Lift out portions from the side with a flat spoon.
+# How do you know the chicken is done?
+Cut into the thickest leg piece. The meat should come away from the bone, with no pink flesh and clear juices. If you own a food thermometer, look for 74°C in the middle. Do this before adding rice, because a short dum is not meant to cook raw chicken.
+# Why does the bottom burn?
+The gravy is too dry, the pot is thin or the flame is high. Keep 3/4 cup of gravy and put a tawa under the pot. If you smell burning, move the pot off the heat at once and serve from the top.
+# What can you prepare in advance?
+Fry the onions up to 3 days ahead and marinate the chicken the night before. For a crowd, use our [1 kg chicken biryani measurements](/food/chicken-biryani/one-kg-chicken-biryani). For a fresher flavour, grind your own [biryani masala](/food/chicken-biryani/biryani-masala).
+> USDA: Safe minimum internal temperatures | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart
+? How long does chicken biryani take to make?
+= About one hour of cooking, plus one hour for the marinade. The rice can soak while the chicken marinates.
+? Which rice is best for chicken biryani?
+= Aged long-grain basmati is best for this recipe. For Tamil styles such as Ambur, use short-grain seeraga samba.
+? Can I make chicken biryani without curd?
+= Yes. Use one extra tomato and 1 tablespoon of lemon juice. The gravy will be a little thinner, so reduce it before layering.
+
+@ /food/chicken-biryani/pressure-cooker-chicken-biryani | recipe | chicken45 | Cooker
+T Pressure Cooker Chicken Biryani Recipe: How Many Whistles?
+H How many whistles | for chicken biryani in a cooker?
+D Make chicken biryani in a pressure cooker with just 1 whistle. The exact water for 2 cups of rice, a simple order of steps and fixes for mushy rice.
+S One cooker, 1 whistle and a 10-minute rest.
+A Chicken biryani in a pressure cooker needs just 1 whistle on medium heat, followed by a 10-minute rest with the lid closed. First cook the chicken in its masala for 10 minutes. Then add 2 cups of soaked basmati and enough hot water to make 3 cups of liquid in total. Any longer and the rice turns soft.
+R 4 people | 40 | 35 | Indian | Main course
++ 500 g chicken on the bone, medium pieces
++ 2 cups (400 g) basmati rice
++ 1/2 cup curd
++ 1 tbsp ginger-garlic paste
++ 1 tsp red chilli powder
++ 1/4 tsp turmeric
++ 2 tsp biryani masala
++ 2 1/2 tsp salt
++ 4 tbsp oil or ghee
++ 2 large onions, sliced
++ 1 tomato, chopped
++ 3 green chillies, slit
++ 1/2 cup chopped mint and coriander
++ 1 bay leaf, 4 cloves, 3 cardamoms, 1 inch cinnamon
++ 1 tbsp lemon juice
+1. Wash the rice and soak it for 30 minutes. Mix the chicken with the curd, ginger-garlic, powders and 1 1/2 teaspoons of the salt.
+2. Heat the oil in a 5-litre cooker. Fry the whole spices and onions until deep golden. Save a third of the onions for the top.
+3. Add the tomato and cook for 3 minutes. Add the chicken and cook on medium heat, uncovered, for 10 minutes.
+4. Pour the liquid into a measuring jug. Add hot water to make 3 cups in total, then return it to the cooker.
+5. Add the remaining 1 teaspoon of salt, the chillies, herbs and lemon juice. Bring to a full boil.
+6. Add the drained rice and stir once, scraping the bottom clean.
+7. Close the lid. Cook on medium heat for 1 whistle, then turn off the heat.
+8. Wait 10 minutes. Open, check that a thick piece is cooked through, loosen the rice with a fork and add the saved onions.
+# Why does cooker biryani become mushy?
+Usually the liquid was not measured. Chicken and curd release a lot of water, sometimes more than a cup. Count that as part of the 3 cups. Opening the cooker late also keeps the rice steaming, so open it once the 10 minutes are up.
+# How do you stop the cooker from burning?
+Masala stuck to the base is the usual cause. Scrape it off when the liquid boils, before the rice goes in. If your cooker has a thin base, place it on a hot tawa.
+# Is this biryani or pulao?
+By method it is nearer to pulao, since the rice absorbs the cooking liquid. We explain this in [biryani and pulao: the difference](/food/chicken-biryani/biryani-vs-pulao). If you want layers, make the [dum chicken biryani](/food/chicken-biryani/chicken-biryani-recipe) instead. Cooking goat? Its timing is very different, so follow the [cooker mutton biryani](/food/mutton-biryani/pressure-cooker-mutton-biryani).
+? How much water for 2 cups of rice in chicken biryani?
+= 3 cups of liquid in total for soaked basmati, including the juices from the chicken and curd.
+? Can I use boneless chicken in the cooker?
+= Yes. Use thigh pieces of about 4 cm and cook them in the masala for 6 minutes instead of 10. Check a piece before serving.
+? Can I make it in an electric pressure cooker?
+= Yes. Cook on high pressure for 5 minutes, wait 5 minutes and then release the steam. Models differ, so check your manual.
+
+@ /food/chicken-biryani/hyderabadi-chicken-biryani | recipe | chicken30 | Hyderabad
+T Hyderabadi Chicken Biryani Recipe: Kacchi Dum at Home
+H How do you make | Hyderabadi chicken dum biryani?
+D Cook Hyderabadi chicken biryani the kacchi way: raw marinated chicken under half-cooked rice. Clear dum timings and a safety check before you serve.
+S Raw marinated chicken, half-cooked rice and one sealed pot.
+A For Hyderabadi chicken dum biryani, marinate 1 kg of chicken overnight in curd, fried onions, mint and spices. Spread it raw in a heavy pot. Cover with basmati boiled for only 4 minutes. Seal, cook for 8 minutes on medium-high heat, then 35 minutes on very low heat. Rest it, and check that the chicken is fully cooked before serving.
+R 7 to 8 people | 60 | 65 | Hyderabadi | Main course
++ 1 kg chicken on the bone, medium pieces
++ 1 kg aged basmati rice
++ 1 1/2 cups thick curd
++ 3 tbsp ginger-garlic paste
++ 2 tsp red chilli powder
++ 1/2 tsp turmeric
++ 1 tbsp garam masala
++ 1 tsp shahi jeera
++ 4 tsp salt, for the chicken
++ 5 large onions, sliced and fried golden
++ 1/2 cup of the onion frying oil
++ 1 1/2 cups chopped mint and coriander
++ 6 green chillies, slit
++ 3 tbsp lemon juice
++ 3 tbsp ghee
++ 1 large pinch saffron in 1/2 cup warm milk
++ Whole spices for the rice: bay leaf, cloves, cardamom, cinnamon
++ 10 tsp salt, for the rice water
++ Atta dough, to seal the pot
+1. Make two cuts in each large piece. Mix the chicken with the curd, ginger-garlic, powders, shahi jeera, 4 teaspoons of salt, lemon juice, chillies, onion oil, half the onions and half the herbs. Refrigerate overnight.
+2. Soak the washed rice for 30 minutes. Take the chicken out of the fridge at the same time.
+3. Spread the chicken and all its marinade in a wide, heavy pot, in a single layer if you can.
+4. Boil 6 litres of water with the whole spices and 10 teaspoons of salt. Cook the drained rice for 4 minutes, until about half done.
+5. Lift out the rice with a strainer and spread it over the chicken while still hot and slightly wet.
+6. Add the remaining onions, herbs, saffron milk and ghee. Seal the lid with dough.
+7. Cook on medium-high heat for 8 minutes, until you hear steady sizzling. Put a tawa underneath and cook on the lowest heat for 35 minutes.
+8. Turn off the heat and rest for 10 minutes. Open, take out a thick piece from the middle and cut to the bone. If it is pink, reseal and cook for 10 minutes more.
+# What does kacchi mean in biryani?
+Kacchi means raw. The chicken goes into the pot uncooked and finishes under the rice. In a pakki biryani, the meat is cooked first. The kacchi method gives fresher spice and more fragrant rice, but you cannot see the meat, so the last check matters.
+# Do you need raw papaya for chicken?
+No. Papaya is useful for goat, as in [Hyderabadi mutton biryani](/food/mutton-biryani/hyderabadi-mutton-biryani). Chicken is already tender, and an overnight papaya marinade can make it mushy. Curd and lemon are enough.
+# What if you are nervous about raw chicken?
+Use the [home dum recipe](/food/chicken-biryani/chicken-biryani-recipe) with this marinade. The chicken is cooked before layering, so the dum is only for aroma. For a first kacchi biryani, halve the quantities. A shallow layer heats more evenly.
+> USDA: Safe minimum internal temperatures | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart
+? How long should chicken biryani be on dum?
+= For raw chicken, 8 minutes on medium-high and about 35 minutes on very low heat. If the chicken is already cooked, 15 minutes is enough.
+? What is eaten with Hyderabadi chicken biryani?
+= Mirchi ka salan and onion raita are the usual pair. Add lemon and sliced onion.
+? Can I seal the pot without dough?
+= Yes. Use two layers of foil under a tight lid, with a weight on top.
+
+@ /food/chicken-biryani/ambur-chicken-biryani | recipe | chicken43 | Ambur
+T Ambur Chicken Biryani Recipe: Seeraga Samba Rice Method
+H How do you make | Ambur chicken biryani?
+D Make Ambur-style chicken biryani at home with short-grain seeraga samba rice, a red chilli paste and a light masala. Rice, water and dum timings.
+S Small fragrant grains, red chilli paste and a light hand with spice.
+A Ambur biryani comes from the Arcot biryani tradition of Tamil Nadu and uses short-grain seeraga samba rice instead of basmati. For this home version, cook 750 g of chicken with onion, tomato, curd and a soaked red chilli paste. Add 500 g of seeraga samba boiled until nearly done, then steam on low heat for 15 minutes.
+R 5 people | 40 | 60 | Tamil | Main course
++ 750 g chicken on the bone
++ 500 g seeraga samba rice
++ 8 dried red chillies, seeds removed
++ 3 tbsp ginger paste
++ 2 tbsp garlic paste
++ 3 onions, sliced
++ 3 tomatoes, chopped
++ 1/2 cup curd
++ 1 cup chopped mint and coriander
++ 2 inch cinnamon, 4 cloves, 4 cardamoms
++ 1/3 cup oil
++ 1 tbsp ghee
++ 1 tbsp lemon juice
++ 2 tsp salt, for the chicken
++ 5 tsp salt, for the rice water
+1. Soak the red chillies in hot water for 20 minutes. Grind them to a smooth paste.
+2. Wash the rice and soak it for 20 minutes. Drain well.
+3. Heat the oil in a heavy pot. Add the cinnamon, cloves and cardamoms, then the garlic paste. Cook for 1 minute.
+4. Add the ginger paste and chilli paste. Cook on low heat for 3 minutes. Add the onions and cook until soft and light gold.
+5. Add the chicken, tomatoes, curd, half the herbs and 2 teaspoons of salt. Cook uncovered for 5 minutes, then cover and cook on low heat for 18 to 20 minutes, until done. Leave about 1 cup of gravy.
+6. Boil 3 litres of water with 5 teaspoons of salt. Cook the rice for 6 to 7 minutes, until almost done, with only a trace of firmness. Drain.
+7. Add the rice to the chicken with the lemon juice, ghee and remaining herbs. Fold once, gently.
+8. Cover tightly. Cook on the lowest heat over a tawa for 15 minutes. Rest for 10 minutes.
+# What makes Ambur biryani different?
+The rice is the clearest difference. Seeraga samba has a small grain and its own fragrance, and it stays compact on the plate. Tamil Nadu Tourism describes Ambur biryani as milder than many others. The town's best-known biryani name is linked to the family of Hussain Baig.
+# How is it different from Dindigul biryani?
+Both use seeraga samba. Dindigul biryani is usually described as tangier, with curd and lemon, and more peppery. Its famous restaurant, Thalappakatti, opened in 1957. Recipes vary from shop to shop, so treat any single version as one style, not the rule.
+# What if you cannot find seeraga samba?
+Look for jeerakasala or kaima, the short-grain rice used in Kerala's Thalassery biryani. Basmati also works, but the result is a different dish. In that case, follow our [chicken biryani recipe](/food/chicken-biryani/chicken-biryani-recipe) for the rice timing.
+> Tamil Nadu Tourism: Biriyanis of Tamil Nadu | https://www.tamilnadutourism.tn.gov.in/food/biriyanis-of-tamil-nadu
+> The News Minute: Tamil Nadu's biryani love | https://www.thenewsminute.com/amp/story/features/tamil-nadus-biryani-love-meet-ambur-thalapakatti-and-all-other-stars-64877
+? Is Ambur biryani spicy?
+= It is usually milder than Hyderabadi or Dindigul biryani. The red chillies add colour, and removing the seeds keeps the heat down.
+? Which rice is used in Ambur biryani?
+= Seeraga samba, a short, fragrant rice from Tamil Nadu. It needs less soaking than basmati.
+? What do you serve with Ambur biryani?
+= Onion raita and a brinjal curry are popular partners. A boiled egg also goes well.
+
+@ /food/chicken-biryani/biryani-masala | recipe | ai-biryani-masala | Masala
+T Biryani Masala Recipe: How to Make the Powder at Home
+H How do you make | biryani masala at home?
+D Make biryani masala powder at home with 13 spices in 15 minutes. Exact spoon measures, how much to use per kilo, and how to store it well.
+S 13 spices, one dry pan and 15 minutes.
+A To make biryani masala, dry-roast coriander, cumin, shahi jeera, fennel, cardamom, cloves, cinnamon, pepper, mace, star anise, bay leaf and nutmeg on low heat for 3 to 4 minutes. Cool completely, then grind to a slightly coarse powder. Use about 1 tablespoon for 750 g of chicken. Keep it airtight and use it within 2 months.
+R About 1/2 cup | 5 | 10 | Indian | Spice mix
++ 3 tbsp coriander seeds
++ 1 tbsp cumin seeds
++ 2 tsp shahi jeera
++ 2 tsp fennel seeds
++ 12 green cardamoms
++ 2 black cardamoms, seeds only
++ 12 cloves
++ 3 inch cinnamon
++ 1 tsp black peppercorns
++ 2 blades mace
++ 1 star anise
++ 2 bay leaves
++ 1/4 tsp grated nutmeg
+1. Pick over the spices and make sure they are dry.
+2. Warm a heavy pan on low heat. Add the coriander, cinnamon, star anise and black peppercorns. Roast for 2 minutes, stirring.
+3. Add the cumin, shahi jeera, fennel, both cardamoms, cloves, mace and bay leaves. Roast for 1 to 2 minutes, until fragrant but not darker.
+4. Tip onto a plate and cool for 10 minutes. Warm spices turn damp in the grinder.
+5. Grind in short bursts to a slightly coarse powder. Stir in the nutmeg.
+6. Store in a small, dry, airtight jar away from light and heat.
+# How much biryani masala should you use?
+- **500 g chicken:** 2 teaspoons
+- **750 g chicken:** 1 tablespoon
+- **1 kg chicken:** 1 1/2 tablespoons
+- **1 kg vegetables or paneer:** 1 tablespoon
+
+This mix has no salt or chilli, so add those separately. Many packet masalas contain both. Read the label before adding more salt.
+# Is biryani masala the same as garam masala?
+No, although many of the spices are shared. Biryani masala usually leans on fragrant spices such as shahi jeera, mace, fennel and star anise. Garam masala is warmer and stronger. If you must swap, use two-thirds of the amount and add a pinch of ground fennel and cardamom.
+# Which packet biryani masala is best?
+Choose by label, not brand. Look for a recent packing date, whole spices near the top of the ingredients list and salt lower down. A small packet stays fresher than a large one. Try your new masala in the [step-by-step chicken biryani](/food/chicken-biryani/chicken-biryani-recipe) or a [chicken tikka biryani](/food/chicken-biryani/chicken-tikka-biryani).
+? How long does homemade biryani masala last?
+= It smells best for about 2 months in an airtight jar. After that it is usually still usable, but weaker.
+? Why does my biryani masala taste bitter?
+= The spices were over-roasted, or there is too much clove, mace or star anise. Roast on low heat and stop before the colour changes.
+? Can I make biryani masala without roasting?
+= Yes. Dry the spices in the sun or on a barely warm pan, then grind. The flavour is lighter and fresher.
+
+@ /food/chicken-biryani/chicken-tikka-biryani | recipe | chicken40 | Tikka
+T Chicken Tikka Biryani Recipe: Smoky Flavour Without Tandoor
+H How do you make | chicken tikka biryani?
+D Make smoky chicken tikka biryani at home in an oven, air fryer or tawa. Boneless thigh, a light gravy, 70 percent rice and a simple charcoal finish.
+S Charred boneless chicken, a small gravy and smoky rice.
+A Chicken tikka biryani uses boneless chicken that is marinated and grilled before it is layered with rice. Marinate 600 g of thigh pieces, then cook at 220°C for 15 to 18 minutes until charred at the edges. Fold into a small onion-tomato gravy, top with 70 percent cooked basmati, and steam for 12 minutes.
+R 4 people | 80 | 60 | North Indian | Main course
++ 600 g boneless chicken thigh, 4 cm pieces
++ 1/2 cup hung curd
++ 1 1/2 tbsp ginger-garlic paste
++ 2 tsp Kashmiri chilli powder
++ 1 tsp roasted kasuri methi, crushed
++ 1 tbsp besan, lightly roasted
++ 1 tbsp mustard oil
++ 1 tbsp lemon juice
++ 1 1/2 tsp salt, for the chicken
++ 400 g basmati rice
++ 4 tsp salt, for the rice water
++ 2 onions, sliced
++ 2 tomatoes, puréed
++ 2 tsp biryani masala
++ 4 tbsp oil
++ 1/2 cup chopped mint and coriander
++ 2 tbsp ghee
++ 1 small piece natural charcoal, optional
+1. Mix the curd, ginger-garlic, chilli powder, kasuri methi, besan, mustard oil, lemon juice and 1 1/2 teaspoons of salt. Coat the chicken. Refrigerate for 1 hour.
+2. Soak the washed rice for 30 minutes.
+3. Heat the oven to 220°C. Cook the chicken on a rack for 15 to 18 minutes, turning once, until charred at the edges and cooked through.
+4. Fry the onions in the oil until golden. Take out half. Add the tomato purée and biryani masala and cook for 8 minutes, until thick. Add 1/2 cup of water and simmer for 2 minutes.
+5. Boil 2.5 litres of water with 4 teaspoons of salt. Cook the rice for 5 to 6 minutes, until 70 percent done. Drain.
+6. Fold the chicken and its juices into the gravy. Layer with the rice, herbs, saved onions and ghee.
+7. Cover tightly and steam on the lowest heat for 12 minutes. Rest for 5 minutes.
+8. For smoke, set a steel bowl on the rice. Put in red-hot charcoal, add 1/2 teaspoon of ghee, cover for 2 minutes, then remove it.
+# Can you make the tikka without an oven?
+- **Air fryer:** 200°C for 12 to 14 minutes, in a single layer
+- **Tawa or grill pan:** medium-high heat for 10 to 12 minutes, turning, in two batches
+
+Do not crowd the pan. Crowded chicken boils in its own water and will not char. Cut one piece open to check.
+# How do you use charcoal safely?
+Use natural lump charcoal, never quick-light briquettes. Open a window, switch on the exhaust fan and keep the coal in its bowl. Two minutes is enough. Longer makes the rice bitter. Never leave burning coal in a closed room.
+# Why use thigh and not breast?
+Thigh has more fat, so it can be grilled and then steamed without drying out. If you prefer breast, cut 5 cm pieces and grill for 10 to 12 minutes. See how to [keep biryani chicken juicy](/food/chicken-biryani/juicy-biryani-chicken).
+? Can I use leftover chicken tikka in biryani?
+= Yes. Heat it until steaming in the gravy, then layer it with the rice. Use tikka that was refrigerated and is no more than 3 days old.
+? Is chicken tikka biryani very spicy?
+= Not if you use Kashmiri chilli. It gives a deep red colour with mild heat.
+? What goes well with chicken tikka biryani?
+= Mint raita, onion rings and lemon. The rice is drier than dum biryani, so a little mirchi ka salan also helps.
+
+@ /food/chicken-biryani/chicken-biryani-calories | article | chicken26 | Calories
+T Chicken Biryani Calories: How Much in One Plate?
+H How many calories | are in a plate of chicken biryani?
+D How many calories and how much protein are in chicken biryani? Estimates for a bowl, home plate and restaurant plate, plus easy ways to make it lighter.
+S A bowl, a plate and a restaurant portion are very different meals.
+A A 200 g bowl of chicken biryani has roughly 270 to 350 calories. A 300 g home plate has about 400 to 550, and a restaurant plate of 350 to 400 g can reach 650 to 800 or more. These are estimates. Oil, fried onions and the ratio of rice to chicken change the number most.
+# How many calories by portion?
+- **Small bowl, 200 g:** about 270 to 350 calories
+- **Home plate, 300 g:** about 400 to 550 calories
+- **Restaurant plate, 350 to 400 g:** about 650 to 800 calories or more
+
+Nutrition databases disagree because recipes differ. Weigh your plate once on a kitchen scale. Most people serve themselves more than they think.
+# How much protein is in chicken biryani?
+Count the chicken, not the rice. Cooked chicken has roughly 25 g of protein per 100 g of meat without bone. A plate with 100 g of boneless meat and 200 g of cooked rice gives about 30 g of protein. A plate with one small leg piece may give only half of that.
+# Where do the extra calories come from?
+Each tablespoon of oil or ghee adds about 120 calories. Fried onions soak up oil, and can add 100 to 200 calories to a plate. Raita adds a little. A sweet cold drink adds more than most people expect.
+# How do you make chicken biryani lighter?
+1. Brown the onions slowly in 3 tablespoons of oil instead of deep-frying them.
+2. Remove the chicken skin.
+3. Use more chicken and less rice: 750 g of chicken to 400 g of rice.
+4. Finish with 1 tablespoon of ghee for the whole pot.
+5. Fill half the plate with kachumber salad and plain raita.
+
+Start from our [home chicken biryani](/food/chicken-biryani/chicken-biryani-recipe), where you control the oil. If you are cooking the [1 kg quantity](/food/chicken-biryani/one-kg-chicken-biryani), add up the oil and divide it by the number of plates.
+> NutriScan: Chicken biryani nutrition | https://nutriscan.app/calories-nutrition/chicken-biryani
+> Clearcals: Calories in chicken biryani | https://clearcals.com/blogs/calories-in-chicken-biryani-nutrition-and-health-benefits/
+? Is chicken biryani good for weight loss?
+= It can fit in, if the portion is small and the oil is low. One 200 g bowl with salad and raita is a sensible meal. If you have a medical condition, ask your doctor or dietitian.
+? Which has more calories, chicken or mutton biryani?
+= Mutton biryani usually has more, because goat curry cuts and their gravy carry more fat. The amount of oil can reverse this.
+? How many calories are in 1 kg of chicken biryani?
+= Roughly 1,350 to 2,000 calories for 1 kg of cooked biryani. Rich restaurant versions can be higher.
+
+@ /food/chicken-biryani/one-kg-chicken-biryani | article | chicken5 | 1 kg
+T 1 kg Chicken Biryani: Ingredients for 10, 20 and 50 People
+H How much rice for | 1 kg of chicken biryani?
+D Ingredients for 1 kg chicken biryani with rice, onion, curd, oil, masala, salt and water. Scaled quantities for 10, 20 and 50 people, plus cooking times.
+S One clear list for the family, and one for the party.
+A For 1 kg of chicken on the bone, use 1 kg of basmati rice, 750 g of onions, 350 g of curd and about 200 g of oil and ghee together. This feeds 7 to 8 people as a main dish. For a party, plan about 125 g of raw rice and 125 to 150 g of chicken for each adult.
+# What are the ingredients for 1 kg chicken biryani?
+- **Chicken on the bone:** 1 kg, about 12 to 14 pieces
+- **Basmati rice:** 1 kg, about 5 cups
+- **Onions:** 750 g, sliced and fried
+- **Curd:** 350 g, about 1 1/2 cups
+- **Tomatoes:** 2 medium, optional
+- **Ginger-garlic paste:** 3 tablespoons
+- **Oil and ghee:** 200 g in total
+- **Red chilli powder:** 2 to 3 teaspoons
+- **Biryani masala:** 1 1/2 tablespoons
+- **Green chillies:** 6 to 8
+- **Mint and coriander:** 1 1/2 cups, chopped
+- **Lemon juice:** 2 to 3 tablespoons
+- **Salt:** 4 teaspoons for the chicken
+- **Rice water:** 6 litres, with 10 teaspoons of salt
+# How much for 10, 20 and 50 people?
+- **10 people:** 1.25 kg of rice, 1.5 kg of chicken, 1 kg of onions, 500 g of curd
+- **20 people:** 2.5 kg of rice, 3 kg of chicken, 2 kg of onions, 1 kg of curd
+- **50 people:** 6 kg of rice, 7.5 kg of chicken, 4.5 kg of onions, 2.5 kg of curd
+
+If you are serving starters and another main dish, cut the rice and chicken by about a quarter.
+# Does the cooking time also double?
+No. For 2 kg of chicken in a wide pot, cooking may take only 5 to 10 minutes longer. A deep pot takes much longer to heat through. Divide large quantities between two or three pots, and check a piece from the centre of each. For a crowd, cook the chicken fully before layering, as in the [home dum method](/food/chicken-biryani/chicken-biryani-recipe).
+# How do you keep party biryani safe and hot?
+Keep the lid on and serve within 2 hours of cooking. In very hot weather, make that 1 hour. Move leftovers into shallow boxes so that they cool quickly in the fridge. Cooking goat for the same party? The onion and curd are different, so use the [1 kg mutton biryani list](/food/mutton-biryani/one-kg-measurements).
+> USDA: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+? How many people can eat 1 kg chicken biryani?
+= Biryani made with 1 kg of raw chicken and 1 kg of raw rice feeds 7 to 8 people. If you buy 1 kg of cooked biryani, it feeds 2 to 3.
+? How many pieces are in 1 kg of chicken for biryani?
+= About 12 to 14 medium pieces on the bone. Ask the shop for biryani cut, which is larger than curry cut.
+? How much salt goes in 1 kg of biryani rice?
+= About 10 teaspoons in 6 litres of boiling water. Most of it is drained away. The water should taste clearly salty.
+
+@ /food/chicken-biryani/juicy-biryani-chicken | article | chicken14 | Juicy
+L Juicy Chicken for Biryani
+T Why Is Chicken Dry in Biryani? How to Keep It Juicy
+H Why does chicken | turn dry in biryani?
+D Why chicken goes dry or hard in biryani, and how to keep it juicy: the best cut, marinade time, cooking minutes and what to do if it is overcooked.
+S The right cut, enough salt and fewer minutes on the heat.
+A Chicken turns dry in biryani because it is cooked twice: once in the masala and again on dum. Use leg and thigh on the bone, salt the marinade, and stop as soon as the thickest piece is done. Then keep the dum to 15 minutes. Breast pieces should be larger and go in later.
+# Which cut of chicken is best for biryani?
+- **Leg and thigh on the bone:** the best choice. More fat, and hard to overcook.
+- **Whole curry cut:** good value, but breast pieces finish early.
+- **Boneless thigh:** best for tikka biryani and quick meals.
+- **Boneless breast:** the easiest to dry out. Cut pieces of 5 cm or more.
+
+Ask for a chicken of about 1 to 1.2 kg. Biryani cut means larger pieces than curry cut, and larger pieces stay juicier.
+# How long should you marinate chicken?
+One hour is enough for flavour, and overnight is better for large pieces. Always marinate in the fridge. For 1 kg of chicken, use 3/4 cup or more of curd and 3 to 4 teaspoons of salt. Salt helps the meat hold its juices. If the marinade has raw papaya, limit it to 2 hours, or the surface turns mushy.
+# How many minutes does each piece need?
+- **Leg and thigh on the bone:** 18 to 22 minutes, covered, on low heat
+- **Breast on the bone:** 14 to 16 minutes
+- **Boneless thigh:** 10 to 12 minutes
+- **Boneless breast:** 7 to 9 minutes
+
+Start with the legs and add breast pieces 5 minutes later. Times depend on size, so cut open the thickest piece. Food safety agencies advise 74°C at the centre.
+# Should you wash chicken before marinating?
+Food safety agencies advise against it. Washing splashes bacteria around the sink, and only cooking kills them. If there is loose bone or blood, wipe it off with kitchen paper. Then wash your hands, knife and board with soap.
+# Can you save chicken that is already dry?
+Yes, partly. Take the meat out, add 1/2 cup of hot stock or thin gravy and warm it gently for 5 minutes. For large, dry breast pieces, shred the meat and mix it back into the masala before layering. Serve with [salan or raita](/food/mutton-biryani/raita-and-salan). Next time, try the timings in our [chicken biryani recipe](/food/chicken-biryani/chicken-biryani-recipe).
+> USDA: Safe minimum internal temperatures | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart
+? Why is my biryani chicken rubbery?
+= It was either cooked very fast on high heat or cooked too long. Use a low flame after the first 5 minutes and stop when the thickest piece is done.
+? Can I marinate chicken overnight for biryani?
+= Yes. A curd marinade is fine overnight in the fridge. Leave out raw papaya, which can make the chicken mushy.
+? Is chicken with bone better for biryani?
+= Yes. Bones add flavour to the gravy, and pieces on the bone stay moist for longer.
+
+@ /food/chicken-biryani/biryani-vs-pulao | article | chicken11 | Or pulao?
+L Biryani or Pulao
+T Biryani vs Pulao: What Is the Difference?
+H What is the difference | between biryani and pulao?
+D Biryani and pulao explained simply: layering or one pot, spices, time and taste. Plus a quick way to turn the same chicken and rice into a pulao.
+S Same rice, same chicken, two different ideas.
+A The main difference is the method. In biryani, the chicken and rice are cooked separately, layered, and finished together in steam. In pulao, the rice cooks in measured stock with the meat and absorbs it all. Biryani usually has more spice and distinct layers. Pulao is milder, quicker and more even. Some regional dishes fall in between.
+# How do you compare them quickly?
+- **Rice:** boiled and drained for biryani; cooked in measured stock for pulao
+- **Layers:** clear in biryani; none in pulao
+- **Colour:** white, yellow and brown grains in biryani; one even shade in pulao
+- **Flavour:** strong masala in biryani; light stock and whole spices in pulao
+- **Time:** about 2 hours with marinating for biryani; about 1 hour for pulao
+- **Pots:** two or more for biryani; one for pulao
+# How do you make chicken pulao with the same ingredients?
+1. Soak 2 cups of basmati for 30 minutes.
+2. Fry 1 sliced onion in 3 tablespoons of ghee with a bay leaf, 4 cloves, 4 cardamoms and 1 teaspoon of cumin.
+3. Add 1 tablespoon of ginger-garlic paste and 500 g of chicken on the bone. Fry for 6 minutes.
+4. Add 3 1/2 cups of hot water and 2 1/2 teaspoons of salt. Cover and simmer for 12 minutes.
+5. Add the drained rice. Boil uncovered until the water reaches the level of the rice.
+6. Cover and cook on the lowest heat for 12 minutes. Rest for 10 minutes, then check that the chicken is cooked through.
+
+It feeds 4 people, and needs only raita.
+# Which came first, biryani or pulao?
+Pulao is generally seen as the older dish, with links to Persian pilaf. The exact origin of biryani is debated. Many food writers connect it to Mughal-era kitchens, but no one can name a single inventor. Some historians also say that the line between the two names is partly arbitrary.
+# Which one should you cook today?
+Choose pulao for a weekday, for small children or when you have one pot. Choose biryani for guests, when you want spice and layers. If you are short of time but want biryani flavour, make [pressure cooker chicken biryani](/food/chicken-biryani/pressure-cooker-chicken-biryani). For the full version, follow the [dum recipe](/food/chicken-biryani/chicken-biryani-recipe).
+> Wikipedia: Biryani | https://en.wikipedia.org/wiki/Biryani
+> Zee Zest: Pulao and biryani | https://zeezest.com/food/what-is-the-difference-between-pulao-and-biryani-zee-zest-577
+? Is pulao healthier than biryani?
+= Often, because it usually needs less oil and no fried onions. The portion and the amount of ghee matter more than the name.
+? Is Kolkata biryani a pulao?
+= No. Its rice and meat are cooked separately and layered with potato, so it is a biryani, though a mild one.
+? Which country does biryani come from?
+= The biryani known today developed in the Indian subcontinent, with Persian influence. Its exact birthplace is still debated.

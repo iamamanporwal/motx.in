@@ -1,0 +1,409 @@
+@ /food/mutton-biryani | hub | biryani28 | Biryani
+T Mutton Biryani: Recipes, Ratios, Cuts and Rice Tips
+H Mutton biryani, | layer by layer.
+D Learn mutton biryani from the start: dum and cooker recipes, Hyderabadi, Lucknowi and Kolkata styles, the best cuts, tender meat and separate rice.
+S The right cut, tender meat, separate rice and patient dum.
+A Mutton biryani is basmati rice layered and steamed with spiced goat meat. Most failures come from two places: meat that is not tender, or rice that is overcooked before dum. Begin with the home-style recipe, in which the mutton is cooked first. Then try the pressure cooker method or a regional style.
+? Which mutton biryani is easiest for beginners?
+= The version with fully cooked mutton. You can check that the meat is tender before you add the rice, so there is much less risk.
+
+@ /food/mutton-biryani/mutton-biryani-recipe | recipe | biryani30 | Biryani
+T Mutton Biryani Recipe: How to Make Dum Biryani at Home
+H How do you make | mutton biryani at home?
+D A home-style mutton dum biryani recipe with exact measurements for 500 g rice and 750 g mutton, clear timings and signs to check at every step.
+S 750 g mutton, 500 g rice and no guesswork.
+A To make mutton biryani at home, marinate 750 g of mutton in curd and spices, then cook it until tender in a thick masala. Boil 500 g of soaked basmati until 70 percent done. Layer the rice over the meat with fried onions, mint, saffron milk and ghee, seal, and steam on low heat for 20 to 25 minutes.
+R 5 to 6 people | 90 | 110 | Indian | Main course
++ 750 g mutton on the bone, medium pieces
++ 500 g aged basmati rice
++ 1 cup thick curd
++ 2 tbsp ginger-garlic paste
++ 1 1/2 tsp Kashmiri chilli powder
++ 1/2 tsp turmeric
++ 2 tsp biryani masala or garam masala
++ 2 tsp salt, for the mutton
++ 4 large onions, thinly sliced
++ 1/2 cup oil
++ 3 tbsp ghee
++ 2 tomatoes, chopped, optional
++ 4 green chillies, slit
++ 1 cup mixed mint and coriander
++ Whole spices: 2 bay leaves, 6 cloves, 6 green cardamoms, 1 black cardamom, 2 inch cinnamon, 1 tsp shahi jeera
++ 1 large pinch saffron in 1/4 cup warm milk
++ 1 tbsp lemon juice
++ Salt for the rice water
+1. Mix the mutton with the curd, ginger-garlic, chilli, turmeric, biryani masala and salt. Refrigerate for at least 2 hours, or overnight.
+2. Wash the rice gently until the water is almost clear. Soak it for 30 minutes.
+3. Fry the onions in the oil on medium heat until deep golden, about 15 minutes. Drain. They crisp as they cool.
+4. In a heavy pot, heat 3 tablespoons of the onion oil with half the whole spices. Add the mutton and fry for 8 to 10 minutes. Add the tomatoes and half the fried onions.
+5. Add 1 cup of water, cover and cook on low heat for 60 to 75 minutes until the meat is tender. Leave about 1 cup of thick gravy.
+6. Boil 3 litres of water with the remaining whole spices and 5 teaspoons of salt. Add the drained rice and cook for 5 to 6 minutes. A grain should break with a small firm centre. Drain.
+7. Spread the mutton evenly. Add half the herbs and all the green chillies, then the rice. Top with the remaining onions and herbs, saffron milk, lemon juice and ghee.
+8. Seal with foil and a tight lid. Cook on medium heat for 4 minutes until steam builds, then on the lowest heat over a tawa for 18 to 20 minutes.
+9. Rest for 10 minutes. Lift portions from the side with a flat spoon.
+# How do you know the rice is 70 percent done?
+Press a grain between two fingers. It should break into two or three pieces and still show a white centre. If it mashes, it is already too soft for dum. More help is in our guide to [separate biryani rice](/food/mutton-biryani/biryani-rice-tips).
+# Why is there still gravy at the bottom?
+A little is good. It creates steam and flavours the rice. If there is more than a cup, boil it down before layering, or the lower rice will turn to paste.
+# What can you do a day early?
+Fry the onions, marinate the meat, or cook the mutton fully. It tastes better the next day. Reheat it until bubbling before you add the rice. To cook for more people, use the [1 kg measurements](/food/mutton-biryani/one-kg-measurements).
+? How long does it take to cook mutton for biryani?
+= About 60 to 75 minutes in a covered pot, or 20 to 25 minutes in a pressure cooker. Older goat can take longer, so check the meat, not the clock.
+? Can I make mutton biryani without saffron?
+= Yes. Use a pinch of turmeric in warm milk for colour and a few drops of kewra water for fragrance.
+? How much water is used for biryani rice?
+= About 6 times the weight of the rice, because it is boiled and drained. For 500 g of rice, use 3 litres.
+
+@ /food/mutton-biryani/pressure-cooker-mutton-biryani | recipe | biryani10 | Biryani
+T Pressure Cooker Mutton Biryani Recipe: How Many Whistles?
+H How many whistles | for mutton biryani in a cooker?
+D Make mutton biryani in a pressure cooker: 5 to 6 whistles for the meat and one for the rice. Exact water, timings and how to avoid mushy rice.
+S Meat first, rice second, one pot to wash.
+A Cook the mutton first for 5 to 6 whistles on medium heat, then add soaked basmati and just enough hot liquid, and cook for only 1 whistle. Let the pressure fall for 10 minutes before opening. Use 1.5 cups of total liquid for each cup of soaked rice. Whistles vary by cooker, so check the meat before adding rice.
+R 4 people | 45 | 50 | Indian | Main course
++ 500 g mutton on the bone
++ 2 cups (400 g) basmati rice
++ 1/2 cup curd
++ 1 1/2 tbsp ginger-garlic paste
++ 1 tsp red chilli powder
++ 1/4 tsp turmeric
++ 2 tsp biryani masala
++ 2 1/2 tsp salt, divided
++ 4 tbsp oil or ghee
++ 3 onions, sliced
++ 1 tomato, chopped
++ 3 green chillies
++ 1/2 cup mint and coriander
++ 1 bay leaf, 4 cloves, 4 cardamoms, 1 inch cinnamon
++ 1 tbsp lemon juice
+1. Wash the rice and soak it for 30 minutes. Mix the mutton with the curd, ginger-garlic, powders and 1 1/2 teaspoons of the salt.
+2. Heat the oil in a 5-litre cooker. Fry the whole spices and onions until deep golden. Set aside a third of the onions.
+3. Add the mutton and fry for 6 minutes. Add the tomato and cook until soft.
+4. Add 1 cup of water. Pressure cook for 5 to 6 whistles on medium heat. Let the pressure drop on its own.
+5. Open and check that the meat is tender. If not, cook for 2 more whistles.
+6. Measure the liquid. Add hot water to make 3 cups in total, and return it to the cooker with the remaining salt, herbs, chillies and lemon juice.
+7. Bring to a boil and add the drained rice. Stir once, very gently.
+8. Close and cook on medium heat for 1 whistle. Turn off and leave for 10 minutes.
+9. Open, fluff from the sides with a fork and scatter the saved onions on top.
+# Why must you measure the liquid?
+Mutton and curd release water, so the amount after cooking is never the same. Guessing is the main cause of wet rice. Pour the gravy into a measuring cup and top it up to 3 cups for 2 cups of rice.
+# Is this a real biryani?
+Strictly, it is closer to a pulao, because the rice cooks in the gravy. For separate layers, use the cooker only for the meat. Then boil and layer the rice as in our [mutton dum biryani](/food/mutton-biryani/mutton-biryani-recipe).
+# What if the rice is still hard or too wet?
+- **Hard:** sprinkle 3 tablespoons of hot water, cover and leave on the lowest heat for 5 minutes.
+- **Wet:** open the lid, spread the rice on a wide tray for 5 minutes and do not stir.
+? How many minutes does one whistle take?
+= Usually 3 to 5 minutes on medium heat after the first one, but cookers differ. That is why checking the meat matters more than counting.
+? Can I cook the mutton and rice together from the start?
+= No. Mutton needs far longer than rice. Cooked together, the rice will be mush before the meat is tender.
+
+@ /food/mutton-biryani/hyderabadi-mutton-biryani | recipe | biryani2 | Hyderabad
+T Hyderabadi Mutton Biryani Recipe: Kacchi Dum Method
+H How do you make | Hyderabadi kacchi mutton biryani?
+D Make Hyderabadi kacchi mutton biryani with raw marinated meat, papaya, fried onions and par-boiled rice. Safe timings, sealing and heat control.
+S Raw marinated meat, half-cooked rice and a sealed pot.
+A Hyderabadi kacchi biryani layers raw, marinated mutton under half-cooked basmati and cooks both together in a sealed pot. For 1 kg of small, tender goat pieces, marinate overnight with curd and raw papaya, boil the rice for only 3 to 4 minutes, and dum for 10 minutes on medium-high heat, then about 60 minutes on very low heat.
+R 7 to 8 people | 60 | 85 | Hyderabadi | Main course
++ 1 kg tender young goat, small pieces on the bone
++ 1 kg aged basmati rice
++ 1 1/2 cups thick curd
++ 2 tbsp raw papaya paste, with skin
++ 3 tbsp ginger-garlic paste
++ 2 tsp red chilli powder
++ 1/2 tsp turmeric
++ 1 tbsp garam masala
++ 1 tsp shahi jeera
++ 4 tsp salt, for the meat
++ 5 large onions, sliced and fried golden
++ 1/2 cup of the onion frying oil
++ 1 1/2 cups chopped mint and coriander
++ 6 green chillies, slit
++ 3 tbsp lemon juice
++ 4 tbsp ghee
++ 1 large pinch saffron in 1/2 cup warm milk
++ Whole spices: bay leaf, cloves, cardamom, cinnamon
++ Stiff atta dough, to seal the pot
+1. Mix the meat with the curd, papaya, ginger-garlic, powders, shahi jeera, salt, lemon juice, half the onions, half the herbs, the chillies and the onion oil. Refrigerate overnight.
+2. Take the meat out 45 minutes before cooking. Spread it evenly in a heavy, wide pot, no more than two pieces deep.
+3. Soak the washed rice for 30 minutes. Boil 6 litres of water with the whole spices and 10 teaspoons of salt.
+4. Cook the rice for 3 to 4 minutes, until it is about half done. Lift it out with a strainer and spread it over the meat while hot.
+5. Add the remaining onions, herbs, saffron milk and ghee.
+6. Press a rope of atta dough around the rim and seal the lid.
+7. Cook on medium-high heat for 10 minutes until you hear sizzling and steam pushes at the seal.
+8. Move the pot onto a hot tawa. Cook on the lowest heat for 55 to 60 minutes. Turn off and rest for 15 minutes.
+9. Open and check a piece from the centre. It must be fully cooked and come away from the bone easily.
+# Is kacchi biryani risky for a beginner?
+The method is safe when the meat cooks fully, but you cannot check it before opening. Use young goat, small pieces and a full overnight marinade. Never use this method with large pieces of old mutton. If the meat is still firm, sprinkle in 1/4 cup of hot water, reseal and cook for 20 minutes more.
+# What do kacchi and pakki mean?
+**Kacchi** means the meat goes in raw. **Pakki** means it is cooked first. Hyderabad has both. The pakki method is easier to control and is what we use in the [home-style recipe](/food/mutton-biryani/mutton-biryani-recipe).
+# Why does the bottom burn?
+The pot is thin, the marinade is too dry, or the first ten minutes were too hot. Use a heavy pot over a tawa and keep the marinade loose. Serve it with [mirchi ka salan and raita](/food/mutton-biryani/raita-and-salan).
+> Wikipedia: Hyderabadi biryani | https://en.wikipedia.org/wiki/Hyderabadi_biryani
+> The News Minute: Types of Hyderabadi biryani | https://www.thenewsminute.com/article/there-s-more-just-one-type-hyderabadi-biryani-and-here-s-how-different-they-are-61085
+? What can I use instead of raw papaya?
+= Use 1 more hour of marination with extra curd, or a commercial meat tenderiser as directed on its packet. Without papaya, choose very tender young goat.
+? Why is the rice only half cooked for kacchi biryani?
+= The rice stays in the pot for about an hour with raw meat. If it starts at 70 percent, it will be overcooked by the end.
+
+@ /food/mutton-biryani/lucknowi-mutton-biryani | recipe | biryani24 | Lucknow
+T Lucknowi Mutton Biryani Recipe: Mild Awadhi Dum Style
+H How do you make | Lucknowi mutton biryani?
+D Make mild, fragrant Lucknowi mutton biryani with yakhni stock, whole spices, kewra and saffron. No tomato, no turmeric and no heavy masala.
+S Yakhni, saffron, kewra and a very light hand.
+A Lucknowi, or Awadhi, biryani is a pakki biryani: the mutton is first cooked in a light stock called yakhni, then layered with rice and finished on dum. It has no tomato and little or no chilli powder. The rice is cooked partly in the strained stock, so the flavour is gentle and the grains stay pale.
+R 5 to 6 people | 60 | 105 | Awadhi | Main course
++ 750 g mutton on the bone
++ 500 g aged basmati rice
++ 3 tbsp ghee, plus 2 tbsp for layering
++ 2 onions, sliced and fried golden
++ 1/2 cup whisked curd
++ 1 tbsp ginger-garlic paste
++ 1 tsp white or yellow chilli powder, optional
++ 1/2 tsp mace and green cardamom powder
++ 2 1/2 tsp salt, for the meat and stock
++ 1 tsp kewra water
++ 1 large pinch saffron in 1/4 cup warm milk
++ Yakhni potli: 1 tbsp fennel, 1 tbsp coriander seeds, 6 cloves, 6 green cardamoms, 1 black cardamom, 2 inch cinnamon, 1 bay leaf, 1 inch ginger
+1. Tie the potli spices in a muslin cloth. Put them in a pot with the mutton, 1 1/2 teaspoons of the salt and 1.5 litres of water.
+2. Simmer, covered, for 50 to 60 minutes until the meat is almost tender. Skim off the foam. Remove the potli and strain and keep the stock.
+3. Heat 3 tablespoons of ghee. Add the ginger-garlic, mutton, curd, chilli and remaining salt. Cook on low heat for 12 minutes with 1/2 cup of stock, until the gravy clings to the meat. Stir in half the onions and the mace-cardamom powder.
+4. Soak the rice for 30 minutes. Bring the remaining stock and enough water to make 3 litres to a boil. Taste it; it should be as salty as a soup.
+5. Cook the rice for 5 to 6 minutes until 70 percent done. Drain.
+6. Layer the rice over the mutton. Add the saffron milk, kewra, remaining onions and 2 tablespoons of ghee.
+7. Seal and cook on dum over a tawa for 20 minutes on the lowest heat. Rest for 10 minutes.
+# How is it different from Hyderabadi biryani?
+- **Meat:** cooked first in Lucknow; often layered raw in Hyderabad.
+- **Heat:** Lucknowi is mild; Hyderabadi is hotter, with green chilli and mint.
+- **Colour:** pale with streaks of saffron, not deep orange.
+- **Aroma:** mace, cardamom and kewra lead.
+
+If you want the hotter one, go to [Hyderabadi kacchi biryani](/food/mutton-biryani/hyderabadi-mutton-biryani).
+# How much kewra is enough?
+One teaspoon for 500 g of rice. More than that smells like perfume and hides the meat. Add it with the saffron milk, not while boiling.
+# Why use a potli?
+It gives the stock flavour and leaves no hard spices to bite. The stock stays clear, which keeps the rice light in colour.
+> The Better India: History of biryani | https://thebetterindia.com/60553/history-biryani-india
+? Is Lucknowi biryani the same as Awadhi biryani?
+= Yes. Lucknow was the main city of the Awadh region, so the names are used for the same style.
+? Does Lucknowi biryani have potatoes?
+= Usually not. The potato is a mark of Kolkata biryani, which developed from the Awadhi style.
+
+@ /food/mutton-biryani/kolkata-mutton-biryani | recipe | biryani22 | Kolkata
+T Kolkata Mutton Biryani Recipe: Why Does It Have Potato?
+H Why does Kolkata biryani | have potato in it?
+D Make Kolkata mutton biryani with a golden aloo, egg, light masala and kewra. Full recipe, plus what is known about how the potato got there.
+S One golden potato, one egg and a light, fragrant masala.
+A Kolkata biryani is a light, fragrant biryani with mutton, a large spiced potato and often a boiled egg. It grew out of the Awadhi style after Nawab Wajid Ali Shah moved from Lucknow to Metiabruz in 1856. The popular story says potatoes replaced costly meat, but others say the potato was a prized novelty then.
+R 5 people | 60 | 110 | Bengali | Main course
++ 750 g mutton, large pieces on the bone
++ 500 g aged basmati rice
++ 5 medium potatoes, peeled and halved
++ 5 boiled eggs
++ 1/2 cup curd
++ 2 tbsp ginger-garlic paste
++ 1 tsp red chilli powder
++ 3 onions, sliced and fried golden
++ 1/4 cup oil
++ 4 tbsp ghee
++ 1 large pinch saffron in 1/2 cup warm milk
++ 1 tsp kewra water
++ 1 tsp rose water
++ 2 tsp salt, for the mutton
++ Biryani masala: 1 tsp shahi jeera, 6 green cardamoms, 4 cloves, 1 inch cinnamon, 1 blade mace, 1/4 nutmeg and 1/2 tsp white pepper, ground
+1. Marinate the mutton with the curd, ginger-garlic, chilli, salt and half the ground masala for 2 hours.
+2. Rub the potatoes with a little salt and saffron milk. Fry them in the oil until golden, about 6 minutes. Set aside.
+3. Cook the mutton in the same oil for 10 minutes. Add half the fried onions and 1 1/2 cups of water. Cover and cook for 60 minutes.
+4. Add the potatoes and cook for 12 to 15 minutes, until both are tender but whole. Keep about 1 cup of gravy.
+5. Soak the rice for 30 minutes. Boil in salted water for 5 to 6 minutes until 70 percent done, then drain.
+6. Grease a heavy pot with ghee. Add the mutton and potatoes, then the rice. Sprinkle over the rest of the masala, saffron milk, kewra, rose water, ghee and onions.
+7. Seal and cook on the lowest heat over a tawa for 20 minutes. Rest for 10 minutes.
+8. Serve each plate with a piece of mutton, potato and a boiled egg.
+# Is the poverty story about potato true?
+It is often repeated: the exiled Nawab's kitchen could not afford enough meat. Some food writers and members of the family dispute it. They point out that potatoes were still uncommon and not a cheap filler. There is no firm proof for either version, so enjoy both with care.
+# Which potato works best?
+Choose a waxy variety that holds its shape, and keep the pieces large. Fry them first; the skin that forms stops them breaking during dum.
+# How is the taste different?
+It is milder and slightly sweet, with kewra and rose. There is little gravy and usually no mint. Compare it with its parent, [Lucknowi biryani](/food/mutton-biryani/lucknowi-mutton-biryani).
+> Wikipedia: Biryani | https://en.wikipedia.org/wiki/Biryani
+? What is served with Kolkata biryani?
+= Chicken or mutton chaap is the classic partner, with a simple onion salad. A thin raita is also common at home.
+? Can I leave out the egg?
+= Yes. It is common but not essential. The potato is what people miss.
+
+@ /food/mutton-biryani/best-cut-of-mutton | article | ai-mutton | Biryani
+T Which Part of Mutton Is Best for Biryani? A Buying Guide
+H Which part of mutton | is best for biryani?
+D Shoulder, leg, ribs or neck? Learn which mutton cut is best for biryani, what to say to the butcher, the right piece size and how to judge freshness.
+S What to ask for at the butcher's counter.
+A Shoulder is the best single cut for mutton biryani. It has bone, a little fat and connective tissue that turns soft during slow cooking. For more variety, ask for a mix: half shoulder, a quarter leg and a quarter ribs or neck. Have it cut into pieces of 60 to 80 g, with the bone in.
+# How do the cuts compare?
+- **Shoulder (dasti):** juicy and hard to overcook. The best all-round choice.
+- **Leg (raan):** meaty and lean, but can turn dry. Marinate it longer.
+- **Ribs and chops:** plenty of flavour, less meat and quick to cook.
+- **Neck (gardan):** rich and soft, but it needs longer cooking.
+- **Shank (nalli):** excellent marrow; add two or three pieces for the gravy.
+- **Boneless:** easy to eat, but gives less flavour and dries sooner.
+# What should you tell the butcher?
+Say: “Biryani cut, bone-in, medium pieces, mostly shoulder, with two nalli.” In Hindi: “बिरयानी के लिए, हड्डी वाला, मीडियम पीस, ज़्यादातर दस्ती.” Ask for young goat, and buy 10 percent more than you need, because bone and trimming add weight.
+# How do you choose good meat?
+- Pink to light red, not brown
+- Firm, and it springs back when pressed
+- White fat, not yellow
+- A clean smell, never sour
+- Small bones, which suggest a younger animal
+# How much should you buy?
+Allow 125 to 150 g with bone for each person. For 500 g of rice, buy 750 g. More detail is in the [quantity guide](/food/mutton-biryani/one-kg-measurements). Then learn how to [make the mutton soft](/food/mutton-biryani/soft-tender-mutton).
+? Is goat or lamb better for biryani?
+= In India, mutton usually means goat, and it is the traditional choice. Lamb is fattier and cooks faster, so reduce the cooking time and oil.
+? Should mutton be washed before cooking?
+= Food safety agencies advise against rinsing raw meat, because splashes spread germs. If you do rinse it, do so gently, then clean the sink and your hands with soap.
+? Can I use boneless mutton for biryani?
+= Yes. Use 550 to 600 g in place of 750 g with bone, and add stock instead of water for flavour.
+
+@ /food/mutton-biryani/soft-tender-mutton | article | biryani3 | Biryani
+T How to Make Mutton Soft and Tender for Biryani: 6 Ways
+H How do you make mutton | soft for biryani?
+D Mutton still hard after an hour? Use curd, raw papaya, salt, slow heat or a cooker the right way, and learn how to rescue tough pieces.
+S Why it stays hard, and what truly helps.
+A To make mutton soft, marinate it overnight in curd and salt, or for 2 to 4 hours with 1 tablespoon of raw papaya paste per 500 g. Then cook it slowly with a lid until a piece separates from the bone. If it is still hard, it needs more time and moisture, not more heat.
+# Which methods really work?
+1. **Salt early.** Salt the meat at least 2 hours ahead so it stays juicy.
+2. **Curd overnight.** Mild acid softens the surface and carries spice.
+3. **Raw papaya.** An enzyme breaks down protein. Use 1 tablespoon per 500 g, for no more than 4 hours, or the outside turns pasty. An exception is whole, slow-cooked kacchi biryani, where a small amount is left overnight.
+4. **Low, covered heat.** Tough connective tissue softens only after long, moist cooking.
+5. **Pressure cooker.** The quickest dependable method: 5 to 6 whistles for young goat.
+6. **Rest.** Leave cooked meat in its gravy for 20 minutes.
+# Why does it stay hard after an hour?
+- The animal was older. It may need 2 hours.
+- The heat was too high, so the fibres tightened.
+- Cold water was added during cooking. Use hot water.
+- It was cooked straight from the freezer.
+- It was a lean cut. See [which cut to buy](/food/mutton-biryani/best-cut-of-mutton).
+# How can you rescue tough mutton?
+Do not layer it with rice yet. Add half a cup of hot water and pressure cook for 2 whistles, then check again. Once the rice is on top, the short dum will not soften the meat.
+# How do you test it?
+Push a spoon against a piece. It should split along the fibres, and the bone should turn freely. It should not fall into shreds, because it still has 20 minutes of dum to go. Then continue with the [dum biryani recipe](/food/mutton-biryani/mutton-biryani-recipe).
+? How many hours should mutton be marinated for biryani?
+= At least 2 hours, and ideally overnight in the fridge. With raw papaya, 2 to 4 hours is enough.
+? Does baking soda make mutton soft?
+= It can, but it is easy to add too much and get a soapy taste. Curd, papaya or longer cooking is a safer choice.
+? Can I marinate mutton for two days?
+= One night is better. After about 24 hours in curd, the surface can become mushy.
+
+@ /food/mutton-biryani/one-kg-measurements | article | biryani7 | Biryani
+T 1 kg Mutton Biryani: Rice, Mutton and Spice Measurements
+H How much rice and mutton | for 1 kg biryani?
+D Exact biryani measurements for 1 kg rice, plus a scaled list for 10, 20 and 50 people: mutton, onion, curd, oil, spices, water and salt.
+S Kilos, cups and people, without mental maths.
+A For 1 kg of basmati rice, use 1 to 1.5 kg of mutton with bone, 1 kg of onions, 500 g of curd and about 200 to 250 g of oil and ghee together. This feeds 8 to 10 people as a main dish. Allow 100 to 125 g of raw rice and 125 to 150 g of mutton for each person.
+# What goes into biryani with 1 kg of rice?
+- **Mutton with bone:** 1.5 kg for a meaty biryani, 1 kg for a lighter one
+- **Onions:** 1 kg, sliced and fried
+- **Curd:** 500 g
+- **Ginger-garlic paste:** 4 to 5 tablespoons
+- **Oil and ghee:** 200 to 250 g in total
+- **Red chilli powder:** 1 tablespoon
+- **Biryani masala:** 2 tablespoons
+- **Green chillies:** 8 to 10
+- **Mint and coriander:** 1 large bunch each
+- **Saffron:** 1/2 gram in 1/2 cup of milk
+- **Salt:** about 4 teaspoons for the meat, plus salt for the rice water
+- **Water to boil the rice:** 6 litres, with 10 teaspoons of salt
+# How much for 10, 20 and 50 people?
+- **10 people:** 1.2 kg of rice, 1.5 kg of mutton, 1.2 kg of onions
+- **20 people:** 2.4 kg of rice, 3 kg of mutton, 2.2 kg of onions
+- **50 people:** 5.5 kg of rice, 7 kg of mutton, 5 kg of onions
+
+If there are starters and several main dishes, reduce the rice by about a quarter.
+# Can you simply multiply the spices?
+Up to 2 kg of rice, yes. Beyond that, use about 80 percent of the multiplied chilli, whole spices and salt, then taste the gravy. Large pots lose less water, so reduce added water too.
+# Which pot size do you need?
+A 7 to 8 litre heavy pot suits 1 kg of rice. The layers should fill about two-thirds of it, leaving room for steam. For more than 2 kg, use two pots. Deep layers cook unevenly at home. For the method, follow the [mutton biryani recipe](/food/mutton-biryani/mutton-biryani-recipe).
+? How many people can eat 1 kg of biryani?
+= One kilo of cooked biryani serves 2 to 3 people. Biryani made from 1 kg of raw rice serves 8 to 10.
+? How many cups is 1 kg of basmati rice?
+= About 5 cups, using a 240 ml cup.
+? What is the ratio of rice to mutton in biryani?
+= Equal weights is the classic starting point. Many homes use 1.5 kg of mutton with bone to 1 kg of rice.
+
+@ /food/mutton-biryani/biryani-rice-tips | article | biryani34 | Biryani
+L Separate, Fluffy Biryani Rice
+T How to Keep Biryani Rice Separate, Long and Not Sticky
+H Why does biryani rice | become sticky?
+D Get long, separate biryani rice: which basmati to buy, how long to soak and boil it, the right salt and water, and how to rescue wet or hard rice.
+S Aged basmati, plenty of water and an early stop.
+A Biryani rice becomes sticky when it is overboiled, stirred, or layered over too much gravy. Use aged basmati, wash off the starch, soak it for 30 minutes and boil it in plenty of salted water for only 5 to 6 minutes. Drain it while the centre is still firm. The dum will finish it.
+# What are the steps for separate grains?
+1. Buy aged basmati. Many packets state the ageing, often one or two years.
+2. Wash gently 3 or 4 times. Rubbing breaks the grains.
+3. Soak for 30 minutes, then drain.
+4. Boil 6 litres of water for each kilo of rice. Add 10 teaspoons of salt, whole spices and a spoon of oil.
+5. Add the rice and stir once. Start checking at 4 minutes.
+6. Drain at 70 percent: soft outside, with a firm white dot inside.
+7. Layer while hot, without pressing.
+# How do you judge 50, 70 and 90 percent?
+- **50 percent:** snaps cleanly with a chalky centre. Use for raw-meat kacchi biryani.
+- **70 percent:** breaks into 2 or 3 pieces with a small firm dot. Use for cooked mutton.
+- **90 percent:** presses flat with little resistance. Use only for a very short dum.
+# How do you rescue it?
+- **Overboiled:** drain, rinse once with cool water, spread on a tray and shorten the dum to 8 minutes.
+- **Hard after dum:** sprinkle on 1/4 cup of hot milk or water, reseal and give it 8 minutes.
+- **Wet at the bottom:** open the pot, serve from the top first, and let the rest steam off.
+- **Bland:** the boiling water was not salty enough. Serve with a well-seasoned salan.
+# How should you serve it?
+Rest the pot for 10 minutes. Slide a flat spoon down the side and lift out a full section. Stirring breaks grains that are still soft. The [mutton biryani recipe](/food/mutton-biryani/mutton-biryani-recipe) shows the layering in full.
+? How long should basmati be soaked for biryani?
+= Thirty minutes is right for most aged basmati. More than an hour can make it brittle.
+? Does lemon or oil keep rice separate?
+= A little helps, but it cannot save overcooked rice. Timing matters far more.
+? How long can leftover biryani be kept?
+= Refrigerate it within 2 hours and eat it within 3 to 4 days. Reheat until it is steaming hot throughout.
+> USDA: Leftovers and food safety | https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+
+@ /food/mutton-biryani/raita-and-salan | recipe | biryani33 | Biryani
+T Mirchi Ka Salan and Raita Recipe: What to Eat With Biryani
+H What do you serve | with mutton biryani?
+D What goes with mutton biryani? Make mirchi ka salan and a quick onion raita, with ideas for salad, kebabs, drinks and dessert for a full biryani meal.
+S A nutty, sour salan and a cool bowl of raita.
+A Serve mutton biryani with something cool, something sour and something crisp. Onion raita, mirchi ka salan and a kachumber salad cover all three. The salan below is a Hyderabadi curry of large green chillies in peanut, sesame and tamarind gravy. It takes about 40 minutes, and the raita takes 5.
+R 6 people | 20 | 35 | Hyderabadi | Side dish
++ 8 large mild green chillies, such as bhavnagri
++ 1/4 cup peanuts
++ 2 tbsp white sesame seeds
++ 2 tbsp dry coconut
++ 1 onion, sliced
++ 1 tbsp ginger-garlic paste
++ 4 tbsp oil
++ 1/2 tsp mustard seeds
++ 1/2 tsp cumin seeds
++ 10 curry leaves
++ 1/2 tsp turmeric
++ 1 tsp red chilli powder
++ 1 tsp coriander powder
++ 2 tbsp tamarind pulp
++ 1 tsp jaggery
++ Salt to taste
++ Raita: 2 cups whisked curd, 1 small onion, 1 green chilli, coriander, 1/2 tsp roasted cumin and salt
+1. Dry-roast the peanuts until spotted. Add the sesame and coconut and roast for 1 minute more. Cool.
+2. Slit the chillies and remove the seeds. Fry them in the oil for 3 minutes until blistered. Take them out.
+3. In the same oil, fry the sliced onion until golden. Grind it with the peanut mixture and a little water to a smooth paste.
+4. Heat the remaining oil. Add the mustard, cumin and curry leaves, then the ginger-garlic. Cook for 1 minute.
+5. Add the turmeric, chilli and coriander powders and the paste. Cook on low heat for 6 to 8 minutes, stirring, until oil appears at the edges.
+6. Add 2 cups of water, the tamarind, jaggery and salt. Simmer for 12 minutes. Add the chillies and cook for 5 minutes more.
+7. For the raita, mix the curd with the chopped onion, chilli, coriander, cumin and salt. Add 1/4 cup of cold water for a pouring consistency.
+# How do you plan a full biryani meal?
+- **Starter:** shami or seekh kebab
+- **Main:** biryani, salan and raita
+- **Fresh:** onion, cucumber and lemon
+- **Drink:** thin salted chaas or [sol kadhi](/food/maharashtrian/sol-kadhi)
+- **Dessert:** phirni, double ka meetha or fruit
+
+Keep the other dishes simple. A second heavy curry competes with the biryani.
+# Which side suits which biryani?
+Salan and raita suit the hotter [Hyderabadi biryani](/food/mutton-biryani/hyderabadi-mutton-biryani). A mild Lucknowi biryani needs only plain raita or a light korma. Kolkata biryani is usually eaten with chaap.
+? Is raita or salan better with mutton biryani?
+= Raita is better for spicy biryani because it cools the mouth. Salan is better when the rice is dry or mild.
+? Can I make mirchi ka salan a day ahead?
+= Yes. It tastes better the next day. Add a little hot water when you reheat it, because the nuts thicken the gravy.
+? How do I make the salan less spicy?
+= Use large, mild chillies, remove all the seeds and halve the red chilli powder.

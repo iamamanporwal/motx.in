@@ -1,0 +1,379 @@
+@ /food/pani-puri | hub | panipuri37 | Pani puri
+T Pani Puri: Recipes, Pani, Puri, Fillings and Names
+H Pani puri, | made at home.
+D Everything for pani puri at home: crisp puris, teekha and meetha pani, ragda and aloo filling, party quantities, calories and its many names.
+S Crisp puris, two waters, one good filling and no waiting.
+A Pani puri is a small, hollow, crisp puri filled with potato, chickpeas or ragda and dipped in spiced water. To make it at home you need four parts: puris, spicy pani, sweet chutney or pani, and a filling. Each part can be made ahead, so begin with the main recipe and then improve one part at a time.
+? What should I make first for pani puri?
+= Make the pani first. It tastes better after a few hours in the fridge, while the filling should be made last.
+
+@ /food/pani-puri/pani-puri-recipe | recipe | panipuri32 | Pani puri
+T Pani Puri Recipe: How to Make Pani Puri at Home Easily
+H How do you make | pani puri at home?
+D An easy pani puri recipe using ready puris: mint pani, sweet chutney and aloo-chana filling with exact quantities for four people and serving tips.
+S Ready puris, fresh pani and a filling in under an hour.
+A To make pani puri at home, blend mint, coriander, green chilli, ginger and tamarind, then mix the paste into 1 litre of cold water with black salt and roasted cumin. Mash boiled potato with black chana and spices. Crack each puri, add filling and sweet chutney, dip it in the pani and eat it immediately.
+R 4 people, about 32 puris | 30 | 20 | Indian | Snack
++ 32 to 40 ready puris
++ 1 cup mint leaves
++ 1/2 cup coriander leaves
++ 2 to 3 green chillies
++ 1 inch ginger
++ 2 tbsp tamarind pulp
++ 1 litre cold water
++ 1 1/2 tsp black salt
++ 1 1/2 tsp roasted cumin powder
++ 1 tsp chaat masala
++ 1 tbsp lemon juice
++ 3 medium potatoes, boiled
++ 1 cup boiled black chana
++ 1 small onion, finely chopped, optional
++ 1/2 tsp red chilli powder
++ 1/2 cup sweet tamarind chutney
++ 1/4 cup boondi
+1. Blend the mint, coriander, chillies, ginger and tamarind with a little cold water until very smooth.
+2. Stir the paste into 1 litre of cold water. Add the black salt, 1 teaspoon of the cumin, the chaat masala and lemon juice. Strain if you like it clear. Chill for at least 1 hour.
+3. Mash the potatoes roughly. Mix in the chana, onion, chilli powder, remaining cumin and a little salt.
+4. Spread the puris on a tray. If they are soft, warm them in an oven at 120°C for 5 minutes and cool.
+5. Add the boondi to the pani just before serving.
+6. Tap a hole in the thin side of a puri. Add 1 teaspoon of filling and a little sweet chutney, dip it in the pani and eat it in one bite.
+# How do you get the street-stall taste?
+Black salt, roasted cumin and a sour note do most of the work. Taste the pani cold, because cold food tastes less salty. It should seem slightly too strong on its own, since the potato and puri will soften it.
+# What can be made in advance?
+- **Pani:** one day ahead, in the fridge
+- **Sweet chutney:** two weeks ahead
+- **Boiled chana and potato:** one day ahead
+- **Mixed filling:** on the same day
+
+For a larger crowd, use our [party quantity guide](/food/pani-puri/pani-puri-party).
+# Which pani should you try next?
+Make this [teekha pani](/food/pani-puri/teekha-pani) hotter, or set out a [meetha pani](/food/pani-puri/meetha-pani) beside it. To do everything yourself, learn to make [crisp puris](/food/pani-puri/crispy-puri).
+? How many pani puris does one person eat?
+= Plan for 8 to 10 as a snack and 12 to 15 if it is the main item.
+? Why should pani puri be eaten in one bite?
+= The shell breaks as soon as you bite it. Eating it whole keeps the water in your mouth and off your clothes.
+? Which water should I use for pani puri?
+= Use clean drinking water: filtered, or boiled and cooled. The pani is not cooked, so the water must be safe.
+
+@ /food/pani-puri/crispy-puri | recipe | panipuri13 | Puri
+T Crispy Puri for Pani Puri Recipe: Why Puris Do Not Puff
+H Why do puris | not puff up?
+D Make crisp, hollow puris for pani puri with fine rava. Learn the right dough, thickness and oil heat, and fix puris that stay flat or turn soft.
+S Tight dough, thin rolling and properly hot oil.
+A Puris stay flat when the dough is too soft or dry at the edges, rolled unevenly, or fried in oil that is not hot enough. Use 1 cup of fine rava with 2 tablespoons of maida, knead a tight dough, rest it for 30 minutes, roll it 1 mm thin, and press each puri gently in hot oil until it swells.
+R About 45 puris | 50 | 30 | Indian | Snack
++ 1 cup (170 g) fine rava
++ 2 tbsp maida
++ 1/4 tsp salt
++ 1/8 tsp baking soda, optional
++ About 1/3 cup warm water
++ Oil, for deep frying
+1. Mix the rava, maida, salt and soda. Add warm water slowly to form a tight dough.
+2. Knead for 7 to 8 minutes until smooth and stretchy. Cover with a damp cloth and rest for 30 minutes.
+3. Knead again for 2 minutes. Divide into 3 parts and keep two covered.
+4. Roll one part evenly to about 1 mm. Cut 4 cm circles. Keep the circles under a damp cloth.
+5. Heat the oil to about 180°C. A small piece of dough should rise at once.
+6. Slide in 6 to 8 circles. Press each lightly with a slotted spoon until it swells.
+7. Lower the heat to medium and fry, turning, for 2 to 3 minutes until golden and firm.
+8. Drain and cool completely in one layer before storing.
+# What went wrong with your puri?
+- **Flat:** oil not hot enough, or the circle had dried.
+- **Swelled, then went soft:** taken out before it was crisp all over.
+- **One thick, one thin side:** normal. Crack the thin side for the filling.
+- **Too oily:** heat too low or too many in the pan.
+- **Hard and dense:** rolled too thick, or not kneaded enough.
+# Rava or atta: which is better?
+Rava puris stay crisp longer and are easier for beginners. Atta puris are darker and have a wheaty taste, but soften sooner. For atta, use 1 cup of flour with 2 tablespoons of rava and a slightly tighter dough.
+# How do you store them?
+Cool them fully, then keep them in an airtight tin for 10 to 15 days. If they soften, heat at 120°C for 5 minutes. Flat puris are not a waste: crush them for sev puri or [dahi puri](/food/pani-puri/dahi-puri). For the rest of the meal, go to the [pani puri recipe](/food/pani-puri/pani-puri-recipe).
+? Which rava is used for pani puri?
+= Use fine rava, also sold as barik suji or chiroti rava. If yours is coarse, grind it for a few seconds first.
+? Can I make puri without baking soda?
+= Yes. Soda is optional. Good kneading, even rolling and hot oil make the puri swell.
+
+@ /food/pani-puri/teekha-pani | recipe | panipuri27 | Teekha pani
+T Teekha Pani Recipe: How to Make Spicy Pani Puri Water
+H How do you make | spicy pani puri water?
+D Make 1 litre of teekha pani with mint, coriander, chilli and black salt. Learn how to keep it green, fix it when it is bitter and store it safely.
+S Mint, chilli, black salt and very cold water.
+A For 1 litre of teekha pani, blend 1 cup of mint, 1/2 cup of coriander, 3 green chillies, 1 inch of ginger and 2 tablespoons of tamarind pulp. Stir the paste into cold water with black salt, roasted cumin, chaat masala and lemon juice. Chill for an hour, strain if you like, and serve it ice cold.
+R 1 litre, for 4 people | 15 | 0 | Indian | Drink
++ 1 cup packed mint leaves, no stems
++ 1/2 cup coriander leaves
++ 3 green chillies, or to taste
++ 1 inch ginger
++ 2 tbsp tamarind pulp
++ 1 litre ice-cold drinking water
++ 1 1/2 tsp black salt
++ 1/2 tsp ordinary salt
++ 1 1/2 tsp roasted cumin powder
++ 1 tsp chaat masala
++ 1/4 tsp black pepper
++ 1 pinch hing
++ 1 to 2 tbsp lemon juice
++ 2 tbsp boondi
+1. Pick the mint leaves off the stems. Wash the mint and coriander well in several changes of water.
+2. Blend the leaves, chillies, ginger and tamarind with 4 tablespoons of ice-cold water until completely smooth.
+3. Stir the paste into the rest of the cold water.
+4. Add both salts, the cumin, chaat masala, pepper, hing and lemon juice. Stir well.
+5. Chill for 1 hour. Taste again and adjust the salt, sourness and chilli.
+6. Strain for a clear pani. Add boondi just before serving.
+# How do you fix the taste?
+- **Bitter:** too much mint or mint stems. Add lemon and a teaspoon of sugar.
+- **Too hot:** add more cold water, tamarind and a little jaggery.
+- **Flat:** it needs black salt and roasted cumin, not more chilli.
+- **Too sour:** add water and a pinch of sugar.
+- **Raw smell:** rest it for another hour in the fridge.
+# How do you keep it green?
+Blend with ice-cold water in short bursts, and add lemon at the end. Tamarind darkens the water. For a brighter colour, replace it with more lemon juice. There is no need for food colour.
+# How long does it last?
+Two days in the fridge, though the flavour is best on the first day. Do not leave it out for hours at a party; keep the jug in a bowl of ice. You can also freeze the thick paste in an ice tray for a month.
+# What should you serve beside it?
+A spoon of [meetha pani](/food/pani-puri/meetha-pani) balances the heat. For the hot, soft part, make [ragda or aloo-chana filling](/food/pani-puri/pani-puri-filling).
+? Can I make pani without tamarind?
+= Yes. Use 2 extra tablespoons of lemon juice or 1 teaspoon of amchur per litre.
+? What gives pani puri water its smell?
+= Black salt gives the strong, slightly eggy smell, supported by roasted cumin, mint and hing.
+
+@ /food/pani-puri/meetha-pani | recipe | panipuri28 | Meetha pani
+T Meetha Pani Recipe: Sweet Imli Water for Pani Puri
+H How do you make | meetha pani for pani puri?
+D Make sweet pani puri water with tamarind, dates and jaggery. Includes a quick 10-minute version, the right thickness and ways to store it.
+S Tamarind, dates and jaggery, thinned until it pours.
+A To make meetha pani, simmer 1/4 cup of tamarind, 10 dates and 1/2 cup of jaggery in 2 cups of water for 12 minutes. Blend, strain and season with roasted cumin, dry ginger, chilli and black salt. Keep it thick as a chutney, or thin it with 2 cups of cold water to use as sweet pani.
+R About 1 litre | 20 | 15 | Indian | Drink
++ 1/4 cup (60 g) seedless tamarind
++ 10 soft dates, seeds removed
++ 1/2 cup (100 g) grated jaggery
++ 2 cups water, for cooking
++ 1 tsp roasted cumin powder
++ 1/2 tsp dry ginger powder
++ 1/2 tsp Kashmiri chilli powder
++ 3/4 tsp black salt
++ 2 cups ice-cold drinking water, to thin
+1. Soak the tamarind and dates in 2 cups of hot water for 15 minutes.
+2. Add the jaggery and simmer for 10 to 12 minutes, until the dates are very soft.
+3. Cool, blend until smooth and strain. Press the pulp well.
+4. Stir in the cumin, dry ginger, chilli and black salt.
+5. For meetha pani, whisk in the cold water and chill for 1 hour. For chutney, leave it thick.
+6. Stir before serving, because the pulp settles.
+# How thick should it be?
+Chutney should coat a spoon, since it is added in drops. Meetha pani should be only a little thicker than water, or the puri becomes heavy. Set aside half as chutney and thin the other half, and you have both.
+# Is there a quick version?
+Yes. Whisk 4 tablespoons of ready tamarind paste, 6 tablespoons of powdered jaggery, the spices and 3 cups of cold water. Shop pastes differ in strength, so start with less and taste.
+# How do you balance sweet and sour?
+Tamarind varies a lot. Add jaggery in small amounts after straining. The pani should taste sweet first and sour a moment later. Salt matters too: without black salt it tastes like sherbet.
+# What else can you use it for?
+Pour the thick version over [dahi puri](/food/pani-puri/dahi-puri) and [samosa chaat](/food/samosa/samosa-chaat). Serve the thin one beside [teekha pani](/food/pani-puri/teekha-pani).
+? Can I make meetha pani without dates?
+= Yes. Use 3/4 cup of jaggery in total. Dates add body and a rounder sweetness, so the pani will be thinner.
+? How long can I store meetha pani?
+= Thick chutney keeps for about 2 weeks in the fridge. Once thinned with water, use it within 2 days.
+
+@ /food/pani-puri/pani-puri-filling | recipe | panipuri10 | Filling
+T Pani Puri Filling Recipe: Ragda, Aloo or Chana Masala
+H What do you put inside | pani puri?
+D Three pani puri fillings explained: hot Mumbai ragda, spiced aloo-chana and sprouted moong. Full ragda recipe, quantities and which pani suits each.
+S Hot ragda, spiced potato or sprouts: choose your side.
+A Pani puri is usually filled with one of three things: ragda, which is a hot curry of dried white peas popular in Mumbai; mashed potato with black chana, common in the north; or sprouted moong with potato. The ragda below serves six and is made by pressure cooking soaked peas until they are soft and partly broken.
+R 6 people | 15 | 35 | Maharashtrian | Snack
++ 1 cup (200 g) dried white peas, soaked for 8 hours
++ 3 cups water
++ 1/2 tsp turmeric
++ 1 pinch hing
++ 1 tsp salt
++ 1 medium potato, peeled and cut in half
++ 1 tsp ginger-green chilli paste
++ 1/2 tsp garam masala
++ Chopped onion and coriander, to serve
+1. Drain and rinse the soaked peas. Put them in a pressure cooker with the water, turmeric, hing, salt and potato.
+2. Cook on medium heat for 4 to 5 whistles. Let the pressure fall on its own.
+3. Mash the potato and about a quarter of the peas against the side of the cooker.
+4. Add the ginger-chilli paste and garam masala. Simmer for 8 to 10 minutes until thick enough to stay on a spoon.
+5. Taste for salt and keep hot on the lowest heat. Add a splash of hot water if it thickens.
+6. Spoon it hot into the puris and top with onion and coriander.
+# How do you make aloo-chana filling?
+Mash 4 boiled potatoes with 1 cup of boiled black chana. Add 1 teaspoon of roasted cumin, 1/2 teaspoon of red chilli, 1/2 teaspoon of black salt, coriander and a spoon of teekha pani. The pani keeps it moist and carries the flavour inside.
+# Which filling suits which pani?
+- **Hot ragda:** cold, spicy green pani. The contrast is the point.
+- **Aloo-chana:** a sour tamarind or lemon pani.
+- **Sprouted moong:** sweet and spicy pani together; it is the lightest choice.
+- **Spiced mashed potato:** sour tamarind water, as in [Kolkata puchka](/food/pani-puri/kolkata-puchka).
+# How much filling do you need?
+Allow about 1 heaped teaspoon, or 10 g, per puri. For 50 puris, make about 500 g. More than that makes the puri crack before you can lift it.
+? Can I use chickpeas instead of white peas for ragda?
+= Yes, but the texture will be firmer. Cook them until very soft and mash more of them.
+? Can I make ragda without soaking the peas?
+= It is not a good idea. Unsoaked peas cook unevenly. Soak them in hot water for at least 3 hours if you are short of time.
+? Is pani puri filling served hot or cold?
+= Ragda is served hot. Potato and chana filling is served at room temperature.
+
+@ /food/pani-puri/names-in-india | article | panipuri12 | Pani puri
+T Pani Puri, Golgappa or Puchka: What Is the Difference?
+H Pani puri, golgappa, puchka: | are they the same?
+D Is golgappa the same as pani puri? Compare the names, fillings and water of pani puri, golgappa, puchka, gupchup and batashe across Indian states.
+S One hollow puri, many names and very different water.
+A They belong to the same family, but they are not identical. Pani puri is the usual name in Maharashtra and Gujarat, golgappa in Delhi and Punjab, puchka in Bengal and Bihar, and gupchup in Odisha. The hollow puri is similar everywhere. The filling and the flavour of the water are what really change.
+# What is pani puri called in each state?
+- **Maharashtra, Gujarat and much of the south:** pani puri
+- **Delhi, Punjab and Haryana:** golgappa
+- **West Bengal, Bihar, Jharkhand and Assam:** puchka or phuchka
+- **Odisha and parts of Chhattisgarh and Telangana:** gupchup
+- **Uttar Pradesh:** pani ke batashe or padake
+- **Madhya Pradesh:** phulki in many places
+
+Borders are not strict. Neighbouring towns may use different words, and families often keep the name they grew up with.
+# How does the taste change?
+- **Mumbai pani puri:** hot ragda or moong, spicy green pani and sweet chutney.
+- **Delhi golgappa:** potato and chana, with mint or sour-spicy water.
+- **Kolkata puchka:** spiced mashed potato and tangy tamarind water, usually without sweet chutney.
+- **Lucknow batashe:** some stalls serve five waters, known as paanch swaad ke batashe.
+- **Odisha gupchup:** mashed potato or peas, with sharp, sour water.
+# Where did pani puri begin?
+There is no reliable record of a single birthplace. You may read that it was invented in Magadha, or by Draupadi in the Mahabharata. These are popular stories, not documented history. Potato and chilli came to India only after the 16th century, so today's version cannot be older than that.
+# Which one should you make first?
+For a gentle start, make our [basic pani puri](/food/pani-puri/pani-puri-recipe). For something sharper, try [Kolkata puchka](/food/pani-puri/kolkata-puchka).
+> Wikipedia: Panipuri | https://en.wikipedia.org/wiki/Panipuri
+> Swiggy: Five types of pani puri | https://blog.swiggy.com/food/five-types-of-pani-puri/
+> Culture Trip: Regional varieties of pani puri | https://theculturetrip.com/asia/india/articles/pani-puri-and-all-its-regional-varieties
+? What is pani puri called in English?
+= There is no exact English name. It is often described as crisp, hollow puris filled with potato and spiced water.
+? Which state is famous for pani puri?
+= Several are. Mumbai is known for ragda pani puri, Kolkata for puchka, and Delhi and Lucknow for golgappa and batashe.
+
+@ /food/pani-puri/pani-puri-calories | article | panipuri2 | Pani puri
+T How Many Calories Are in Pani Puri? Plate of 6 Explained
+H How many calories | are in a plate of pani puri?
+D A plate of 6 pani puris has roughly 200 to 260 calories. See the breakdown by puri, filling and sweet chutney, with simple ways to keep it light.
+S Six puris, counted part by part.
+A A plate of 6 pani puris has roughly 200 to 260 calories, or about 35 to 45 per piece. The fried puris account for more than half. The spicy water has almost none, while sweet chutney adds sugar. A bigger puri, extra potato, sev or a second plate changes the total quickly.
+# Where do the calories come from?
+Our estimate for 6 medium puris, using standard ingredient values:
+- **6 fried puris, about 30 g:** 140 to 155 calories
+- **Potato and chana, about 60 g:** 55 to 70 calories
+- **Sweet chutney, 2 teaspoons:** 25 to 30 calories
+- **Spicy pani:** under 10 calories
+
+Street portions are not standard, so treat this as a guide.
+# What makes a plate heavier?
+- Sev, boondi and extra sweet chutney
+- Curd and sev in [dahi puri](/food/pani-puri/dahi-puri)
+- A dry, filled puri at the end
+- Eating quickly, so you lose count
+# How do you make it lighter at home?
+Use sprouted moong or chana in place of half the potato. Choose teekha pani over meetha pani, and count your puris onto the plate before you begin. Air-frying small rava discs cuts oil, but they may not swell as evenly.
+# Is pani puri safe to eat outside?
+The water is the main concern, because it is not cooked. Choose a busy stall that uses clean drinking water and gloves or a ladle, and keeps the pani covered. Be more careful in the monsoon. At home, use filtered or boiled and cooled water.
+
+This is general information, not medical advice. The salt content is high, so people with high blood pressure should ask their doctor.
+? Is pani puri good for weight loss?
+= Six pieces can fit into a balanced day, but it is a fried snack with little protein. It will not cause weight loss by itself.
+? How much protein is in pani puri?
+= Roughly 4 to 6 g in a plate of 6. Moong or chana filling gives more than potato alone.
+? How many pani puris should I eat at a time?
+= Six to eight is a reasonable snack for most adults.
+
+@ /food/pani-puri/pani-puri-party | article | panipuri22 | Party
+T Pani Puri for 20 or 50 People: Quantity and Party Plan
+H How much pani puri | do you need for a party?
+D Plan pani puri for 10, 20 or 50 guests: how many puris, litres of pani, kilos of potato and chana, plus a preparation timeline and counter set-up.
+S Puris, litres and kilos, worked out for you.
+A Allow 10 puris, 250 ml of pani and 100 g of filling for each guest. For 20 people that means 200 puris plus 10 percent extra, 5 litres of pani and 2 kg of filling. If pani puri is the main food, raise it to 15 puris each. Make the pani a day earlier and mix the filling on the day.
+# How much do you need for 10, 20 and 50 people?
+- **10 people:** 110 puris, 2.5 litres of pani, 700 g of potato, 150 g of dry chana, 250 g of sweet chutney
+- **20 people:** 220 puris, 5 litres of pani, 1.4 kg of potato, 300 g of dry chana, 500 g of sweet chutney
+- **50 people:** 550 puris, 12 litres of pani, 3.5 kg of potato, 750 g of dry chana, 1.2 kg of sweet chutney
+
+The extra puris cover breakage. Dry chana roughly doubles in weight once soaked and boiled.
+# How should you split the pani?
+Make two-thirds spicy and one-third sweet for a mixed group. If there are many children, make half and half. Keep a jug of plain cold water and sliced lemon nearby, so guests can adjust the heat.
+# What is the timeline?
+1. **One week before:** buy or make the puris. Make the sweet chutney.
+2. **One day before:** soak and boil the chana, make the pani and chill it.
+3. **On the morning:** boil the potatoes.
+4. **One hour before:** mix the filling and chop the onion and coriander.
+5. **At serving time:** add ice and boondi to the pani.
+# How do you set up the counter?
+Put puris first, then filling, onion, sweet chutney and the pani last. Give each pani its own ladle, and label the spicy one. Keep pani jugs in a tub of ice. One helper filling puris can serve about 10 guests comfortably; for 50, plan two counters.
+
+Use our [teekha pani](/food/pani-puri/teekha-pani) and [filling](/food/pani-puri/pani-puri-filling) recipes and multiply them.
+? How many puris are in one kg?
+= It depends on size, but small ready puris are light, often about 200 or more in a kilo. Ask the seller for the count, not only the weight.
+? Can I make pani puri water one day before?
+= Yes. Keep it in the fridge and add lemon, ice and boondi on the day.
+
+@ /food/pani-puri/dahi-puri | recipe | panipuri3 | Dahi puri
+T Dahi Puri Recipe: How to Make Mumbai Dahi Puri at Home
+H How do you make | dahi puri like Mumbai chaat?
+D Make Mumbai-style dahi puri with chilled sweet curd, potato, moong, two chutneys and sev. Includes the filling order that keeps the puris crisp.
+S Cold sweet curd, two chutneys and a shower of sev.
+A To make dahi puri, crack open crisp puris and fill them with mashed potato and boiled moong. Add green and sweet chutney, cover with chilled, lightly sweetened curd, and finish with chaat masala, sev and coriander. Serve within two minutes, because the curd softens the puris quickly.
+R 4 plates of 6 | 25 | 10 | Maharashtrian | Snack
++ 24 crisp puris
++ 1 1/2 cups thick curd, chilled
++ 1 1/2 tbsp powdered sugar
++ 1/4 tsp salt
++ 2 potatoes, boiled and mashed
++ 1/2 cup boiled or sprouted moong
++ 1/4 cup green chutney
++ 1/3 cup sweet tamarind chutney
++ 1 tsp chaat masala
++ 1/2 tsp roasted cumin powder
++ 1/2 tsp red chilli powder
++ 3/4 cup fine sev
++ 2 tbsp pomegranate seeds, optional
++ Coriander leaves
+1. Whisk the curd, sugar and salt until smooth. Add 1 to 2 tablespoons of cold milk if it is too thick to pour. Keep it cold.
+2. Season the potato and moong with a little salt and half the cumin.
+3. Place 6 puris on each plate and break a wide hole in the top of each.
+4. Add 1 teaspoon of filling, then a little green and sweet chutney.
+5. Spoon curd into and over each puri.
+6. Sprinkle with chaat masala, cumin and chilli. Cover with sev, pomegranate and coriander. Serve immediately.
+# How do you make the curd smooth?
+Use thick, fresh curd that is not sour. If it is watery, hang it in a cloth for 20 minutes. Whisk by hand; a mixer can make it thin.
+# What is the difference between dahi puri, sev puri and pani puri?
+- **Pani puri:** hollow puri with spiced water, eaten one at a time.
+- **Dahi puri:** hollow puri with sweet curd, served as a plate.
+- **Sev puri:** flat, crisp papdi with potato, onion, chutneys and sev, without curd.
+# How do you serve it to guests?
+Set the filled puris on plates, but add the curd only when people are seated. Keep the sev in a separate bowl. Make the chutney from our [samosa chutney recipe](/food/samosa/samosa-chutney); it works for all chaat.
+? Can I use leftover pani puri puris?
+= Yes, if they are still crisp. Warm soft ones at 120°C for 5 minutes and cool them first.
+? Is dahi puri spicy?
+= It is mild. The sweet curd balances the green chutney, so it suits children if you leave out the chilli powder.
+
+@ /food/pani-puri/kolkata-puchka | recipe | panipuri26 | Puchka
+T Kolkata Puchka Recipe: How to Make Puchka Tamarind Water
+H How do you make | Kolkata puchka at home?
+D Make Kolkata-style puchka with spiced mashed potato, black chana, bhaja masala and sharp tamarind water with gondhoraj lemon or ordinary lime.
+S Spiced potato, roasted masala and sharp tamarind water.
+A Kolkata puchka uses crisp atta puris, a spicy mash of potato and black chana, and thin, sour tamarind water. The flavour comes from bhaja masala, a mix of dry-roasted cumin, coriander and red chilli. There is usually no sweet chutney. A squeeze of gondhoraj lemon is traditional, but ordinary lime works well.
+R 4 people, about 32 puchkas | 35 | 20 | Bengali | Snack
++ 32 crisp puchka shells, preferably atta
++ 4 potatoes, boiled
++ 1/2 cup boiled black chana
++ 2 tbsp chopped coriander
++ 2 green chillies, finely chopped
++ 1 tsp black salt
++ 1/4 cup (60 g) tamarind
++ 1 litre drinking water
++ 1 lime or gondhoraj lemon
++ Bhaja masala: 1 tbsp cumin seeds
++ 1 tbsp coriander seeds
++ 2 dried red chillies
+1. Dry-roast the cumin, coriander and red chillies on low heat for 3 to 4 minutes until fragrant. Cool and grind.
+2. Soak the tamarind in 1 cup of hot water for 15 minutes. Mash and strain it into the remaining cold water.
+3. Add 1 teaspoon of bhaja masala, half the black salt and the juice of half the lime. Taste: it should be thin, sour and salty.
+4. Mash the potatoes with the chana, coriander, green chillies, 2 teaspoons of bhaja masala and the rest of the black salt.
+5. Work 2 to 3 tablespoons of tamarind water into the mash so it is soft and tangy.
+6. Crack a shell, press in a spoon of mash, dip it in the tamarind water and eat at once.
+# What makes puchka different from pani puri?
+The potato itself is highly seasoned, so the filling does as much work as the water. The pani is brown and sour with tamarind, not green with mint. Vendors often mix the mash by hand in front of you and adjust the chilli for each person.
+# What if you cannot find gondhoraj lemon?
+Use a normal lime and rub a little of its zest into the mash. A torn makrut lime leaf in the water gives a similar perfume; take it out before serving.
+# What is the extra puchka at the end?
+Many people ask for a **shukno phuchka**, a dry one filled with potato and masala but no water. It is a small farewell from the vendor. See more [names and styles across India](/food/pani-puri/names-in-india).
+? Is puchka spicier than pani puri?
+= Often, yes. The chilli is in the potato as well as the water. At home, you can leave out the green chillies.
+? Which atta is used for puchka?
+= Ordinary wheat atta mixed with a little rava works. Follow our crisp puri method with 1 cup of atta and 2 tablespoons of rava.
