@@ -124,6 +124,10 @@ export function Story({ lang, page }: { lang: Lang; page: Page }) {
                 {s.image && <Pic name={s.image} alt={s.imageAlt ?? ''} sizes="(max-width: 959px) 92vw, min(49vw, 782px)" className="fig" />}
               </section>
             ))}
+            {isHub && children.length > 0 && (
+              <div className="grid" id="stories">{children.map((c) => <CardLink key={c.path} c={c} lang={lang} />)}</div>
+            )}
+            {pages > 1 && <Pager lang={lang} path={doc.path} pageNo={pageNo} pages={pages} />}
             {topics.length > 0 && (
               <section className="topics">
                 <h2 id="topics" className="hi-i">{t.topics}<i className="sw teal" /></h2>
@@ -136,13 +140,8 @@ export function Story({ lang, page }: { lang: Lang; page: Page }) {
                     </ul>
                   </details>
                 ))}
-                <h2 className="hi-i">{t.latest}<i className="sw red" /></h2>
               </section>
             )}
-            {isHub && children.length > 0 && (
-              <div className="grid" id="stories">{children.map((c) => <CardLink key={c.path} c={c} lang={lang} />)}</div>
-            )}
-            {pages > 1 && <Pager lang={lang} path={doc.path} pageNo={pageNo} pages={pages} />}
             {doc.faqs && doc.faqs.length > 0 && (
               <section><Head id="faq">{t.faq}</Head><div className="faq">{doc.faqs.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}</div></section>
             )}

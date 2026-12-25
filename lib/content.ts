@@ -28,7 +28,12 @@ async function groq<T>(query: string, params: Record<string, unknown>): Promise<
   url.searchParams.set('perspective', 'published')
   for (const [k, v] of Object.entries(params)) url.searchParams.set(`$${k}`, JSON.stringify(v))
   // The uncached API host: this only runs when a page is (re)built, and a rebuild must not read a stale copy.
-  const res = await fetch(url)
+  let res = await fetch(url)
+  // A full build asks for hundreds of pages at once and can hit Sanity's rate limit; wait and try again.
+  for (let i = 0; res.status === 429 && i < 5; i++) {
+    await new Promise((r) => setTimeout(r, 500 * 2 ** i + Math.random() * 500))
+    res = await fetch(url)
+  }
   if (!res.ok) throw new Error(`Sanity query failed: ${res.status} ${await res.text()}`)
   return ((await res.json()) as { result: T }).result
 }

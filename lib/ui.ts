@@ -10,7 +10,7 @@ const en = {
   ingredients: 'Ingredients', method: 'Method', serves: 'Makes', prep: 'Prep', cook: 'Cook', total: 'Total', min: 'min', day: 'Day', dayByDay: 'Day by day',
   poster: ['Explore', 'with us'], posterDefault: 'Maharashtra', posterText: 'Curated trips for groups, families and curious travellers.',
   enquire: 'Enquire on WhatsApp', call: 'Call us', wa: 'WhatsApp us', email: 'Email us', band: 'Make the journey', bandEm: 'yours.',
-  prev: 'Previous', next: 'Next', page: 'Page', pager: 'Pages', topics: 'Find a story by topic', latest: 'Latest stories', topicPage: 'Open the topic page',
+  prev: 'Previous', next: 'Next', page: 'Page', pager: 'Pages', topics: 'Find a story by topic', topicPage: 'Open the topic page',
   waText: (t: string) => `Hi MOTX, I would like to plan a trip. I was reading: ${t}`,
   nf: ['Lost,', 'beautifully.'], nfText: 'This page has wandered off the map. Try one of these instead.',
 }
@@ -25,7 +25,7 @@ const hi: Ui = {
   ingredients: 'सामग्री', method: 'विधि', serves: 'मात्रा', prep: 'तैयारी', cook: 'पकाना', total: 'कुल', min: 'मिनट', day: 'दिन', dayByDay: 'दिन के हिसाब से',
   poster: ['देखिए', 'हमारे साथ'], posterDefault: 'महाराष्ट्र', posterText: 'समूह, परिवार और जिज्ञासु यात्रियों के लिए चुनी हुई यात्राएँ।',
   enquire: 'WhatsApp पर पूछें', call: 'कॉल करें', wa: 'WhatsApp करें', email: 'ईमेल करें', band: 'यह सफ़र', bandEm: 'आपका हो।',
-  prev: 'पिछला', next: 'अगला', page: 'पन्ना', pager: 'पन्ने', topics: 'विषय से कहानी चुनिए', latest: 'नई कहानियाँ', topicPage: 'विषय का पन्ना खोलिए',
+  prev: 'पिछला', next: 'अगला', page: 'पन्ना', pager: 'पन्ने', topics: 'विषय से कहानी चुनिए', topicPage: 'विषय का पन्ना खोलिए',
   waText: (t: string) => `नमस्ते MOTX, यात्रा की योजना के लिए जानकारी चाहिए। पन्ना: ${t}`,
   nf: ['रास्ता भटके,', 'ख़ूबसूरती से।'], nfText: 'यह पन्ना नक़्शे से बाहर चला गया। इनमें से कोई देखिए।',
 }
