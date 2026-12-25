@@ -1,4 +1,4 @@
-import type { Card, Doc, Page } from './types.ts'
+import type { Card, Doc, Page, Topic } from './types.ts'
 import { LANGS, type Lang } from './site.ts'
 import { en } from './seed/en.ts'
 import { hi } from './seed/hi.ts'
@@ -66,6 +66,22 @@ async function getChildren(lang: Lang, path: string, from: number, count: number
   return { items: all.slice(from, from + count), total: all.length }
 }
 
+/** Every story beneath a hub, grouped under its closest hub. The hub's own direct stories come first. */
+async function getTopics(lang: Lang, hub: Pick<Card, 'path' | 'title' | 'label'>): Promise<Topic[]> {
+  type Row = Pick<Card, 'path' | 'kind' | 'title' | 'accent' | 'label'>
+  const rows = usingSanity
+    ? await groq<Row[]>(`*[${LIVE} && string::startsWith(path, $prefix)] | order(path asc){path, kind, title, accent, "label": coalesce(label, metaTitle, title)}`, { lang, prefix: `${hub.path}/` })
+    : seed[lang].filter((d) => d.path.startsWith(`${hub.path}/`)).map(card).sort((a, b) => a.path.localeCompare(b.path))
+  const topics = new Map<string, Topic>([hub, ...rows.filter((r) => r.kind === 'hub')].map((h) => [h.path, { path: h.path, title: label(h), items: [] }]))
+  for (const r of rows) {
+    if (r.kind === 'hub') continue
+    let up = r.path
+    do up = up.slice(0, up.lastIndexOf('/')); while (!topics.has(up))
+    topics.get(up)!.items.push({ path: r.path, title: [r.title, r.accent].filter(Boolean).join(' ') })
+  }
+  return [...topics.values()].filter((t) => t.items.length)
+}
+
 export type Entry = { path: string; updated: string; kind: string; langs: Lang[] }
 export async function getIndex(): Promise<Entry[]> {
   const rows = (
@@ -126,7 +142,8 @@ export async function getPage(lang: Lang, segments: string[]): Promise<Page | nu
   ])
   const pages = Math.max(1, Math.ceil(kids.total / PER_PAGE))
   if (pageNo > pages) return null
+  const topics = pages > 1 && pageNo === 1 ? await getTopics(lang, doc) : []
   const seen = new Set([path, ...picked.map((c) => c.path)])
   const related = [...picked, ...siblings.items.filter((c) => c.kind !== 'hub' && !seen.has(c.path))].slice(0, 4)
-  return { doc, label: label(doc), crumbs: crumbs.map((c) => ({ path: c.path, title: label(c) })), related, children: kids.items, pageNo, pages, twin: Boolean(twin) }
+  return { doc, label: label(doc), crumbs: crumbs.map((c) => ({ path: c.path, title: label(c) })), related, children: kids.items, topics, pageNo, pages, twin: Boolean(twin) }
 }

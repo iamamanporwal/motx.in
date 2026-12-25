@@ -7,6 +7,10 @@ export default {
   trailingSlash: false,
   // Images are pre-built (npm run images) or served by Sanity's CDN, so no optimiser bill.
   images: { unoptimized: true },
+  // Taxi stories moved under Journeys on 25 Dec 2026.
+  async redirects() {
+    return ['', '/hi'].map((l) => ({ source: `${l}/taxi/:path*`, destination: `${l}/journeys/taxi/:path*`, permanent: true }))
+  },
   async headers() {
     return [
       {

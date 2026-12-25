@@ -52,7 +52,7 @@ function CardLink({ c, lang }: { c: Card; lang: Lang }) {
 }
 
 export function Story({ lang, page }: { lang: Lang; page: Page }) {
-  const { doc, crumbs, related, children, pageNo, pages, twin } = page
+  const { doc, crumbs, related, children, topics, pageNo, pages, twin } = page
   const t = ui[lang]
   const full = name(doc)
   const hero = doc.hero || doc.image
@@ -124,6 +124,21 @@ export function Story({ lang, page }: { lang: Lang; page: Page }) {
                 {s.image && <Pic name={s.image} alt={s.imageAlt ?? ''} sizes="(max-width: 959px) 92vw, min(49vw, 782px)" className="fig" />}
               </section>
             ))}
+            {topics.length > 0 && (
+              <section className="topics">
+                <h2 id="topics" className="hi-i">{t.topics}<i className="sw teal" /></h2>
+                {topics.map((g) => (
+                  <details key={g.path} open={g.path === doc.path}>
+                    <summary><h3>{section[g.path] ?? g.title}</h3><span>{g.items.length}</span></summary>
+                    <ul>
+                      {g.items.map((s) => <li key={s.path}><a href={href(lang, s.path)}>{s.title}</a></li>)}
+                      {g.path !== doc.path && <li><a href={href(lang, g.path)}><strong>{t.topicPage}: {g.title}</strong></a></li>}
+                    </ul>
+                  </details>
+                ))}
+                <h2 className="hi-i">{t.latest}<i className="sw red" /></h2>
+              </section>
+            )}
             {isHub && children.length > 0 && (
               <div className="grid" id="stories">{children.map((c) => <CardLink key={c.path} c={c} lang={lang} />)}</div>
             )}

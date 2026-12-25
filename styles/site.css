@@ -444,6 +444,11 @@ h3 { font-family: Title, var(--deva), Georgia, serif; font-weight: 400; color: v
 .pager .num[aria-current] { background: var(--yellow) } .pager .num[aria-current] span { font-weight: 700 }
 .pager a[rel=prev] .arrow { transform: rotate(-135deg) } .pager a[rel=next] .arrow { transform: rotate(45deg) } .pager .ticket .arrow, .nf .ticket .arrow { width: 1em; height: 1em; color: inherit }
 #stories { scroll-margin-top: 16px }
+.topics details { border-top: 1px solid #4a3d33 } .topics details:last-of-type { border-bottom: 1px solid #4a3d33 }
+.topics summary { display: flex; align-items: center; gap: .6em; min-height: 48px; padding: .5em 0; cursor: pointer; list-style: none } .topics summary::-webkit-details-marker { display: none }
+.topics summary::before { content: "+"; font: 1.5em/1 Display, serif; color: var(--yellow); width: .8em } .topics [open] > summary::before { content: "–" }
+.topics summary h3 { flex: 1; font-size: 1.25em; line-height: 1.25 } .topics summary span { color: var(--dim); font-size: .9em }
+.topics details ul { padding: 0 0 1em 1.2em } .topics li a { display: inline-block; padding-block: .22em }
 @media (max-width: 559px) { .pager .nums { order: -1; flex: 0 0 100%; gap: 5px } .pager .num { min-width: 42px } .pager a[rel=next] { margin-left: auto } }
 .toc h2 { font-family: Title, var(--deva), serif; font-weight: 400; color: var(--cream) } .hi .toc h2 { font-weight: 800 }
 .toc a { display: block; border-left: 3px solid transparent } .toc ul { border-block: 1px solid var(--rule); scroll-target-group: auto }

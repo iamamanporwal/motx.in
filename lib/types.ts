@@ -47,6 +47,8 @@ export type Doc = Card & {
   published: string
 }
 
+export type Topic = { path: string; title: string; items: { path: string; title: string }[] }
+
 export type Page = {
   doc: Doc
   /** Breadcrumb name of this page. */
@@ -54,6 +56,8 @@ export type Page = {
   crumbs: { path: string; title: string }[]
   related: Card[]
   children: Card[]
+  /** Every story beneath a big hub, grouped by topic. Empty when one page already shows them all. */
+  topics: Topic[]
   pageNo: number
   pages: number
   /** Does the same path exist in the other language? Drives hreflang. */
